@@ -8,7 +8,7 @@ import { idFromReference, listProjects, projectUrl, records } from '../lib/conte
 const projects = await listProjects();
 ---
 <SiteLayout title="Research" description="Research experience in instrument automation, two-dimensional semiconductor devices, and optical inverse design.">
-  <div class="container page-space">
+  <div class="container page-space wide-page-heading">
     <PageHeading title="Research experience" description="Work in nanoscale instrumentation, two-dimensional materials, and computational photonics." />
     <div class="record-list">
       {records.research.map((record) => {

@@ -32,7 +32,7 @@ research:
     projects: [src/content/projects/quantum-twisting-microscope.md]
   - institution: Kyungpook National University
     institutionAbbreviation: KNU
-    institutionLogo: /uploads/institutions/knu-emblem.jpg
+    institutionLogo: /uploads/institutions/knu-emblem.png
     role: Undergraduate Researcher
     period: March 2025 – February 2026
     summary: Probabilistic inverse design of nanoporous optical cavities for structural color.

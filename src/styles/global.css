@@ -15,7 +15,7 @@
   --button-ink: light-dark(#ffffff, #13263e);
   --focus: light-dark(#1b64a5, #9fcbfa);
   --radius: 10px;
-  --sans: system-ui, 'Segoe UI', -apple-system, sans-serif;
+  --sans: Arial, Helvetica, sans-serif;
 }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
@@ -67,7 +67,7 @@ p { color: var(--text); }
   align-items: center; padding: 61px 50px 62px 0; min-height: 525px; }
 .hero-affiliation { display: flex; align-items: center; gap: 12px; }
 .hero-affiliation::before { content: ''; width: 25px; height: 2px; background: currentColor; }
-.hero h1 { margin-top: 16px; font-size: clamp(3.5rem, 6.8vw, 6.2rem); font-weight: 700; line-height: 1.08; letter-spacing: .05em; font-kerning: none; }
+.hero h1 { margin-top: 16px; font-size: clamp(3.5rem, 6.6vw, 5.7rem); font-weight: 700; line-height: 1.08; letter-spacing: .05em; font-kerning: none; }
 .hero-degree { margin-top: 20px; color: var(--blue-dark); font-size: clamp(1.03rem, 2.3vw, 1.33rem); font-weight: 650; }
 .hero-intro { margin-top: 16px; max-width: 49ch; font-size: clamp(1rem, 2vw, 1.125rem); text-wrap: pretty; }
 .actions { display: flex; flex-wrap: wrap; gap: 11px; align-items: center; }
@@ -126,9 +126,9 @@ p { color: var(--text); }
 .page-heading h1 { font-size: clamp(3rem, 6.6vw, 5.4rem); }
 .page-heading .eyebrow { margin-bottom: .72rem; }
 .lede { margin-top: 14px; font-size: clamp(1rem, 2.6vw, 1.2rem); max-width: 67ch; color: var(--muted); text-wrap: pretty; }
-.projects-page .page-heading,
-.projects-page .lede { max-width: none; }
-.projects-page .lede { font-size: clamp(1rem, 2vw, 1.15rem); }
+.wide-page-heading .page-heading,
+.wide-page-heading .lede { max-width: none; }
+.wide-page-heading .lede { font-size: clamp(1rem, 2vw, 1.15rem); }
 .project-filters { display: flex; align-items: end; gap: 12px 20px; flex-wrap: wrap; background: var(--hero); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 16px; margin-bottom: 25px; }
 .project-filters .filter-field { flex: 1 1 170px; width: 100%; display: grid; gap: 5px; font-size: .9rem; font-weight: 650; }
@@ -191,14 +191,11 @@ p { color: var(--text); }
 .record-meta p { font-size: .9rem; color: var(--muted); }
 .research-record h2 { text-wrap: balance; }
 .research-meta { display: grid; gap: .65rem; align-self: start; justify-items: start; }
-.research-affiliation { display: grid; gap: .28rem; width: min(100%, 14rem); padding: .75rem .95rem;
-  background: var(--hero); border: 1px solid var(--line); border-inline-start: 3px solid var(--blue); border-radius: 5px; }
-.research-emblems { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem;
-  width: min(100%, 10.5rem); margin-block-end: .24rem; }
-.research-emblems:has(> :only-child) { grid-template-columns: minmax(0, 1fr); width: min(100%, 5rem); }
-.research-emblem { display: grid; place-items: center; aspect-ratio: 1; padding: .36rem;
-  background: #fff; border: 1px solid var(--line); border-radius: .35rem; }
-.research-emblem img { width: 100%; max-height: 100%; object-fit: contain; }
+.research-affiliation { display: grid; gap: .52rem; justify-items: start; width: min(100%, 14rem); }
+.research-emblems { display: flex; flex-direction: column; gap: .7rem; width: min(100%, 4.75rem); }
+.research-emblem { display: grid; place-items: center; aspect-ratio: 1; }
+.research-emblem img { width: 100%; height: 100%; object-fit: contain; }
+.research-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
 .research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
 .research-unit { color: var(--muted); font-size: .86rem; line-height: 1.4; text-wrap: pretty; }
 .record p + p, .record .record-label { margin-top: 6px; }
