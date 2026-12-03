@@ -1,25 +1,43 @@
 ---
-published: true
 title: AML Transaction Detection
 subtitle: Account-history features for imbalanced transaction classification
-summary: Time-aware feature engineering and Random Forest evaluation on synthetic anti-money-laundering transactions.
+summary: >-
+  Evaluated whether account-history features improve Random Forest detection of
+  money laundering on IBM’s synthetic HI-Small transaction dataset.
 role: Feature engineering and model evaluation
-categories: [src/content/data/categories/machine-learning-ai.yml, src/content/data/categories/other-engineering.yml]
-tags: [src/content/data/tags/python.yml, src/content/data/tags/random-forest.yml, src/content/data/tags/feature-engineering.yml, src/content/data/tags/imbalanced-classification.yml]
+team: []
+categories:
+  - src/content/data/categories/machine-learning-ai.yml
+  - src/content/data/categories/other-engineering.yml
+tags:
+  - src/content/data/tags/python.yml
+  - src/content/data/tags/random-forest.yml
+  - src/content/data/tags/feature-engineering.yml
+  - src/content/data/tags/imbalanced-classification.yml
 order: 50
+featured: false
+published: true
 cover:
   image: /uploads/projects/aml.webp
   alt: Illustration of transaction nodes linked across a network
   caption: Concept illustration of account-to-account transactions.
 figures:
   - image: /uploads/projects/aml-test-metrics.png
-    alt: Test precision 0.5308, recall 0.5016, and F1 score 0.5158 on the IBM HI-Small dataset.
-    caption: Reported test metrics for the selected 60-feature threshold Random Forest. The decision threshold was selected on the validation set.
+    alt: >-
+      Test precision 0.5308, recall 0.5016, and F1 score 0.5158 on the IBM
+      HI-Small dataset.
+    caption: >-
+      Reported test metrics for the selected 60-feature threshold Random Forest.
+      The decision threshold was selected on the validation set.
     credit: "Data: project repository, final model selection."
     source: https://github.com/youngjae0213/aml-transaction-feature-engineering#16-final-model-selection
+gallery: []
+videos: []
+documents: []
 github: https://github.com/youngjae0213/aml-transaction-feature-engineering
+references: []
+links: []
 ---
-
 ## Overview
 
 This project evaluated whether account history improves detection of labeled money-laundering transactions in the synthetic IBM HI-Small dataset.
