@@ -9,6 +9,12 @@ media:
     output: /uploads/projects
     extensions: [jpg, jpeg, png, webp, svg]
     rename: safe
+  - name: institution-emblems
+    label: Institution emblems · public
+    input: public/uploads/institutions
+    output: /uploads/institutions
+    extensions: [jpg, jpeg, png, webp, svg]
+    rename: safe
   - name: profile
     label: Profile photos · public
     input: public/uploads/profile
@@ -184,6 +190,8 @@ content:
         fields:
           - { name: institution, type: string, required: true }
           - { name: institutionAbbreviation, label: Institution abbreviation, type: string }
+          - { name: institutionLogo, label: Institution emblem, type: image, options: { media: institution-emblems } }
+          - { name: labLogo, label: Research unit emblem, type: image, options: { media: institution-emblems } }
           - { name: lab, label: Research unit or lab, type: string }
           - { name: role, type: string, required: true }
           - { name: period, type: string }

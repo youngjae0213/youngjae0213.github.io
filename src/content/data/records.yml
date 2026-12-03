@@ -19,6 +19,8 @@ education:
 research:
   - institution: Pohang University of Science and Technology (POSTECH)
     institutionAbbreviation: POSTECH
+    institutionLogo: /uploads/institutions/postech-emblem.png
+    labLogo: /uploads/institutions/postech-gsst-emblem.png
     lab: Graduate School of Semiconductor Technology
     role: Graduate Student Researcher
     period: February – July 2026
@@ -30,6 +32,7 @@ research:
     projects: [src/content/projects/quantum-twisting-microscope.md]
   - institution: Kyungpook National University
     institutionAbbreviation: KNU
+    institutionLogo: /uploads/institutions/knu-emblem.jpg
     role: Undergraduate Researcher
     period: March 2025 – February 2026
     summary: Probabilistic inverse design of nanoporous optical cavities for structural color.

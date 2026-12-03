@@ -9,7 +9,7 @@ const groups = [
 ---
 <SiteLayout title="Publications & Presentations" description="Journal articles, conference talks, and research posters by Youngjae Lee.">
   <div class="container page-space">
-    <PageHeading title="Publications & presentations" />
+    <PageHeading title="Publications & Presentations" />
     <div class="bibliography">
       {groups.map(([type, label]) => {
         const entries = records.publications.filter((item) => item.type === type);
