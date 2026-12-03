@@ -9,26 +9,33 @@ const projects = await listProjects();
 ---
 <SiteLayout title="Research" description="Research experience in instrument automation, two-dimensional semiconductor devices, and optical inverse design.">
   <div class="container page-space wide-page-heading">
-    <PageHeading title="Research experience" description="Work in nanoscale instrumentation, two-dimensional materials, and computational photonics." />
+    <PageHeading title="Research Experience" description="Work in nanoscale instrumentation, two-dimensional materials, and computational photonics." />
     <div class="record-list">
       {records.research.map((record) => {
         const ids = new Set(record.projects?.map(idFromReference) ?? []);
         const related = projects.filter(({ id }) => ids.has(id));
+        const suffix = record.institutionAbbreviation ? ' (' + record.institutionAbbreviation + ')' : '';
+        const titleAbbreviation = suffix && record.institution.endsWith(suffix) ? suffix.trim() : '';
+        const institutionName = titleAbbreviation ? record.institution.slice(0, -suffix.length) : record.institution;
         return <article class="record research-record">
           <div class="record-meta research-meta">
-            {(record.institutionLogo || record.labLogo || record.institutionAbbreviation || record.lab) && <div class="research-affiliation">
+            {(record.institutionLogo || record.labLogo || record.institutionAbbreviation) && <div class="research-affiliation">
               {record.institutionLogo || record.labLogo ? <div class="research-emblems">
                 {record.institutionLogo && <MediaImage class="research-emblem" src={record.institutionLogo}
                   alt={(record.institutionAbbreviation || record.institution) + ' emblem'} />}
                 {record.labLogo && <MediaImage class="research-emblem" src={record.labLogo} alt={record.lab ? record.lab + ' emblem' : 'Research unit emblem'} />}
               </div> : record.institutionAbbreviation && <span class="research-institution" aria-hidden="true">{record.institutionAbbreviation}</span>}
-              {record.lab && <span class="research-unit">{record.lab}</span>}
             </div>}
-            {record.period && <p>{record.period}</p>}
           </div>
-          <div>
-            <h2>{record.institution}</h2>
-            <p class="record-label">{record.role}</p>
+          <div class="research-details">
+            <h2 class:list={{ 'research-title-with-abbreviation': titleAbbreviation }}>
+              <span class="research-institution-name">{institutionName}</span>
+              {titleAbbreviation && <span class="research-abbreviation">{' '}{titleAbbreviation}</span>}
+            </h2>
+            <div class="research-role">
+              <p class="record-label">{record.role}</p>
+              {record.period && <p class="research-period">{record.period}</p>}
+            </div>
             <p>{record.summary}</p>
             {!!record.contributions?.length && <ul class="contribution-list">{record.contributions.map((item) => <li>{item}</li>)}</ul>}
             {!!record.tools?.length && <ul class="pills">{record.tools.map((item) => <li>{item}</li>)}</ul>}

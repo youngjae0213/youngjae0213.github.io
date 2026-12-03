@@ -5,7 +5,7 @@ shortTitle: Quantum Twisting Microscope
 subtitle: LabVIEW automation for angle-dependent measurements of two-dimensional materials
 summary: Control and data acquisition for a home-built microscope that rotates and positions two-dimensional devices during electrical measurements.
 institution: POSTECH
-duration: February – July 2026
+duration: February 2026 – July 2026
 role: Graduate student researcher · instrument automation and electrical characterization
 categories: [src/content/data/categories/micro-nanoscale-engineering.yml, src/content/data/categories/control-systems.yml, src/content/data/categories/semiconductor-devices.yml]
 tags: [src/content/data/tags/labview.yml, src/content/data/tags/feedback-control.yml, src/content/data/tags/two-dimensional-materials.yml, src/content/data/tags/electrical-characterization.yml]

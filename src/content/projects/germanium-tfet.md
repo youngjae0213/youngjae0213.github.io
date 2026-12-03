@@ -5,7 +5,7 @@ shortTitle: Germanium-Based TFET
 subtitle: TCAD design for ambipolar current suppression
 summary: Simulation-led evaluation of dual-material gates and drain underlap to reduce ambipolar conduction in germanium tunnel transistors.
 institution: Kyungpook National University
-duration: September – December 2024
+duration: September 2024 – December 2024
 role: Device simulation and structure optimization
 categories: [src/content/data/categories/semiconductor-devices.yml, src/content/data/categories/micro-nanoscale-engineering.yml]
 tags: [src/content/data/tags/sentaurus-tcad.yml, src/content/data/tags/device-modeling.yml]

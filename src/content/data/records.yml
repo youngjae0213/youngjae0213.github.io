@@ -6,7 +6,7 @@ education:
     details: [Concentration in Micro/Nanoscale Engineering]
   - institution: Pohang University of Science and Technology (POSTECH)
     program: Graduate study in Semiconductor Technology
-    period: February – July 2026
+    period: February 2026 – July 2026
     location: Pohang, Republic of Korea
     kind: study
     details: [Integrated M.S./Ph.D. program enrollment]
@@ -23,7 +23,7 @@ research:
     labLogo: /uploads/institutions/postech-gsst-emblem.png
     lab: Graduate School of Semiconductor Technology
     role: Graduate Student Researcher
-    period: February – July 2026
+    period: February 2026 – July 2026
     summary: Instrument automation and electrical characterization for momentum-resolved spectroscopy of two-dimensional materials.
     contributions:
       - Developed LabVIEW control and data acquisition for a home-built quantum twisting microscope, including PI feedback, twist-angle rotation, XY scanning, and signal averaging.
