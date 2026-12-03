@@ -19,4 +19,8 @@
 
 ## 공개 환경 검증
 
+- GitHub Pages에서 공개 홈, CV 페이지, 프로젝트 목록과 AML 상세 페이지, 사이트맵이 HTTPS로 응답하는 것을 확인했습니다.
+- 공개 홈에 Physical AI 인사말이 반영되었습니다. 공개 CV와 Resume의 SHA-256을 각각 원본과 대조했습니다.
+- 최초 배포의 빌드와 배포 작업 결과는 [GitHub Actions](https://github.com/youngjae0213/youngjae0213.github.io/actions/runs/47025138184)에서 확인할 수 있습니다.
+
 배포 워크플로는 GitHub Pages의 GitHub Actions 소스를 사용합니다. Pages CMS의 실제 로그인·권한, 편집 양식에서의 변경 및 업로드, 파일 교체 후 공개 사이트 반영은 GitHub App 설치 후 확인합니다.
