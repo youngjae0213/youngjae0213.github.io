@@ -13,11 +13,17 @@ const projects = await listProjects();
       {records.research.map((record) => {
         const ids = new Set(record.projects?.map(idFromReference) ?? []);
         const related = projects.filter(({ id }) => ids.has(id));
-        return <article class="record">
-          <div class="record-meta">{record.period && <p>{record.period}</p>}</div>
+        return <article class="record research-record">
+          <div class="record-meta research-meta">
+            {(record.institutionAbbreviation || record.lab) && <div class="research-affiliation">
+              {record.institutionAbbreviation && <span class="research-institution" aria-hidden="true">{record.institutionAbbreviation}</span>}
+              {record.lab && <span class="research-unit">{record.lab}</span>}
+            </div>}
+            {record.period && <p>{record.period}</p>}
+          </div>
           <div>
             <h2>{record.institution}</h2>
-            <p class="record-label">{record.role}{record.lab && ' · ' + record.lab}</p>
+            <p class="record-label">{record.role}</p>
             <p>{record.summary}</p>
             {!!record.contributions?.length && <ul class="contribution-list">{record.contributions.map((item) => <li>{item}</li>)}</ul>}
             {!!record.tools?.length && <ul class="pills">{record.tools.map((item) => <li>{item}</li>)}</ul>}

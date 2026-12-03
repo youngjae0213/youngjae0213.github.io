@@ -18,7 +18,7 @@ const recordsSchema = z.object({
   education: z.array(z.object({ institution: text, program: text, period: optional,
     location: optional, details: z.array(text).nullish(), coursework: z.array(text).nullish(),
     kind: z.enum(['degree', 'study']).default('degree') })).default([]),
-  research: z.array(z.object({ institution: text, role: text, period: optional, lab: optional,
+  research: z.array(z.object({ institution: text, institutionAbbreviation: optional, role: text, period: optional, lab: optional,
     summary: text, contributions: z.array(text).nullish(), tools: z.array(text).nullish(),
     projects: z.array(text).nullish(), images: z.array(z.object({
       image: text, alt: text, caption: optional, credit: optional, source: optional,

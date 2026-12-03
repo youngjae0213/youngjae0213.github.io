@@ -17,7 +17,9 @@ education:
     location: Daegu, Republic of Korea
     coursework: [Semiconductor Devices, Electronic Circuits, Optoelectronics, Deep Learning Programming, IC Process]
 research:
-  - institution: POSTECH
+  - institution: Pohang University of Science and Technology (POSTECH)
+    institutionAbbreviation: POSTECH
+    lab: Graduate School of Semiconductor Technology
     role: Graduate Student Researcher
     period: February – July 2026
     summary: Instrument automation and electrical characterization for momentum-resolved spectroscopy of two-dimensional materials.
@@ -27,6 +29,7 @@ research:
     tools: [LabVIEW, PI feedback, Electrical characterization]
     projects: [src/content/projects/quantum-twisting-microscope.md]
   - institution: Kyungpook National University
+    institutionAbbreviation: KNU
     role: Undergraduate Researcher
     period: March 2025 – February 2026
     summary: Probabilistic inverse design of nanoporous optical cavities for structural color.

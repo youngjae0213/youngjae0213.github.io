@@ -9,7 +9,7 @@ const usedTags = new Set(projects.flatMap(({ data }) => data.tags.map(idFromRefe
 ---
 <SiteLayout title="Projects" description="Engineering and research projects in semiconductor devices, nanoscale instruments, photonics, and machine learning.">
   <div class="container page-space">
-    <PageHeading title="Projects" description="Research, design, and implementation across devices, instrumentation, and computation." />
+    <PageHeading title="Projects" description="Work in semiconductor devices, photonics, instrument automation, and machine learning." />
     {projects.length > 0 && <>
       <form class="project-filters" aria-label="Project filters" hidden>
         <div class="filter-field"><label for="project-category">Category</label>

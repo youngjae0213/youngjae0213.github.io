@@ -33,7 +33,7 @@ button { color: inherit; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 h1, h2, h3, p, dl, dd, figure { margin: 0; }
 h1, h2, h3 { color: var(--ink); }
-h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.043em; line-height: 1.1; }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.015em; line-height: 1.1; }
 h2 { font-size: clamp(2rem, 4vw, 2.75rem); }
 h3 { line-height: 1.26; }
 p { color: var(--text); }
@@ -68,7 +68,7 @@ p { color: var(--text); }
   align-items: center; padding: 61px 50px 62px 0; min-height: 525px; }
 .hero-affiliation { display: flex; align-items: center; gap: 12px; }
 .hero-affiliation::before { content: ''; width: 25px; height: 2px; background: currentColor; }
-.hero h1 { margin-top: 16px; font-size: clamp(4rem, 7.9vw, 7.25rem); line-height: .98; letter-spacing: -.067em; }
+.hero h1 { margin-top: 16px; font-size: clamp(3.5rem, 7.2vw, 6.6rem); line-height: 1.05; letter-spacing: .012em; }
 .hero-degree { margin-top: 20px; color: var(--blue-dark); font-size: clamp(1.03rem, 2.3vw, 1.33rem); font-weight: 650; }
 .hero-intro { margin-top: 16px; max-width: 49ch; font-size: clamp(1rem, 2vw, 1.125rem); }
 .actions { display: flex; flex-wrap: wrap; gap: 11px; align-items: center; }
@@ -126,7 +126,7 @@ p { color: var(--text); }
 .page-heading { margin-bottom: 37px; max-width: 960px; }
 .page-heading h1 { font-size: clamp(3rem, 6.6vw, 5.4rem); }
 .page-heading .eyebrow { margin-bottom: .72rem; }
-.lede { margin-top: 14px; font-size: clamp(1rem, 2.6vw, 1.2rem); max-width: 67ch; color: var(--muted); }
+.lede { margin-top: 14px; font-size: clamp(1rem, 2.6vw, 1.2rem); max-width: 67ch; color: var(--muted); text-wrap: pretty; }
 .project-filters { display: flex; align-items: end; gap: 12px 20px; flex-wrap: wrap; background: var(--hero); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 16px; margin-bottom: 25px; }
 .project-filters .filter-field { flex: 1 1 170px; width: 100%; display: grid; gap: 5px; font-size: .9rem; font-weight: 650; }
@@ -187,6 +187,12 @@ p { color: var(--text); }
 .record h3 { margin-block: 15px 8px; font-size: .96rem; }
 .record-meta { padding-top: .2rem; }
 .record-meta p { font-size: .9rem; color: var(--muted); }
+.research-record h2 { text-wrap: balance; }
+.research-meta { display: grid; gap: .65rem; align-self: start; justify-items: start; }
+.research-affiliation { display: grid; gap: .28rem; width: min(100%, 14rem); padding: .75rem .95rem;
+  background: var(--hero); border: 1px solid var(--line); border-inline-start: 3px solid var(--blue); border-radius: 5px; }
+.research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
+.research-unit { color: var(--muted); font-size: .86rem; line-height: 1.4; text-wrap: pretty; }
 .record p + p, .record .record-label { margin-top: 6px; }
 .record p.record-label { color: var(--blue-dark); font-weight: 650; margin-bottom: 7px; }
 .contribution-list { padding-left: 1.2rem; color: var(--text); }
@@ -237,7 +243,7 @@ p { color: var(--text); }
   .site-header nav a { padding: .46rem .22rem; }
   .site-header nav.is-open a { border-bottom: 1px solid var(--line); }
   .hero-grid { gap: 25px; grid-template-columns: minmax(0, 1fr) 31%; padding-block: 42px; }
-  .hero h1 { font-size: clamp(3.2rem, 9.4vw, 5.25rem); }
+  .hero h1 { font-size: clamp(2.6rem, 8vw, 5.25rem); }
   .section-space { padding-block: 39px 43px; }
   .projects-grid, .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .detail-grid, .bio-layout { grid-template-columns: 1fr; }
@@ -249,7 +255,7 @@ p { color: var(--text); }
   .hero-grid { padding-block: 30px 36px; grid-template-columns: 1fr; gap: 23px; }
   .hero-copy { display: contents; }
   .hero-affiliation { grid-row: 1; }
-  .hero h1 { grid-row: 2; margin-top: -12px; font-size: clamp(3.55rem, 14vw, 4.8rem); }
+  .hero h1 { grid-row: 2; margin-top: -12px; font-size: clamp(2.75rem, 13.6vw, 4.55rem); }
   .hero-degree { grid-row: 3; margin-top: -14px; font-size: 1.1rem; }
   .portrait-frame { grid-row: 4; max-width: 190px; width: 55%; padding: 7px; }
   .hero-intro { grid-row: 5; margin-top: 0; }
