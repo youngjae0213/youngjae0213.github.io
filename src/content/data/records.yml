@@ -5,6 +5,7 @@ education:
     location: New York, NY
     details: [Concentration in Micro/Nanoscale Engineering]
   - institution: Pohang University of Science and Technology (POSTECH)
+    institutionLogo: /uploads/institutions/postech-emblem.png
     program: Graduate study in Semiconductor Technology
     period: February 2026 – July 2026
     location: Pohang, Republic of Korea
@@ -12,10 +13,19 @@ education:
     details: [Integrated M.S./Ph.D. program enrollment]
     coursework: [Solid-State Physics]
   - institution: Kyungpook National University
+    institutionLogo: /uploads/institutions/knu-emblem.png
     program: B.S. in Electronics Engineering and B.E. in Semiconductor Specialization Convergence Major
     period: March 2020 – February 2026
     location: Daegu, Republic of Korea
-    coursework: [Semiconductor Devices, Electronic Circuits, Optoelectronics, Deep Learning Programming, IC Process]
+    coursework:
+      - Semiconductor Devices
+      - Semiconductor Device Design and Experiments
+      - IC Process
+      - Semiconductor Materials Processing Lab
+      - Optoelectronics
+      - Electronic Circuits 2
+      - Automatic Control
+      - Deep Learning Programming
 research:
   - institution: Pohang University of Science and Technology (POSTECH)
     institutionAbbreviation: POSTECH
@@ -80,6 +90,6 @@ skills:
   - { category: Machine Learning & Data Science, items: [Mixture density networks, Random forests, Feature engineering, Imbalanced classification] }
   - { category: Laboratory Equipment, items: [Jupiter XR AFM, WITec alpha300 R, PLASOL PS-150, ACE-200 spin coater] }
 honors:
-  - { name: National Science and Engineering Scholarship, detail: "Korea Student Aid Foundation · 2024–2025" }
+  - { name: National Science and Engineering Scholarship, detail: "Merit-based, full tuition · Korea Student Aid Foundation · 2024–2025" }
   - { name: Best Poster Award, detail: "KNU-EE Research Congress · July 2025" }
   - { name: Excellence Award, detail: "PBL-Based Semiconductor Project Competition · December 2024" }

@@ -15,7 +15,7 @@ const profileSchema = z.object({
   cv: optional, resume: optional, cvDate: optional, resumeDate: optional,
 });
 const recordsSchema = z.object({
-  education: z.array(z.object({ institution: text, program: text, period: optional,
+  education: z.array(z.object({ institution: text, institutionLogo: optional, program: text, period: optional,
     location: optional, details: z.array(text).nullish(), coursework: z.array(text).nullish(),
     kind: z.enum(['degree', 'study']).default('degree') })).default([]),
   research: z.array(z.object({ institution: text, institutionAbbreviation: optional, role: text, period: optional, lab: optional,

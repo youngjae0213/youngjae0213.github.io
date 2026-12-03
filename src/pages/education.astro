@@ -1,31 +1,35 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import PageHeading from '../components/PageHeading.astro';
-import { records } from '../lib/content';
+import MediaImage from '../components/MediaImage.astro';
+import { profile, records } from '../lib/content';
+import { readablePath } from '../lib/media';
 ---
 <SiteLayout title="Education" description="Graduate and undergraduate study, coursework, and academic honors.">
   <div class="container page-space">
     <PageHeading title="Education" />
     <div class="record-list">
-      {records.education.map((record) => <article class="record">
-        <div class="record-meta">
-          {record.period && <p>{record.period}</p>}
-          {record.location && <p>{record.location}</p>}
-        </div>
-        <div>
+      {records.education.map((record) => <article class="record education-record">
+        {record.institutionLogo && <MediaImage class="institution-emblem education-emblem" src={record.institutionLogo} alt="" />}
+        <div class="education-details">
           <h2>{record.institution}</h2>
           <p class="record-label">{record.program}</p>
+          {(record.period || record.location) && <div class="education-meta">
+            {record.period && <p>{record.period}</p>}
+            {record.location && <p>{record.location}</p>}
+          </div>}
           {record.details?.map((item) => <p>{item}</p>)}
           {!!record.coursework?.length && <>
-            <h3>Relevant coursework</h3>
+            <h3>Relevant Coursework</h3>
             <ul class="pills">{record.coursework.map((item) => <li>{item}</li>)}</ul>
           </>}
         </div>
       </article>)}
     </div>
     {records.honors.length > 0 && <section class="honors">
-      <h2>Selected honors</h2>
+      <h2>Selected Honors</h2>
       <ul>{records.honors.map((item) => <li><strong>{item.name}</strong>{item.detail && <span>{item.detail}</span>}</li>)}</ul>
+      {readablePath(profile.cv) && <a class="text-link honors-cv" href={profile.cv}>See all honors in my CV</a>}
     </section>}
   </div>
 </SiteLayout>

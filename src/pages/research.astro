@@ -21,9 +21,9 @@ const projects = await listProjects();
           <div class="record-meta research-meta">
             {(record.institutionLogo || record.labLogo || record.institutionAbbreviation) && <div class="research-affiliation">
               {record.institutionLogo || record.labLogo ? <div class="research-emblems">
-                {record.institutionLogo && <MediaImage class="research-emblem" src={record.institutionLogo}
+                {record.institutionLogo && <MediaImage class="institution-emblem" src={record.institutionLogo}
                   alt={(record.institutionAbbreviation || record.institution) + ' emblem'} />}
-                {record.labLogo && <MediaImage class="research-emblem" src={record.labLogo} alt={record.lab ? record.lab + ' emblem' : 'Research unit emblem'} />}
+                {record.labLogo && <MediaImage class="institution-emblem" src={record.labLogo} alt={record.lab ? record.lab + ' emblem' : 'Research unit emblem'} />}
               </div> : record.institutionAbbreviation && <span class="research-institution" aria-hidden="true">{record.institutionAbbreviation}</span>}
             </div>}
           </div>

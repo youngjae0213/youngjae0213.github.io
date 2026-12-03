@@ -189,6 +189,11 @@ p { color: var(--text); }
 .record h3 { margin-block: 15px 8px; font-size: .96rem; }
 .record-meta { padding-top: .2rem; }
 .record-meta p { font-size: .9rem; color: var(--muted); }
+.education-record { grid-template-columns: clamp(8.5rem, 15vw, 13rem) minmax(0, 1fr); }
+.education-details { grid-column: 2; min-width: 0; }
+.education-emblem { justify-self: center; align-self: start; width: min(100%, clamp(5.5rem, 11vw, 9rem)); }
+.education-meta { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; margin-bottom: .55rem; color: var(--muted); font-size: .9rem; }
+.record .education-meta p { margin: 0; }
 .research-details { container-type: inline-size; min-width: 0; }
 .research-record h2 { text-wrap: balance; }
 .research-record .research-title-with-abbreviation { font-size: clamp(1.25rem, 4.3cqi, 2.35rem); }
@@ -196,9 +201,9 @@ p { color: var(--text); }
 .research-meta { display: grid; align-self: start; justify-items: center; }
 .research-affiliation { display: grid; justify-items: center; width: 100%; }
 .research-emblems { display: flex; flex-direction: column; gap: .85rem; width: min(100%, clamp(5.5rem, 10.2vw, 8.75rem)); }
-.research-emblem { display: grid; place-items: center; aspect-ratio: 1; }
-.research-emblem img { width: 100%; height: 100%; object-fit: contain; }
-.research-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
+.institution-emblem { display: grid; place-items: center; aspect-ratio: 1; }
+.institution-emblem img { width: 100%; height: 100%; object-fit: contain; }
+.institution-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
 .research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
 .record p + p, .record .record-label { margin-top: 6px; }
 .record p.record-label { color: var(--blue-dark); font-weight: 650; margin-bottom: 7px; }
@@ -211,6 +216,7 @@ p { color: var(--text); }
 .honors ul { padding: 0; margin-block: 15px 0; list-style: none; }
 .honors li { padding-block: 8px; }
 .honors li span { display: block; color: var(--muted); font-size: .92rem; }
+.honors-cv { display: inline-block; margin-top: .5rem; text-decoration: underline; text-underline-offset: .18em; }
 .bibliography-group h2 { font-size: 1.75rem; }
 .publication-item + .publication-item { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
 .publication-item h3 { font: 650 1.36rem/1.25 var(--sans); margin-bottom: 5px; }
@@ -278,6 +284,8 @@ p { color: var(--text); }
   .card-content { padding: 17px; }
   .record, .bibliography-group { grid-template-columns: 1fr; gap: 10px; }
   .record-meta { padding: 0; }
+  .education-details { grid-column: 1; }
+  .education-emblem { justify-self: start; }
   .research-affiliation { justify-items: start; }
   .research-emblems { margin-block-end: .25rem; }
   .record-meta p { display: inline; }

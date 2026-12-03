@@ -178,6 +178,7 @@ content:
         list: { collapsible: { collapsed: true, summary: "{fields.institution}" } }
         fields:
           - { name: institution, type: string, required: true }
+          - { name: institutionLogo, label: Institution emblem, type: image, options: { media: institution-emblems } }
           - { name: program, label: Degree or program, type: string, required: true }
           - { name: period, label: Attendance dates, type: string }
           - { name: location, type: string }
