@@ -1,0 +1,22 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+import { profile } from '../lib/content';
+---
+<SiteLayout title="About" description="Youngjae Lee’s academic background, research interests, and engineering direction.">
+  <div class="container page-space">
+    <PageHeading title="About" description="Engineering across devices, instruments, and computation." />
+    <div class="bio-layout">
+      <div class="prose">{profile.about.map((paragraph) => <p>{paragraph}</p>)}</div>
+      <section class="side-note">
+        <h2>Research interests</h2>
+        <ul class="pills">{profile.interests.map((item) => <li>{item}</li>)}</ul>
+        <div class="stacked-links">
+          <a class="text-link" href="/education/">Education</a>
+          <a class="text-link" href="/research/">Research experience</a>
+          <a class="text-link" href="/skills/">Technical skills</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</SiteLayout>

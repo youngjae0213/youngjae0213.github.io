@@ -1,0 +1,34 @@
+---
+import Icon from './Icon.astro';
+---
+<dialog class="lightbox" aria-label="Enlarged research image">
+  <div class="lightbox-inner">
+    <button class="icon-button" type="button" aria-label="Close enlarged image" autofocus><Icon name="close" /></button>
+    <img alt="" />
+    <p></p>
+  </div>
+</dialog>
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.lightbox');
+  const image = dialog?.querySelector('img');
+  const caption = dialog?.querySelector('p');
+  const close = dialog?.querySelector('button');
+  if (dialog && image && caption && close && typeof dialog.showModal === 'function') {
+    let trigger: HTMLAnchorElement | undefined;
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-expand]')) {
+      link.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        trigger = link;
+        image.src = link.href;
+        image.alt = link.dataset.alt ?? '';
+        caption.textContent = link.dataset.caption ?? '';
+        caption.hidden = !caption.textContent;
+        dialog.showModal();
+      });
+    }
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => trigger?.focus());
+  }
+</script>

@@ -1,0 +1,16 @@
+---
+const { name, size = 18 } = Astro.props;
+const paths: Record<string, string> = {
+  download: 'M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4',
+  moon: 'M20 15a8.5 8.5 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z',
+  sun: 'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+  menu: 'M4 6h16M4 12h16M4 18h16',
+  close: 'm6 6 12 12M18 6 6 18',
+  expand: 'M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4',
+  mail: 'M3 5h18v14H3zM3 6l9 7 9-7',
+};
+---
+<svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none"
+  stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d={paths[name]} />
+</svg>

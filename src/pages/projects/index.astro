@@ -1,0 +1,82 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { categories, tags, listProjects, idFromReference } from '../../lib/content';
+const projects = await listProjects();
+const usedCategories = new Set(projects.flatMap(({ data }) => data.categories.map(idFromReference)));
+const usedTags = new Set(projects.flatMap(({ data }) => data.tags.map(idFromReference)));
+---
+<SiteLayout title="Projects" description="Engineering and research projects in semiconductor devices, nanoscale instruments, photonics, and machine learning.">
+  <div class="container page-space">
+    <PageHeading title="Projects" description="Research, design, and implementation across devices, instrumentation, and computation." />
+    {projects.length > 0 && <>
+      <form class="project-filters" aria-label="Project filters" hidden>
+        <div class="filter-field"><label for="project-category">Category</label>
+          <select id="project-category" name="category">
+            <option value="">All categories</option>
+            {categories.filter(({ id }) => usedCategories.has(id)).map(({ id, name }) => <option value={id}>{name}</option>)}
+          </select>
+        </div>
+        <div class="filter-field"><label for="project-tag">Technical tag</label>
+          <select id="project-tag" name="tag">
+            <option value="">All tags</option>
+            {tags.filter(({ id }) => usedTags.has(id)).map(({ id, name }) => <option value={id}>{name}</option>)}
+          </select>
+        </div>
+        <button class="reset-button" type="reset">Clear filters</button>
+        <p id="project-count" role="status"></p>
+      </form>
+      <div id="project-list" class="projects-grid directory-grid" aria-label="Project results">
+        {projects.map((project) => <ProjectCard project={project} showTags />)}
+      </div>
+      <p id="project-empty" hidden>No projects match these filters.</p>
+    </>}
+  </div>
+</SiteLayout>
+<script>
+  const form = document.querySelector<HTMLFormElement>('.project-filters');
+  const category = document.querySelector<HTMLSelectElement>('#project-category');
+  const tag = document.querySelector<HTMLSelectElement>('#project-tag');
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-project]'));
+  const count = document.querySelector('#project-count');
+  const empty = document.querySelector<HTMLElement>('#project-empty');
+  if (form && category && tag && count && empty) {
+    form.hidden = false;
+    const update = (writeUrl: boolean) => {
+      let visible = 0;
+      for (const card of cards) {
+        const matches = (value: string, tokens?: string) => !value || (tokens ?? '').split(' ').includes(value);
+        card.hidden = !(matches(category.value, card.dataset.categories) && matches(tag.value, card.dataset.tags));
+        if (!card.hidden) visible++;
+      }
+      count.textContent = visible + (visible === 1 ? ' project' : ' projects');
+      empty.hidden = visible > 0;
+      if (writeUrl) {
+        const url = new URL(location.href);
+        for (const select of [category, tag]) {
+          if (select.value) url.searchParams.set(select.name, select.value);
+          else url.searchParams.delete(select.name);
+        }
+        history.replaceState(null, '', url);
+      }
+    };
+    const readUrl = () => {
+      const params = new URLSearchParams(location.search);
+      for (const select of [category, tag]) {
+        const requested = params.get(select.name);
+        select.value = Array.from(select.options).some(({ value }) => value === requested) ? requested! : '';
+      }
+      update(false);
+    };
+    readUrl();
+    form.addEventListener('submit', (event) => event.preventDefault());
+    form.addEventListener('change', () => update(true));
+    form.addEventListener('reset', (event) => {
+      event.preventDefault();
+      category.value = tag.value = '';
+      update(true);
+    });
+    window.addEventListener('popstate', readUrl);
+  }
+</script>

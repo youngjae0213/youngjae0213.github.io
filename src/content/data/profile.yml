@@ -1,0 +1,27 @@
+name: Youngjae Lee
+affiliation: Columbia University
+degree: M.S. in Mechanical Engineering
+description: Youngjae Lee is a Columbia University mechanical engineering graduate student interested in semiconductor devices, nanoscale fabrication, computational design, and physical AI.
+photo: /uploads/profile/youngjae-lee.webp
+photoAlt: Portrait of Youngjae Lee
+intro: I work across semiconductor devices, nanoscale fabrication, and AI-driven inverse design for optical and electronic hardware. I am also exploring physical AI, especially how sensing, feedback control, and machine learning can help robots perceive and act in the physical world.
+about:
+  - I am pursuing an M.S. in Mechanical Engineering at Columbia University with a concentration in Micro/Nanoscale Engineering. I expect to graduate in December 2027.
+  - My training in electronics engineering at Kyungpook National University led me to work on two-dimensional semiconductor devices and computational photonics. At POSTECH, I developed LabVIEW control and data acquisition for a quantum twisting microscope and worked on tunneling-device fabrication and characterization.
+  - I want to build systems that connect device physics, precise automation, and computation. I am particularly interested in physical AI, where the capabilities of a robot depend on the sensors, controls, and hardware it uses to interact with its environment.
+interests:
+  - Semiconductor Devices
+  - Micro/Nanoscale Engineering
+  - MEMS
+  - Robotics and Automation
+  - Physical AI
+  - Machine Learning
+  - Optics and Photonics
+emails:
+  - { label: Columbia University, address: yl6383@columbia.edu }
+  - { label: Personal, address: youngjae0213@gmail.com }
+social:
+  - { label: LinkedIn, url: https://www.linkedin.com/in/youngjae-lee0213/ }
+  - { label: GitHub, url: https://github.com/youngjae0213 }
+cv: /uploads/documents/cv.pdf
+resume: /uploads/documents/resume.pdf

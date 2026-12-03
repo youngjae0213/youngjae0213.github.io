@@ -1,0 +1,32 @@
+{
+  "name": "youngjae-lee-portfolio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "review": "astro dev --host 127.0.0.1 --mode review",
+    "build": "astro build",
+    "build:review": "astro build --mode review",
+    "preview": "astro preview --host 127.0.0.1",
+    "check": "astro check",
+    "check:site": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.0",
+    "astro": "^6.0.0",
+    "katex": "^0.16.22",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0",
+    "sharp": "^0.34.5",
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "7.2.0",
+    "typescript": "5.9.3"
+  }
+}

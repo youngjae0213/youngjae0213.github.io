@@ -1,0 +1,10 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+---
+<SiteLayout title="Page not found" noIndex>
+  <div class="container page-space">
+    <PageHeading title="Page not found" description="The requested page may have moved." />
+    <a class="button primary" href="/">Return home</a>
+  </div>
+</SiteLayout>

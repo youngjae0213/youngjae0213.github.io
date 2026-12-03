@@ -1,0 +1,18 @@
+---
+import { profile, safeUrl } from '../lib/content';
+const social = profile.social.filter((link) => safeUrl(link.url));
+---
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="footer-name" href="/">{profile.name}</a>
+      <p>{profile.degree} · {profile.affiliation}</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <a href="/education/">Education</a>
+      <a href="/skills/">Skills</a>
+      <a href="/contact/">Contact</a>
+      {social.map((link) => <a href={safeUrl(link.url)} rel="noopener noreferrer">{link.label}</a>)}
+    </nav>
+  </div>
+</footer>

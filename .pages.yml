@@ -1,0 +1,226 @@
+settings:
+  content:
+    merge: true
+
+media:
+  - name: project-images
+    label: Project and research images · public
+    input: public/uploads/projects
+    output: /uploads/projects
+    extensions: [jpg, jpeg, png, webp, svg]
+    rename: safe
+  - name: profile
+    label: Profile photos · public
+    input: public/uploads/profile
+    output: /uploads/profile
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+  - name: documents
+    label: CV, resume and project PDFs · public
+    input: public/uploads/documents
+    output: /uploads/documents
+    extensions: [pdf]
+    rename: false
+
+components:
+  figure:
+    type: object
+    fields:
+      - { name: image, label: Image, type: image, required: true, options: { media: project-images } }
+      - { name: alt, label: Alt text, type: string, required: true }
+      - { name: caption, label: Caption, type: string }
+      - { name: credit, label: Credit or source name, type: string }
+      - { name: source, label: Source URL, type: string }
+  link:
+    type: object
+    fields:
+      - { name: label, type: string, required: true }
+      - { name: url, label: URL, type: string, required: true }
+  document:
+    type: object
+    fields:
+      - { name: label, type: string, required: true }
+      - { name: file, type: file, required: true, options: { media: documents, extensions: [pdf] } }
+
+content:
+  - name: profile
+    label: Home, about, and contact
+    type: file
+    path: src/content/data/profile.yml
+    fields:
+      - { name: name, label: Display name, type: string, required: true }
+      - { name: affiliation, type: string, required: true }
+      - { name: degree, label: Current degree, type: string, required: true }
+      - { name: description, label: Search and sharing description, type: text, required: true }
+      - { name: photo, label: Profile photo, type: image, options: { media: profile } }
+      - { name: photoAlt, label: Profile photo alt text, type: string }
+      - { name: intro, label: Home introduction, type: text, required: true }
+      - { name: about, label: About paragraphs, type: text, list: true }
+      - { name: interests, label: Research interests, type: string, list: true }
+      - name: emails
+        label: Public email addresses
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string, required: true }
+          - { name: address, label: Email address, type: string, required: true }
+      - { name: social, label: Professional links, component: link, list: true }
+      - { name: cv, label: CV PDF, type: file, options: { media: documents, extensions: [pdf] } }
+      - { name: resume, label: Resume PDF, type: file, options: { media: documents, extensions: [pdf] } }
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/content/projects
+    format: yaml-frontmatter
+    filename: { template: "{primary}.md", field: create }
+    subfolders: false
+    view:
+      primary: title
+      fields: [title, institution, published, featured, order]
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: shortTitle, label: Optional card title, type: string }
+      - { name: subtitle, type: string }
+      - { name: summary, label: Card summary and search description, type: text, required: true }
+      - { name: status, type: string }
+      - { name: duration, label: Duration, type: string }
+      - { name: institution, label: Institution or organization, type: string }
+      - { name: role, label: My role, type: string }
+      - { name: team, label: Team members, type: string, list: true }
+      - { name: categories, type: reference, required: true, options: { collection: categories, multiple: true, min: 1, label: "{fields.name}", search: name } }
+      - { name: tags, label: Technical tags, type: reference, options: { collection: tags, multiple: true, label: "{fields.name}", search: name } }
+      - { name: order, label: Display order, type: number, default: 100 }
+      - { name: featured, label: Feature on home page, type: boolean, default: false }
+      - name: published
+        label: Show on public website
+        description: The repository is public even when this switch is off. Save only material cleared for public viewing.
+        type: boolean
+        default: false
+      - { name: cover, label: Cover image, component: figure }
+      - name: body
+        label: Project write-up
+        type: rich-text
+        options:
+          media: project-images
+          snippets:
+            - label: Research project outline
+              format: markdown
+              source: |
+                ## Overview
+
+                ## Background
+
+                ## Problem Statement
+
+                ## Objective
+
+                ## Methodology
+
+                ## System Design
+
+                ## Implementation
+
+                ## My Contributions
+
+                ## Results
+
+                ## Key Achievements
+
+                ## Challenges and Lessons Learned
+
+                ## Future Work
+      - { name: figures, label: Graphs and figures, component: figure, list: true }
+      - { name: gallery, label: Image gallery, component: figure, list: true }
+      - { name: videos, label: Video links, component: link, list: true }
+      - { name: documents, label: PDF documents, component: document, list: true }
+      - { name: github, label: GitHub repository URL, type: string }
+      - { name: references, label: Publications and references, component: link, list: true }
+      - { name: links, label: Additional external links, component: link, list: true }
+
+  - name: categories
+    label: Project categories
+    type: collection
+    path: src/content/data/categories
+    filename: { template: "{primary}.yml", field: create }
+    subfolders: false
+    view: { primary: name, fields: [name, order] }
+    fields:
+      - { name: name, label: Category name, type: string, required: true }
+      - { name: order, label: Display order, type: number, default: 100 }
+
+  - name: tags
+    label: Project tags
+    type: collection
+    path: src/content/data/tags
+    filename: { template: "{primary}.yml", field: create }
+    subfolders: false
+    view: { primary: name, fields: [name] }
+    fields:
+      - { name: name, label: Tag name, type: string, required: true }
+
+  - name: academic-record
+    label: Education, research, publications and skills
+    type: file
+    path: src/content/data/records.yml
+    fields:
+      - name: education
+        label: Education
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.institution}" } }
+        fields:
+          - { name: institution, type: string, required: true }
+          - { name: program, label: Degree or program, type: string, required: true }
+          - { name: period, label: Attendance dates, type: string }
+          - { name: location, type: string }
+          - { name: details, label: Concentration and other details, type: string, list: true }
+          - { name: coursework, label: Relevant coursework, type: string, list: true }
+      - name: research
+        label: Research experience
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.institution}" } }
+        fields:
+          - { name: institution, type: string, required: true }
+          - { name: lab, label: Lab, type: string }
+          - { name: role, type: string, required: true }
+          - { name: period, type: string }
+          - { name: summary, label: Topics and objective, type: text, required: true }
+          - { name: contributions, label: Contributions and results, type: text, list: true }
+          - { name: tools, label: Techniques and equipment, type: string, list: true }
+          - { name: projects, label: Related projects, type: reference, options: { collection: projects, multiple: true, label: "{fields.title}", search: title } }
+          - { name: images, label: Figures and photos, component: figure, list: true }
+      - name: publications
+        label: Publications and presentations
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
+        fields:
+          - { name: title, type: string, required: true }
+          - name: type
+            label: Publication type
+            type: select
+            required: true
+            options:
+              values: [Journal Publication, Conference Publication, Conference Presentation, Poster Presentation, Research Report]
+          - { name: authors, type: string }
+          - { name: venue, label: Journal or event, type: string }
+          - { name: date, label: Publication or presentation date, type: string }
+          - { name: detail, label: "Volume, type or pages", type: string }
+          - { name: doi, label: DOI, type: string }
+          - { name: pdf, label: PDF, type: file, options: { media: documents, extensions: [pdf] } }
+          - { name: url, label: External URL, type: string }
+      - name: skills
+        label: Technical skills
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.category}" } }
+        fields:
+          - { name: category, type: string, required: true }
+          - { name: items, label: Skills or equipment, type: string, list: true }
+      - name: honors
+        label: Academic honors
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+        fields:
+          - { name: name, type: string, required: true }
+          - { name: detail, label: Awarding institution and date, type: string }

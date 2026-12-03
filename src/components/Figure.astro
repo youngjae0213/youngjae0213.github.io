@@ -1,0 +1,19 @@
+---
+import MediaImage from './MediaImage.astro';
+import Icon from './Icon.astro';
+import { safeUrl } from '../lib/content';
+
+const { figure, hero = false, zoom = true } = Astro.props;
+const source = safeUrl(figure.source);
+---
+<figure class:list={['research-figure', { 'project-cover': hero }]}>
+  {zoom ? <a class="zoom-trigger" href={figure.image} data-expand data-alt={figure.alt} data-caption={figure.caption}>
+    <MediaImage src={figure.image} alt={figure.alt} eager={hero} />
+    <span class="zoom-glyph"><Icon name="expand" /><span class="sr-only">Enlarge image</span></span>
+  </a> : <MediaImage src={figure.image} alt={figure.alt} eager={hero} />}
+  {(figure.caption || figure.credit || source) && <figcaption>
+    {figure.caption}{figure.caption && (figure.credit || source) && ' '}
+    {figure.credit}{figure.credit && source && ' · '}
+    {source && <a href={source} rel="noopener noreferrer">Source</a>}
+  </figcaption>}
+</figure>

@@ -1,0 +1,79 @@
+education:
+  - institution: Columbia University
+    program: M.S. in Mechanical Engineering
+    period: Expected December 2027
+    location: New York, NY
+    details: [Concentration in Micro/Nanoscale Engineering]
+  - institution: Pohang University of Science and Technology (POSTECH)
+    program: Graduate study in Semiconductor Technology
+    period: February – July 2026
+    location: Pohang, Republic of Korea
+    kind: study
+    details: [Integrated M.S./Ph.D. program enrollment]
+    coursework: [Solid-State Physics]
+  - institution: Kyungpook National University
+    program: B.S. in Electronics Engineering and B.E. in Semiconductor Specialization Convergence Major
+    period: March 2020 – February 2026
+    location: Daegu, Republic of Korea
+    coursework: [Semiconductor Devices, Electronic Circuits, Optoelectronics, Deep Learning Programming, IC Process]
+research:
+  - institution: POSTECH
+    role: Graduate Student Researcher
+    period: February – July 2026
+    summary: Instrument automation and electrical characterization for momentum-resolved spectroscopy of two-dimensional materials.
+    contributions:
+      - Developed LabVIEW control and data acquisition for a home-built quantum twisting microscope, including PI feedback, twist-angle rotation, XY scanning, and signal averaging.
+      - Fabricated tunneling devices incorporating two-dimensional semiconductors and analyzed current–voltage and differential-conductance characteristics.
+    tools: [LabVIEW, PI feedback, Electrical characterization]
+    projects: [src/content/projects/quantum-twisting-microscope.md]
+  - institution: Kyungpook National University
+    role: Undergraduate Researcher
+    period: March 2025 – February 2026
+    summary: Probabilistic inverse design of nanoporous optical cavities for structural color.
+    contributions:
+      - Generated optical transmittance spectra with finite-difference time-domain simulation.
+      - Developed a mixture density network for mapping target optical responses to candidate device structures.
+    tools: [Ansys Lumerical FDTD, Python, Mixture density networks]
+    projects: [src/content/projects/fabry-perot-inverse-design.md]
+publications:
+  - title: Probabilistic Inverse Design of Nanoporous Fabry–Perot Color Filters via Mixture Density Networks
+    type: Journal Publication
+    authors: H. J. Cho, Y. Lee, K. W. Jeong, D. Lee, and Y. S. Do
+    venue: ACS Applied Optical Materials
+    date: July 2026
+    detail: "Vol. 4, no. 7, pp. 2155–2164"
+    doi: 10.1021/acsaom.6c00260
+  - title: Artificial Neural Network Modeling of Porous Fabry–Perot Cavity
+    type: Conference Presentation
+    authors: Youngjae Lee et al.
+    venue: 2nd Korea Meeting on Information Display (KMiD)
+    date: January 2026
+    detail: Oral presentation
+  - title: Artificial Neural Network Modeling of Porous Fabry–Perot Cavity
+    type: Poster Presentation
+    authors: Youngjae Lee et al.
+    venue: KNU-EE Research Congress
+    date: July 2025
+  - title: WSe₂/MoS₂ Photodiode Utilizing Dual-Gate Field Doping
+    type: Poster Presentation
+    authors: Youngjae Lee et al.
+    venue: KNU Research Congress
+    date: June 2025
+  - title: Visible Light Photodetector Using WSe₂/MoS₂ Heterostructure
+    type: Poster Presentation
+    authors: Youngjae Lee et al.
+    venue: KNU Research Congress
+    date: December 2024
+skills:
+  - { category: Programming, items: [Python, MATLAB, LabVIEW] }
+  - { category: Engineering Software, items: [Synopsys Sentaurus TCAD, Ansys Lumerical FDTD, OriginLab] }
+  - { category: Semiconductor Fabrication, items: [Mechanical exfoliation, PDMS-assisted transfer, Oxygen plasma treatment, Spin coating] }
+  - { category: Experimental Characterization, items: [Current–voltage measurements, Differential conductance, Photodetector response and noise, Raman spectroscopy, AFM and conductive AFM] }
+  - { category: Mechanical Design, items: [] }
+  - { category: Robotics & Control, items: [PI feedback control, Automated rotation and XY positioning, Instrument control and data acquisition] }
+  - { category: Machine Learning & Data Science, items: [Mixture density networks, Random forests, Feature engineering, Imbalanced classification] }
+  - { category: Laboratory Equipment, items: [Jupiter XR AFM, WITec alpha300 R, PLASOL PS-150, ACE-200 spin coater] }
+honors:
+  - { name: National Science and Engineering Scholarship, detail: "Korea Student Aid Foundation · 2024–2025" }
+  - { name: Best Poster Award, detail: "KNU-EE Research Congress · July 2025" }
+  - { name: Excellence Award, detail: "PBL-Based Semiconductor Project Competition · December 2024" }

@@ -1,0 +1,67 @@
+---
+import Icon from './Icon.astro';
+import { profile } from '../lib/content';
+const links = [
+  ['About', '/about/'], ['Research', '/research/'], ['Projects', '/projects/'],
+  ['Publications', '/publications/'], ['CV', '/cv/'], ['Contact', '/contact/'],
+];
+const active = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="/" aria-label={profile.name + ' · Home'}>
+      <span class="monogram" aria-hidden="true">YL</span><span>{profile.name}</span>
+    </a>
+    <nav aria-label="Main navigation" id="main-navigation">
+      {links.map(([label, href]) => <a href={href} aria-current={active.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+    </nav>
+    <div class="header-buttons">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" hidden>
+        <span class="theme-light"><Icon name="moon" /></span>
+        <span class="theme-dark"><Icon name="sun" /></span>
+      </button>
+      <button class="icon-button mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation"
+        aria-controls="main-navigation" aria-expanded="false" hidden><Icon name="menu" /></button>
+    </div>
+  </div>
+</header>
+<script>
+  const mode = document.getElementById('theme-toggle');
+  if (mode) {
+    mode.hidden = false;
+    const preference = window.matchMedia('(prefers-color-scheme: dark)');
+    const getMode = () => document.documentElement.dataset.theme ?? (preference.matches ? 'dark' : 'light');
+    const updateThemeLabel = () => {
+      const label = getMode() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+      mode.setAttribute('aria-label', label);
+      mode.title = label;
+    };
+    updateThemeLabel();
+    preference.addEventListener('change', updateThemeLabel);
+    mode.addEventListener('click', () => {
+      const next = getMode() === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('portfolio-theme', next); } catch {}
+      updateThemeLabel();
+    });
+  }
+
+  const menu = document.getElementById('mobile-menu');
+  const nav = document.getElementById('main-navigation');
+  if (menu && nav) {
+    menu.hidden = false;
+    nav.classList.add('menu-enabled');
+    const setMenu = (open: boolean) => {
+      menu.setAttribute('aria-expanded', String(open));
+      menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      nav.classList.toggle('is-open', open);
+    };
+    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+  }
+</script>

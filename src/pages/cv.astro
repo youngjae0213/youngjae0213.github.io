@@ -1,0 +1,36 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+import Icon from '../components/Icon.astro';
+import { profile } from '../lib/content';
+import { documentDate, readablePath } from '../lib/media';
+const docs = [
+  { name: 'Curriculum vitae', downloadLabel: 'Download CV', path: profile.cv, date: documentDate(profile.cv, profile.cvDate) },
+  { name: 'Resume', downloadLabel: 'Download Resume', path: profile.resume, date: documentDate(profile.resume, profile.resumeDate) },
+].filter((doc) => readablePath(doc.path));
+const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', {
+  dateStyle: 'long', timeZone: 'UTC',
+}).format(new Date(date + 'T00:00:00Z'));
+---
+<SiteLayout title="CV & Resume" description="View and download Youngjae Lee’s curriculum vitae and resume.">
+  <div class="container page-space">
+    <PageHeading title="CV & resume" />
+    <div class="document-grid">
+      {docs.map((doc) => <article class="document-card">
+        <div class="document-icon" aria-hidden="true">PDF</div>
+        <h2>{doc.name}</h2>
+        {doc.date && <p>Updated <time datetime={doc.date}>{formatDate(doc.date)}</time></p>}
+        <div class="actions">
+          <a class="button primary" href={doc.path}>View PDF</a>
+          <a class="button secondary" href={doc.path} download>{doc.downloadLabel} <Icon name="download" size={16} /></a>
+        </div>
+      </article>)}
+    </div>
+    {docs[0]?.path && <details class="document-preview">
+      <summary>Preview {docs[0].name.toLowerCase()}</summary>
+      <object data={docs[0].path + '#toolbar=0'} type="application/pdf" aria-label={docs[0].name + ' preview'}>
+        <p><a href={docs[0].path}>Open PDF</a></p>
+      </object>
+    </details>}
+  </div>
+</SiteLayout>

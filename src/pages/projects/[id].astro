@@ -1,0 +1,74 @@
+---
+import { render } from 'astro:content';
+import 'katex/dist/katex.min.css';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Figure from '../../components/Figure.astro';
+import Lightbox from '../../components/Lightbox.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { categoryName, idFromReference, listProjects, safeUrl, tagName, type Project } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const projects = await listProjects();
+  return projects.map((project) => {
+    const keys = new Set(project.data.categories.map(idFromReference));
+    const related = projects.filter((other) => other.id !== project.id
+      && other.data.categories.some((ref) => keys.has(idFromReference(ref)))).slice(0, 3);
+    return { params: { id: project.id }, props: { project, related } };
+  });
+}
+const { project, related } = Astro.props as { project: Project; related: Project[] };
+const { Content } = await render(project);
+const { data } = project;
+const categoryIds = data.categories.map(idFromReference);
+const tagIds = data.tags.map(idFromReference);
+const facts = [
+  ['Role', data.role], ['Institution', data.institution], ['Duration', data.duration],
+  ['Status', data.status], ['Team', data.team?.join(', ')],
+].filter(([, value]) => value);
+const github = safeUrl(data.github);
+const externalLinks = [...(data.references ?? []), ...(data.links ?? [])].filter((link) => safeUrl(link.url));
+const documents = data.documents ?? [];
+const videos = (data.videos ?? []).filter((video) => safeUrl(video.url));
+const galleries = [['Research figures', data.figures], ['Image gallery', data.gallery]] as const;
+---
+<SiteLayout title={data.title} description={data.summary} socialImage={data.cover?.image}>
+
+  <div class="container page-space project-page">
+    <a class="back-link" href="/projects/">All projects</a>
+    <PageHeading title={data.title} description={data.subtitle || data.summary} kicker={categoryName(categoryIds[0])} />
+    {data.cover && <Figure figure={data.cover} hero />}
+    <div class="detail-grid">
+      <div class="project-body prose">
+        {project.body?.trim() && <Content />}
+        {galleries.map(([title, figures]) => !!figures?.length && <section class="project-media">
+          <h2>{title}</h2>
+          <div class="figure-grid">{figures.map((figure) => <Figure figure={figure} />)}</div>
+        </section>)}
+        {(github || externalLinks.length > 0 || documents.length > 0 || videos.length > 0) && <section class="project-resources">
+          <h2>Project resources</h2>
+          <ul>
+            {github && <li><a href={github} rel="noopener noreferrer">GitHub repository</a></li>}
+            {externalLinks.map((item) => <li><a href={safeUrl(item.url)} rel="noopener noreferrer">{item.label}</a></li>)}
+            {documents.map((item) => <li><a href={item.file}>{item.label} (PDF)</a></li>)}
+            {videos.map((item) => <li><a href={safeUrl(item.url)} rel="noopener noreferrer">{item.label}</a></li>)}
+          </ul>
+        </section>}
+      </div>
+      <aside class="project-aside" aria-label="Project details">
+        {facts.length > 0 && <dl>{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}
+        <h2>Categories</h2>
+        <ul class="pills">{categoryIds.map((id) => <li><a href={'/projects/?category=' + encodeURIComponent(id)}>{categoryName(id)}</a></li>)}</ul>
+        {tagIds.length > 0 && <>
+          <h2>Tools and techniques</h2>
+          <ul class="pills">{tagIds.map((id) => <li><a href={'/projects/?tag=' + encodeURIComponent(id)}>{tagName(id)}</a></li>)}</ul>
+        </>}
+      </aside>
+    </div>
+    {related.length > 0 && <section class="related-projects">
+      <div class="section-heading"><h2>Related projects</h2></div>
+      <div class="projects-grid">{related.map((entry) => <ProjectCard project={entry} />)}</div>
+    </section>}
+  </div>
+  <Lightbox />
+</SiteLayout>

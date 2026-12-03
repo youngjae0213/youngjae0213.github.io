@@ -1,0 +1,11 @@
+---
+import { assetVariant, imagePath, rasterExtension, readablePath } from '../lib/media';
+const { src, alt, class: className, eager = false } = Astro.props;
+if (src && (!imagePath.test(src) || !readablePath(src))) throw new Error('Missing or invalid image: ' + src);
+const optimized = src && rasterExtension.test(src);
+---
+{src && <picture class={className}>
+  {optimized && <source media="(max-width: 620px)" srcset={assetVariant(src, 480)} type="image/webp" />}
+  <img src={optimized ? assetVariant(src, 960) : src} alt={alt ?? ''}
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async" />
+</picture>}
