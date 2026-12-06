@@ -47,8 +47,9 @@ research:
     period: March 2025 – February 2026
     summary: Probabilistic inverse design of nanoporous optical cavities for structural color.
     contributions:
-      - Generated optical transmittance spectra with finite-difference time-domain simulation.
-      - Developed a mixture density network for mapping target optical responses to candidate device structures.
+      - Designed and implemented MIDAS, linking probabilistic inverse design, forward spectrum prediction and color evaluation.
+      - Generated 22,491 optical transmittance spectra using Ansys Lumerical FDTD.
+      - Built the forward neural network, deterministic inverse network and mixture density network in PyTorch.
     tools: [Ansys Lumerical FDTD, Python, Mixture density networks]
     projects: [src/content/projects/fabry-perot-inverse-design.md]
 publications:

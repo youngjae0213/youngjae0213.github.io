@@ -2,11 +2,11 @@
 published: true
 title: Inverse Design of Nanoporous Color Filters
 shortTitle: Inverse Design of Fabry–Pérot Cavities
-subtitle: I generated 22,491 simulated spectra and developed a model to find multiple Fabry–Pérot cavity designs for a target spectrum.
-summary: Generated 22,491 simulated spectra and developed a probabilistic model to find multiple filter geometries for a target spectrum.
+subtitle: I built MIDAS, a framework that proposes and screens Fabry–Pérot cavity designs for a target optical spectrum.
+summary: Built the MIDAS inverse-design framework and its neural networks, and generated 22,491 simulated spectra for training and evaluation.
 institution: Kyungpook National University
 duration: March 2025 – February 2026
-role: Undergraduate researcher · optical simulation and inverse modeling
+role: Undergraduate researcher · framework, simulation and neural network development
 categories: [src/content/data/categories/optics-photonics.yml, src/content/data/categories/machine-learning-ai.yml, src/content/data/categories/micro-nanoscale-engineering.yml]
 tags: [src/content/data/tags/fdtd.yml, src/content/data/tags/python.yml, src/content/data/tags/inverse-design.yml, src/content/data/tags/structural-color.yml]
 featured: true
@@ -27,8 +27,9 @@ links:
 
 ## My contributions
 
+- **Designed and implemented the MIDAS framework.** I connected the inverse model, forward surrogate and color-difference calculation so a target spectrum could be used to generate and screen candidate filter geometries.
 - **Generated 22,491 transmittance spectra** using finite-difference time-domain (FDTD) simulations in Ansys Lumerical. I varied pore radius, pore spacing and cavity thickness, with the silver layers held fixed. Each simulation supplied a transmittance curve from 400 to 700 nm.
-- **Developed a mixture density network (MDN) in PyTorch** that maps a target spectrum to distributions over geometry parameters. Sampling those distributions yields several candidate filters for the same target.
+- **Developed the neural networks in PyTorch.** I built the forward neural network (FNN) for predicting spectra, the deterministic inverse neural network (INN) for predicting one geometry, and the mixture density network (MDN) for generating multiple geometries for a target spectrum.
 
 I presented this work at the Korea Meeting on Information Display (KMiD) in January 2026. Hyo Jong Cho and I contributed equally to the journal article in *ACS Applied Optical Materials*.
 
@@ -38,7 +39,7 @@ The filter uses a nanoporous anodic aluminum oxide cavity between two silver lay
 
 ## How candidate filters were evaluated
 
-The MDN started with a target spectrum and proposed candidate geometries. The study used a forward neural network (FNN) to screen candidates quickly by predicting their spectra from their geometry. Target and predicted spectra were converted to CIE Lab to compare perceived color using **ΔE<sub>2000</sub>**. FDTD re-simulations checked the optical response of the proposed structures.
+The MDN started with a target spectrum and proposed candidate geometries. The FNN screened candidates quickly by predicting their spectra from their geometry. Target and predicted spectra were converted to CIE Lab to compare perceived color using **ΔE<sub>2000</sub>**. FDTD re-simulations checked the optical response of the proposed structures.
 
 ## Published validation
 
