@@ -126,9 +126,9 @@ p { color: var(--text); }
 .page-heading h1 { font-size: clamp(3rem, 6.6vw, 5.4rem); }
 .page-heading .eyebrow { margin-bottom: .72rem; }
 .lede { margin-top: 14px; font-size: clamp(1rem, 2.6vw, 1.2rem); max-width: 67ch; color: var(--muted); text-wrap: pretty; }
-.wide-page-heading .page-heading,
-.wide-page-heading .lede { max-width: none; }
-.wide-page-heading .lede { font-size: clamp(1rem, 2vw, 1.15rem); }
+.wide-page-heading .page-heading { max-width: none; }
+.wide-page-heading .lede,
+.project-page .page-heading .lede { max-width: none; font-size: clamp(1rem, 2vw, 1.15rem); }
 .project-filters { display: flex; align-items: end; gap: 12px 20px; flex-wrap: wrap; background: var(--hero); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 16px; margin-bottom: 25px; }
 .project-filters .filter-field { flex: 1 1 170px; width: 100%; display: grid; gap: 5px; font-size: .9rem; font-weight: 650; }
