@@ -1,9 +1,9 @@
 ---
 published: true
-title: Deep Learning-Based Inverse Design of Porous Fabry–Pérot Cavities
+title: Inverse Design of Nanoporous Color Filters
 shortTitle: Inverse Design of Fabry–Pérot Cavities
-subtitle: Probabilistic inverse design of structural color filters
-summary: Optical simulation and probabilistic learning to identify multiple cavity structures that can produce a target optical response.
+subtitle: I generated 22,491 simulated spectra and developed a model to find multiple Fabry–Pérot cavity designs for a target spectrum.
+summary: Generated 22,491 simulated spectra and developed a probabilistic model to find multiple filter geometries for a target spectrum.
 institution: Kyungpook National University
 duration: March 2025 – February 2026
 role: Undergraduate researcher · optical simulation and inverse modeling
@@ -12,22 +12,34 @@ tags: [src/content/data/tags/fdtd.yml, src/content/data/tags/python.yml, src/con
 featured: true
 order: 20
 cover:
-  image: /uploads/projects/optics.webp
-  alt: Illustration of a light beam traversing a layered optical cavity
-  caption: Concept illustration of layered optical media and reflected light.
+  image: /uploads/projects/aao-color-filter-inverse-design.webp
+  alt: Two filter cross-sections with different pore sizes and cavity thicknesses lead to two nearly overlapping illustrative transmittance spectra.
+  caption: Different nanoporous cavities can transmit similar spectra. The two curves and cross-sections are schematic.
 references:
-  - label: Journal article · ACS Applied Optical Materials
+  - label: Journal article and Supporting Information · ACS Applied Optical Materials
     url: https://doi.org/10.1021/acsaom.6c00260
+links:
+  - label: Forward spectrum prediction · GitHub
+    url: https://github.com/youngjae0213/AAO-Color-Filter-Forward-Neural-Network
+  - label: Probabilistic inverse design and synthetic demo · GitHub
+    url: https://github.com/youngjae0213/AAO-Color-Filter-Inverse-Neural-Network
 ---
 
-## Overview
+## My contributions
 
-In structural color design, multiple combinations of geometric parameters may yield similar optical spectra. This project explored a probabilistic model that returns candidate cavity designs for a target spectrum.
+- **Generated 22,491 transmittance spectra** using finite-difference time-domain (FDTD) simulations in Ansys Lumerical. I varied pore radius, pore spacing and cavity thickness, with the silver layers held fixed. Each simulation supplied a transmittance curve from 400 to 700 nm.
+- **Developed a mixture density network (MDN) in PyTorch** that maps a target spectrum to distributions over geometry parameters. Sampling those distributions yields several candidate filters for the same target.
 
-## My Contributions
+I presented this work at the Korea Meeting on Information Display (KMiD) in January 2026. Hyo Jong Cho and I contributed equally to the journal article in *ACS Applied Optical Materials*.
 
-I generated a dataset of 22,491 optical transmittance spectra with finite-difference time-domain simulations. I developed a mixture density network approach to model the relationship between a target optical response and candidate structural parameters.
+## Why the design has multiple answers
 
-## Research Output
+The filter uses a nanoporous anodic aluminum oxide cavity between two silver layers. Changing the pore size and spacing changes how light travels through the cavity, and changing the cavity thickness can compensate for those effects. Two different geometries can therefore transmit very similar spectra. A model trained to predict one geometry can average across possible designs and return a structure whose spectrum misses the target.
 
-The work was published in *ACS Applied Optical Materials* as “Probabilistic Inverse Design of Nanoporous Fabry–Perot Color Filters via Mixture Density Networks.”
+## How candidate filters were evaluated
+
+The MDN started with a target spectrum and proposed candidate geometries. The study used a forward neural network (FNN) to screen candidates quickly by predicting their spectra from their geometry. Target and predicted spectra were converted to CIE Lab to compare perceived color using **ΔE<sub>2000</sub>**. FDTD re-simulations checked the optical response of the proposed structures.
+
+## Published validation
+
+The article’s Supporting Information reports that **71.8% of 3,374 independent test targets** met the color-match criterion of ΔE<sub>2000</sub> ≤ 2 when the proposed structures were evaluated with FDTD. The median ΔE<sub>2000</sub> was **0.88**. These are the study’s simulation results for the sampled geometry range. [Supporting Information, Table S2](https://doi.org/10.1021/acsaom.6c00260)
