@@ -5,6 +5,7 @@ summary: >-
   Evaluated whether account-history features improve Random Forest detection of
   money laundering on IBM’s synthetic HI-Small transaction dataset.
 role: Feature engineering and model evaluation
+released: November 2026
 team: []
 categories:
   - src/content/data/categories/machine-learning-ai.yml

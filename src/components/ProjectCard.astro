@@ -2,7 +2,7 @@
 import MediaImage from './MediaImage.astro';
 import { categoryName, idFromReference, projectUrl, tagName, type Project } from '../lib/content';
 const { project, showTags = false } = Astro.props as { project: Project; showTags?: boolean };
-const { data, id } = project;
+const { data, id, timing } = project;
 const categoryIds = data.categories.map(idFromReference);
 const tagIds = data.tags.map(idFromReference);
 ---
@@ -10,7 +10,10 @@ const tagIds = data.tags.map(idFromReference);
   <a href={projectUrl(id)} class="project-card-link">
     {data.cover && <div class="card-art"><MediaImage src={data.cover.image} alt="" /></div>}
     <div class="card-content">
-      <p class="card-category">{categoryName(categoryIds[0])}</p>
+      <div class="card-meta">
+        <p class="card-category">{categoryName(categoryIds[0])}</p>
+        {timing.years && <p class="card-year">{timing.years}</p>}
+      </div>
       <h3>{data.shortTitle || data.title}</h3>
       <p class="card-summary">{data.summary}</p>
       <span class="card-action" aria-hidden="true">View project</span>

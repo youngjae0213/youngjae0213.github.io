@@ -55,6 +55,30 @@ export const tags = loadTaxonomy('tags');
 export const categoryName = (id: string) => categories.find((item) => item.id === id)?.name ?? id;
 export const tagName = (id: string) => tags.find((item) => item.id === id)?.name ?? id;
 
+const months = 'January February March April May June July August September October November December'.split(' ');
+const shortMonths = months.map((month) => month.slice(0, 3).toLowerCase());
+const monthNames = [...months, ...shortMonths].join('|');
+const projectDate = new RegExp('\\b(?:(' + monthNames + ')\\.?\\s+)?(\\d{4})\\b', 'gi');
+
+function projectTiming(duration?: string | null, released?: string | null) {
+  const workDates = [...(duration ?? '').matchAll(projectDate)];
+  const dates = workDates.length ? workDates : [...(released ?? '').matchAll(projectDate)];
+  const end = dates.at(-1);
+  if (!end) return { sortDate: 0, years: undefined };
+
+  const startYear = dates[0][2];
+  const [, endMonth, endYear] = end;
+  if (workDates.length && /\b(?:present|ongoing)\s*$/i.test(duration ?? '')) {
+    return { sortDate: Number.MAX_SAFE_INTEGER, years: startYear + '–Present' };
+  }
+
+  const month = endMonth ? shortMonths.indexOf(endMonth.slice(0, 3).toLowerCase()) + 1 : 0;
+  return {
+    sortDate: Number(endYear) * 100 + month,
+    years: startYear === endYear ? endYear : startYear + '–' + endYear,
+  };
+}
+
 export async function listProjects() {
   const canonical = await getCollection('projects', (entry) => reviewing || entry.data.published);
   const drafts = reviewing ? (await getCollection('reviewProjects')) : [];
@@ -69,8 +93,9 @@ export async function listProjects() {
         }
       }
     }
-    return entry;
-  }).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+    return { ...entry, timing: projectTiming(entry.data.duration, entry.data.released) };
+  }).sort((a, b) => b.timing.sortDate - a.timing.sortDate || a.data.order - b.data.order
+    || a.data.title.localeCompare(b.data.title));
 }
 export type Project = Awaited<ReturnType<typeof listProjects>>[number];
 export const projectUrl = (id: string) => '/projects/' + id + '/';

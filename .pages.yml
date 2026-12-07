@@ -92,13 +92,14 @@ content:
       - { name: subtitle, type: string }
       - { name: summary, label: Card summary and search description, type: text, required: true }
       - { name: status, type: string }
-      - { name: duration, label: Duration, type: string }
+      - { name: duration, label: Duration, type: string, description: "Use Month YYYY – Month YYYY or Month YYYY – Present." }
+      - { name: released, label: Release date, type: string, description: "Use Month YYYY for a public release when the work period is unavailable." }
       - { name: institution, label: Institution or organization, type: string }
       - { name: role, label: My role, type: string }
       - { name: team, label: Team members, type: string, list: true }
       - { name: categories, type: reference, required: true, options: { collection: categories, multiple: true, min: 1, label: "{fields.name}", search: name } }
       - { name: tags, label: Technical tags, type: reference, options: { collection: tags, multiple: true, label: "{fields.name}", search: name } }
-      - { name: order, label: Display order, type: number, default: 100 }
+      - { name: order, label: Tie-break order, type: number, default: 100 }
       - { name: featured, label: Feature on home page, type: boolean, default: false }
       - name: published
         label: Show on public website

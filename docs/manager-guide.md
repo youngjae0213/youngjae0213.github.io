@@ -30,7 +30,7 @@
 2. 기간, 기관, 팀, 본인의 역할, 기술 태그를 필요한 만큼 입력합니다. 카테고리와 태그는 여러 개 고를 수 있습니다.
 3. **Project write-up**에 연구 목적, 방법, 개인 기여, 확인된 결과를 작성합니다. 편집기에서 **Research project outline**을 선택하거나 [프로젝트 템플릿](project-template.md)을 사용합니다. 본문이 비어 있는 섹션 제목은 빌드할 때 자동으로 숨겨집니다.
 4. **Cover image**, **Graphs and figures**, **Image gallery**에서 파일을 선택합니다. 이미지에 대체 텍스트를 쓰고, 연구 그림에는 캡션과 출처를 입력합니다. **PDF documents**에는 열람 가능한 파일을, **Video links**에는 외부 동영상 링크를, **GitHub repository URL**에는 저장소 링크를 넣습니다.
-5. 홈에 표시하려면 **Feature on home page**를 켭니다. **Display order**의 숫자가 작은 항목이 먼저 표시되며 홈에는 대표 프로젝트 중 처음 세 개가 나옵니다.
+5. **Duration**에는 `March 2025 – February 2026` 또는 `March 2026 – Present`처럼 입력합니다. 기간을 모를 때는 공개 시점을 **Release date**에 입력할 수 있습니다. 카드는 진행 중인 작업과 종료·공개 시점이 최근인 프로젝트부터 표시됩니다. 시점이 같거나 비어 있으면 **Tie-break order**의 숫자가 작은 항목이 먼저 나옵니다. 홈에는 **Feature on home page**를 켠 프로젝트 중 처음 세 개가 나옵니다.
 6. 공개 승인이 끝난 항목에서 **Show on public website**를 켜고 저장합니다. 프로젝트 목록과 상세 주소, 분류 필터, 관련 프로젝트는 다음 빌드에서 생성됩니다.
 
 ### 기존 프로젝트를 수정하거나 삭제할 때

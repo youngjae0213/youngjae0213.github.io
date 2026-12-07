@@ -21,6 +21,7 @@ const project = z.object({
   summary: text,
   status: optionalText,
   duration: optionalText,
+  released: optionalText,
   institution: optionalText,
   team: z.array(text).nullish(),
   role: optionalText,

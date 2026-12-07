@@ -24,6 +24,7 @@ const categoryIds = data.categories.map(idFromReference);
 const tagIds = data.tags.map(idFromReference);
 const facts = [
   ['Role', data.role], ['Institution', data.institution], ['Duration', data.duration],
+  ['Released', data.released],
   ['Status', data.status], ['Team', data.team?.join(', ')],
 ].filter(([, value]) => value);
 const github = safeUrl(data.github);
