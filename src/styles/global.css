@@ -193,8 +193,11 @@ p { color: var(--text); }
 .record-meta p { font-size: .9rem; color: var(--muted); }
 .education-record { grid-template-columns: clamp(8.5rem, 15vw, 13rem) minmax(0, 1fr); }
 .education-details { grid-column: 2; min-width: 0; }
-.education-emblem { justify-self: center; align-self: start; width: min(100%, clamp(5.5rem, 11vw, 9rem)); }
+.education-emblems { display: grid; justify-items: center; align-self: start; gap: .7rem; }
+.education-emblem { width: min(100%, clamp(5.5rem, 11vw, 9rem)); }
 .education-emblem:has(img[src*="/institutions/columbia-university-wordmark."]) { display: block; width: min(100%, 13rem); aspect-ratio: 3.2; overflow: hidden; }
+.education-school-logo { width: min(100%, clamp(4.5rem, 8.5vw, 7rem)); }
+.education-school-logo:has(img[src*="/institutions/knu-school-of-electronics."]) { display: block; width: min(100%, 13rem); aspect-ratio: auto; }
 .education-meta { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; margin-bottom: .55rem; color: var(--muted); font-size: .9rem; }
 .record .education-meta p { margin: 0; }
 .research-details { container-type: inline-size; min-width: 0; }
@@ -206,6 +209,7 @@ p { color: var(--text); }
 .research-emblems { display: flex; flex-direction: column; gap: .85rem; width: min(100%, clamp(5.5rem, 10.2vw, 8.75rem)); }
 .institution-emblem { display: grid; place-items: center; aspect-ratio: 1; }
 .institution-emblem img { width: 100%; height: 100%; object-fit: contain; }
+.education-school-logo img[src*="/institutions/knu-school-of-electronics."] { height: auto; }
 .institution-emblem img[src*="/institutions/columbia-university-wordmark."] { object-fit: cover; }
 .institution-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
 .research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
@@ -289,7 +293,7 @@ p { color: var(--text); }
   .record, .bibliography-group { grid-template-columns: 1fr; gap: 10px; }
   .record-meta { padding: 0; }
   .education-details { grid-column: 1; }
-  .education-emblem { justify-self: start; }
+  .education-emblems { justify-items: start; }
   .research-affiliation { justify-items: start; }
   .research-emblems { margin-block-end: .25rem; }
   .record-meta p { display: inline; }

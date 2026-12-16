@@ -10,7 +10,10 @@ import { readablePath } from '../lib/media';
     <PageHeading title="Education" />
     <div class="record-list">
       {records.education.map((record) => <article class="record education-record">
-        {record.institutionLogo && <MediaImage class="institution-emblem education-emblem" src={record.institutionLogo} alt="" />}
+        {(record.institutionLogo || record.schoolLogo) && <div class="education-emblems">
+          {record.institutionLogo && <MediaImage class="institution-emblem education-emblem" src={record.institutionLogo} alt="" />}
+          {record.schoolLogo && <MediaImage class="institution-emblem education-school-logo" src={record.schoolLogo} alt={record.schoolName ?? ''} />}
+        </div>}
         <div class="education-details">
           <h2>{record.institution}</h2>
           <p class="record-label">{record.program}</p>

@@ -1,12 +1,16 @@
 education:
   - institution: Columbia University
     institutionLogo: /uploads/institutions/columbia-university-wordmark.webp
+    schoolName: Columbia Engineering
+    schoolLogo: /uploads/institutions/columbia-engineering-crown.png
     program: M.S. in Mechanical Engineering
     period: Expected December 2027
     location: New York, NY
     details: [Concentration in Micro/Nanoscale Engineering]
   - institution: Pohang University of Science and Technology (POSTECH)
     institutionLogo: /uploads/institutions/postech-emblem.png
+    schoolName: Graduate School of Semiconductor Technology (GSST)
+    schoolLogo: /uploads/institutions/postech-gsst-emblem.png
     program: Graduate study in Semiconductor Technology
     period: February 2026 – July 2026
     location: Pohang, Republic of Korea
@@ -15,6 +19,8 @@ education:
     coursework: [Solid-State Physics]
   - institution: Kyungpook National University
     institutionLogo: /uploads/institutions/knu-emblem.png
+    schoolName: School of Electronics Engineering
+    schoolLogo: /uploads/institutions/knu-school-of-electronics.png
     program: B.S. in Electronics Engineering and B.E. in Semiconductor Specialization Convergence Major
     period: March 2020 – February 2026
     location: Daegu, Republic of Korea
