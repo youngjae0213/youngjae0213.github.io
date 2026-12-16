@@ -2,7 +2,7 @@ education:
   - institution: Columbia University
     institutionLogo: /uploads/institutions/columbia-university-wordmark.webp
     schoolName: Columbia Engineering
-    schoolLogo: /uploads/institutions/columbia-engineering-crown.png
+    schoolLogo: /uploads/institutions/columbia-engineering-wordmark.png
     program: M.S. in Mechanical Engineering
     period: Expected December 2027
     location: New York, NY
@@ -19,8 +19,6 @@ education:
     coursework: [Solid-State Physics]
   - institution: Kyungpook National University
     institutionLogo: /uploads/institutions/knu-emblem.png
-    schoolName: School of Electronics Engineering
-    schoolLogo: /uploads/institutions/knu-school-of-electronics.png
     program: B.S. in Electronics Engineering and B.E. in Semiconductor Specialization Convergence Major
     period: March 2020 – February 2026
     location: Daegu, Republic of Korea

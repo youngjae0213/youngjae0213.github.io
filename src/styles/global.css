@@ -197,7 +197,10 @@ p { color: var(--text); }
 .education-emblem { width: min(100%, clamp(5.5rem, 11vw, 9rem)); }
 .education-emblem:has(img[src*="/institutions/columbia-university-wordmark."]) { display: block; width: min(100%, 13rem); aspect-ratio: 3.2; overflow: hidden; }
 .education-school-logo { width: min(100%, clamp(4.5rem, 8.5vw, 7rem)); }
-.education-school-logo:has(img[src*="/institutions/knu-school-of-electronics."]) { display: block; width: min(100%, 13rem); aspect-ratio: auto; }
+.education-school-logo:has(img[src*="/institutions/columbia-engineering-wordmark."]) {
+  display: block; width: min(100%, 13rem); aspect-ratio: auto; padding: .45rem;
+  background: light-dark(transparent, #fff);
+}
 .education-meta { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; margin-bottom: .55rem; color: var(--muted); font-size: .9rem; }
 .record .education-meta p { margin: 0; }
 .research-details { container-type: inline-size; min-width: 0; }
@@ -209,7 +212,7 @@ p { color: var(--text); }
 .research-emblems { display: flex; flex-direction: column; gap: .85rem; width: min(100%, clamp(5.5rem, 10.2vw, 8.75rem)); }
 .institution-emblem { display: grid; place-items: center; aspect-ratio: 1; }
 .institution-emblem img { width: 100%; height: 100%; object-fit: contain; }
-.education-school-logo img[src*="/institutions/knu-school-of-electronics."] { height: auto; }
+.education-school-logo img[src*="/institutions/columbia-engineering-wordmark."] { height: auto; }
 .institution-emblem img[src*="/institutions/columbia-university-wordmark."] { object-fit: cover; }
 .institution-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
 .research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
