@@ -194,6 +194,7 @@ p { color: var(--text); }
 .education-record { grid-template-columns: clamp(8.5rem, 15vw, 13rem) minmax(0, 1fr); }
 .education-details { grid-column: 2; min-width: 0; }
 .education-emblem { justify-self: center; align-self: start; width: min(100%, clamp(5.5rem, 11vw, 9rem)); }
+.education-emblem:has(img[src*="/institutions/columbia-university-wordmark."]) { display: block; width: min(100%, 13rem); aspect-ratio: 3.2; overflow: hidden; }
 .education-meta { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; margin-bottom: .55rem; color: var(--muted); font-size: .9rem; }
 .record .education-meta p { margin: 0; }
 .research-details { container-type: inline-size; min-width: 0; }
@@ -205,7 +206,7 @@ p { color: var(--text); }
 .research-emblems { display: flex; flex-direction: column; gap: .85rem; width: min(100%, clamp(5.5rem, 10.2vw, 8.75rem)); }
 .institution-emblem { display: grid; place-items: center; aspect-ratio: 1; }
 .institution-emblem img { width: 100%; height: 100%; object-fit: contain; }
-.institution-emblem img[src*="/institutions/columbia-engineering-crown."] { border-radius: 50%; }
+.institution-emblem img[src*="/institutions/columbia-university-wordmark."] { object-fit: cover; }
 .institution-emblem img[src*="/institutions/postech-emblem."] { background: radial-gradient(circle closest-side, #fff 97%, transparent 98%); }
 .research-institution { color: var(--ink); font-weight: 700; font-size: 1.16rem; line-height: 1.2; }
 .record p + p, .record .record-label { margin-top: 6px; }
