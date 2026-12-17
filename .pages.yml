@@ -113,6 +113,14 @@ content:
         type: boolean
         default: false
       - { name: cover, label: Cover image, component: figure }
+      - name: cardImage
+        label: Card image (defaults to cover)
+        type: object
+        fields:
+          - { name: image, type: image, required: true, options: { media: project-images } }
+          - { name: alt, label: Alt text, type: string, required: true }
+          - { name: credit, label: Image credit, type: string }
+          - { name: contain, label: Fit entire figure on white, type: boolean, default: false }
       - { name: demoVideo, label: Inline demo (MP4), type: file, options: { media: project-videos, extensions: [mp4] } }
       - name: body
         label: Project write-up

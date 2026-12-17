@@ -94,6 +94,7 @@ p { color: var(--text); }
 .project-card-link { display: flex; flex: 1; flex-direction: column; text-decoration: none; color: inherit; border-radius: inherit; }
 .card-art { overflow: hidden; background: var(--wash); border-radius: 9px 9px 0 0; }
 .card-art img { aspect-ratio: 1.82; object-fit: cover; }
+.card-diagram img { object-fit: contain; padding: 2.5%; background: white; }
 .card-content { display: flex; flex: 1; flex-direction: column; padding: 20px; }
 .card-meta { display: flex; justify-content: space-between; align-items: baseline; gap: .65rem; }
 .card-category { font-size: .83rem; line-height: 1.4; font-weight: 650; color: var(--blue); }

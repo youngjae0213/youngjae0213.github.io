@@ -3,12 +3,15 @@ import MediaImage from './MediaImage.astro';
 import { categoryName, idFromReference, projectUrl, tagName, type Project } from '../lib/content';
 const { project, showTags = false } = Astro.props as { project: Project; showTags?: boolean };
 const { data, id, timing } = project;
+const artwork = data.cardImage ?? data.cover;
 const categoryIds = data.categories.map(idFromReference);
 const tagIds = data.tags.map(idFromReference);
 ---
 <article class="project-card" data-project data-categories={categoryIds.join(' ')} data-tags={tagIds.join(' ')}>
   <a href={projectUrl(id)} class="project-card-link">
-    {data.cover && <div class="card-art"><MediaImage src={data.cover.image} alt="" highDensity /></div>}
+    {artwork && <div class:list={['card-art', { 'card-diagram': data.cardImage?.contain }]} title={data.cardImage?.credit}>
+      <MediaImage src={artwork.image} alt={data.cardImage?.alt ?? ''} highDensity />
+    </div>}
     <div class="card-content">
       <div class="card-meta">
         <p class="card-category">{categoryName(categoryIds[0])}</p>

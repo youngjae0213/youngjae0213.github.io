@@ -12,6 +12,10 @@ categories: [src/content/data/categories/micro-nanoscale-engineering.yml, src/co
 tags: [src/content/data/tags/labview.yml, src/content/data/tags/feedback-control.yml, src/content/data/tags/two-dimensional-materials.yml, src/content/data/tags/electrical-characterization.yml]
 featured: true
 order: 10
+cardImage:
+  image: /uploads/projects/qtm-instrument.jpg
+  alt: Close-up of the cantilever mount and rotation stage on the lab’s quantum twisting microscope.
+  credit: POSTECH MoLAB · QTM team, November 2025
 cover:
   image: /uploads/projects/qtm-measurement-workflow.webp
   alt: Two parallel layers rotate relative to one another in the plane. At each angle, the controller lets the rotation stage settle, sweeps the bias, and records current and differential conductance.

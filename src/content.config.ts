@@ -31,6 +31,9 @@ const project = z.object({
   order: z.number().int().default(100),
   published: z.boolean().default(false),
   cover: figure.nullish(),
+  cardImage: figure.pick({ image: true, alt: true, credit: true }).extend({
+    contain: z.boolean().default(false),
+  }).nullish(),
   demoVideo: asset.refine((path) => /\.mp4$/i.test(path)).nullish(),
   gallery: z.array(figure).nullish(),
   figures: z.array(figure).nullish(),
