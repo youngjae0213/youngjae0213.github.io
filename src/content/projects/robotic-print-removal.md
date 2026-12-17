@@ -13,19 +13,20 @@ order: 10
 cover:
   image: /uploads/projects/robotic-print-removal.webp
   alt: A four-joint arm reaches across a 3D printer build plate toward a yellow printed part in the removal simulation.
-  caption: Simulated scraper motion during push-off. The visualization uses the supplied SolidWorks assembly as a geometric reference.
+  caption: In this 11-second simulation, the scraper slides under the yellow print and pushes it off the build plate.
+demoVideo: /uploads/videos/robotic-print-removal.mp4
 figures:
-  - image: /uploads/projects/robotic-print-removal-coverage.webp
+  - image: /uploads/projects/robotic-print-removal-coverage.svg
     alt: Three nine-point build-plate maps compare four passing positions at one-inch spacing, zero at five-inch spacing, and six at five-inch spacing with longer links.
     caption: Coverage across the same nine bed locations at −14.54° entry pitch. The CAD underlay orients the viewer, and the simulation determines each pass or fail.
-    source: https://github.com/youngjae0213/robotic-print-removal/blob/f547ab319d88ec5e137f4d4ef6367bfde2a0a33a/results/design-sweep/figures/04_cad_grid_layout_comparison.png
-  - image: /uploads/projects/robotic-print-removal-tradeoffs.webp
+    source: https://github.com/youngjae0213/robotic-print-removal/blob/f547ab319d88ec5e137f4d4ef6367bfde2a0a33a/results/design-sweep/figures/04_cad_grid_layout_comparison.svg
+  - image: /uploads/projects/robotic-print-removal-tradeoffs.svg
     alt: Scatter plots compare total link length, singularity margin, and estimated contact torque for designs passing six of nine locations.
     caption: Configurations with the same coverage have different trade-offs in link length, estimated contact torque, and distance from singularity.
-    source: https://github.com/youngjae0213/robotic-print-removal/blob/f547ab319d88ec5e137f4d4ef6367bfde2a0a33a/results/design-sweep/figures/03_length_torque_singularity_tradeoffs.png
+    source: https://github.com/youngjae0213/robotic-print-removal/blob/f547ab319d88ec5e137f4d4ef6367bfde2a0a33a/results/design-sweep/figures/03_length_torque_singularity_tradeoffs.svg
 github: https://github.com/youngjae0213/robotic-print-removal
 videos:
-  - label: Watch the simulated removal cycle (MP4)
+  - label: Original simulation video on GitHub (MP4)
     url: https://github.com/youngjae0213/robotic-print-removal/blob/main/assets/Removal-demo.mp4
 links:
   - label: Model, assumptions, and evaluation criteria

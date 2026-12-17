@@ -38,13 +38,26 @@ const galleries = [['Research figures', data.figures], ['Image gallery', data.ga
   <div class="container page-space project-page">
     <a class="back-link" href="/projects/">All projects</a>
     <PageHeading title={data.title} description={data.subtitle || data.summary} kicker={categoryName(categoryIds[0])} />
-    {data.cover && <Figure figure={data.cover} hero />}
+    {data.demoVideo ? (
+      <figure class="research-figure project-cover">
+        <video controls playsinline preload="metadata" src={data.demoVideo} poster={data.cover?.image}
+          aria-label={data.title + ' demo'} aria-describedby={data.cover?.caption ? 'demo-caption' : undefined}>
+          <a href={data.demoVideo}>Watch the demo (MP4)</a>
+        </video>
+        {data.cover && <figcaption>
+          {data.cover.caption && <span id="demo-caption">{data.cover.caption}</span>}
+          <a href={data.cover.image} data-expand data-alt={data.cover.alt}>View full-resolution still</a>
+        </figcaption>}
+      </figure>
+    ) : data.cover && <Figure figure={data.cover} hero />}
     <div class="detail-grid">
       <div class="project-body prose">
         {project.body?.trim() && <Content />}
         {galleries.map(([title, figures]) => !!figures?.length && <section class="project-media">
           <h2>{title}</h2>
-          <div class="figure-grid">{figures.map((figure) => <Figure figure={figure} />)}</div>
+          <div class:list={['figure-grid', { 'project-plots': figures === data.figures }]}>
+            {figures.map((figure) => <Figure figure={figure} />)}
+          </div>
         </section>)}
         {(github || externalLinks.length > 0 || documents.length > 0 || videos.length > 0) && <section class="project-resources">
           <h2>Project resources</h2>

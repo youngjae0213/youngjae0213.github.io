@@ -9,6 +9,12 @@ media:
     output: /uploads/projects
     extensions: [jpg, jpeg, png, webp, svg]
     rename: safe
+  - name: project-videos
+    label: Project demos · public
+    input: public/uploads/videos
+    output: /uploads/videos
+    extensions: [mp4]
+    rename: safe
   - name: institution-emblems
     label: Institution emblems · public
     input: public/uploads/institutions
@@ -107,6 +113,7 @@ content:
         type: boolean
         default: false
       - { name: cover, label: Cover image, component: figure }
+      - { name: demoVideo, label: Inline demo (MP4), type: file, options: { media: project-videos, extensions: [mp4] } }
       - name: body
         label: Project write-up
         type: rich-text

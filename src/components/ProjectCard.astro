@@ -8,7 +8,7 @@ const tagIds = data.tags.map(idFromReference);
 ---
 <article class="project-card" data-project data-categories={categoryIds.join(' ')} data-tags={tagIds.join(' ')}>
   <a href={projectUrl(id)} class="project-card-link">
-    {data.cover && <div class="card-art"><MediaImage src={data.cover.image} alt="" /></div>}
+    {data.cover && <div class="card-art"><MediaImage src={data.cover.image} alt="" highDensity /></div>}
     <div class="card-content">
       <div class="card-meta">
         <p class="card-category">{categoryName(categoryIds[0])}</p>
