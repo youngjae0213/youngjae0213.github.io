@@ -40,7 +40,7 @@ const galleries = [['Research figures', data.figures], ['Image gallery', data.ga
     <PageHeading title={data.title} description={data.subtitle || data.summary} kicker={categoryName(categoryIds[0])} />
     {data.demoVideo ? (
       <figure class="research-figure project-cover">
-        <video controls playsinline preload="metadata" src={data.demoVideo} poster={data.cover?.image}
+        <video autoplay muted loop playsinline controls src={data.demoVideo} poster={data.cover?.image}
           aria-label={data.title + ' demo'} aria-describedby={data.cover?.caption ? 'demo-caption' : undefined}>
           <a href={data.demoVideo}>Watch the demo (MP4)</a>
         </video>
