@@ -7,9 +7,9 @@ const projects = await listProjects();
 const usedCategories = new Set(projects.flatMap(({ data }) => data.categories.map(idFromReference)));
 const usedTags = new Set(projects.flatMap(({ data }) => data.tags.map(idFromReference)));
 ---
-<SiteLayout title="Projects" description="Engineering and research projects in semiconductor devices, nanoscale instruments, photonics, and machine learning.">
+<SiteLayout title="Projects" description="Engineering and research projects in robotics, semiconductor devices, nanoscale instruments, photonics, and machine learning.">
   <div class="container page-space wide-page-heading">
-    <PageHeading title="Projects" description="Work in semiconductor devices, photonics, instrument automation, and machine learning." />
+    <PageHeading title="Projects" description="Work in robotics, semiconductor devices, photonics, instrument automation, and machine learning." />
     {projects.length > 0 && <>
       <form class="project-filters" aria-label="Project filters" hidden>
         <div class="filter-field"><label for="project-category">Category</label>
