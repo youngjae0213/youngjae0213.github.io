@@ -1,0 +1,822 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 1600 880">
+<title>Two honeycomb lattices with a relative twist</title>
+<defs>
+<radialGradient id="navy" r=".68"><stop stop-color="#143c56"/><stop offset=".6" stop-color="#071f36"/><stop offset="1" stop-color="#020e21"/></radialGradient>
+<linearGradient id="depth" x1="0" y1=".34" x2="0" y2=".91"><stop stop-color="#04142b" stop-opacity=".9"/><stop offset=".4" stop-color="#04142b" stop-opacity=".69"/><stop offset=".74" stop-color="#04142b" stop-opacity=".06"/><stop offset="1" stop-color="#04142b" stop-opacity="0"/></linearGradient>
+<radialGradient id="tealBall" cx=".5" cy=".5" r=".5" fx=".33" fy=".2"><stop offset="0" stop-color="#ffffff"/><stop offset="0.11" stop-color="#ceffff"/><stop offset="0.24" stop-color="#49f5fd"/><stop offset="0.52" stop-color="#009eae"/><stop offset="0.78" stop-color="#005565"/><stop offset="0.93" stop-color="#00283f"/><stop offset="1" stop-color="#009eae"/></radialGradient>
+<linearGradient id="tealRod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#005565"/><stop offset="0.2" stop-color="#49f5fd"/><stop offset="0.32" stop-color="#ceffff"/><stop offset="0.52" stop-color="#009eae"/><stop offset="0.87" stop-color="#00283f"/><stop offset="1" stop-color="#009eae"/></linearGradient>
+<circle id="tealAtom" r="12.506" fill="url(#tealBall)"/>
+<rect id="tealBond0" width="34.295" height="7.4" y="-3.7" fill="url(#tealRod)"/>
+<rect id="tealBond1" width="56.318" height="7.4" y="-3.7" fill="url(#tealRod)"/>
+<rect id="tealBond2" width="71.884" height="7.4" y="-3.7" fill="url(#tealRod)"/>
+<radialGradient id="goldBall" cx=".5" cy=".5" r=".5" fx=".33" fy=".2"><stop offset="0" stop-color="#ffffff"/><stop offset="0.11" stop-color="#fffad5"/><stop offset="0.24" stop-color="#ffdd79"/><stop offset="0.52" stop-color="#eda126"/><stop offset="0.78" stop-color="#a04407"/><stop offset="0.93" stop-color="#5c2206"/><stop offset="1" stop-color="#eda126"/></radialGradient>
+<linearGradient id="goldRod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a04407"/><stop offset="0.2" stop-color="#ffdd79"/><stop offset="0.32" stop-color="#fffad5"/><stop offset="0.52" stop-color="#eda126"/><stop offset="0.87" stop-color="#5c2206"/><stop offset="1" stop-color="#eda126"/></linearGradient>
+<circle id="goldAtom" r="12.506" fill="url(#goldBall)"/>
+<rect id="goldBond0" width="33.176" height="7.4" y="-3.7" fill="url(#goldRod)"/>
+<rect id="goldBond1" width="71.289" height="7.4" y="-3.7" fill="url(#goldRod)"/>
+<rect id="goldBond2" width="57.727" height="7.4" y="-3.7" fill="url(#goldRod)"/>
+</defs>
+<rect width="1600" height="880" fill="url(#navy)"/>
+<g id="teal">
+<use href="#tealBond0" transform="translate(266.477 554.915) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(233.304 604.189) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(161.825 596.566) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(142.673 568.118) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(142.673 568.118) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(194.999 547.292) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(357.108 590.986) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(323.935 640.26) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(252.456 632.638) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(233.304 604.189) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(285.63 583.363) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(447.739 627.057) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(414.566 676.332) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(343.088 668.709) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(323.935 640.26) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(376.261 619.435) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(538.37 663.129) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(505.197 712.403) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(433.719 704.78) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(414.566 676.332) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(466.892 655.506) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(629.002 699.2) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(595.828 748.474) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(524.35 740.851) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(505.197 712.403) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(557.523 691.577) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(719.633 735.271) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(686.459 784.545) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(614.981 776.922) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(595.828 748.474) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(648.154 727.648) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(810.264 771.342) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(777.091 820.616) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(705.612 812.994) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(686.459 784.545) rotate(56.05)"/>
+<use href="#tealBond2" transform="translate(738.785 763.719) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(299.65 505.641) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(266.477 554.915) rotate(-21.703)"/>
+<use href="#tealBond0" transform="translate(175.846 518.844) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(175.846 518.844) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(228.172 498.018) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(390.282 541.712) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(357.108 590.986) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(318.803 534.089) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(480.913 577.783) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(447.739 627.057) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(409.434 570.16) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(571.544 613.854) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(538.37 663.129) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(500.065 606.232) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(662.175 649.926) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(629.002 699.2) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(590.696 642.303) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(752.806 685.997) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(719.633 735.271) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(681.328 678.374) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(843.437 722.068) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(810.264 771.342) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(771.959 714.445) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(934.068 758.139) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(900.895 807.413) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(829.416 799.791) rotate(6.087)"/>
+<use href="#tealBond2" transform="translate(862.59 750.516) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(423.455 492.438) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(390.282 541.712) rotate(-21.703)"/>
+<use href="#tealBond1" transform="translate(299.65 505.641) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(351.976 484.815) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(514.086 528.509) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(480.913 577.783) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(442.607 520.886) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(604.717 564.58) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(571.544 613.854) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(533.239 556.957) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(695.348 600.651) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(662.175 649.926) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(623.87 593.029) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(785.979 636.723) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(752.806 685.997) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(714.501 629.1) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(876.61 672.794) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(843.437 722.068) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(805.132 665.171) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(967.242 708.865) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(934.068 758.139) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(895.763 701.242) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(456.628 443.164) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(423.455 492.438) rotate(-21.703)"/>
+<use href="#tealBond0" transform="translate(332.824 456.367) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(332.824 456.367) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(385.15 435.541) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(547.259 479.235) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(514.086 528.509) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(475.781 471.612) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(637.89 515.306) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(604.717 564.58) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(566.412 507.683) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(728.521 551.377) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(695.348 600.651) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(657.043 543.755) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(819.153 587.448) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(785.979 636.723) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(747.674 579.826) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(909.784 623.52) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(876.61 672.794) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(838.305 615.897) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1000.415 659.591) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(967.242 708.865) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(928.936 651.968) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1091.046 695.662) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1057.873 744.936) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(986.394 737.313) rotate(6.087)"/>
+<use href="#tealBond2" transform="translate(1019.567 688.039) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(580.433 429.961) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(547.259 479.235) rotate(-21.703)"/>
+<use href="#tealBond1" transform="translate(456.628 443.164) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(508.954 422.338) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(671.064 466.032) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(637.89 515.306) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(599.585 458.409) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(761.695 502.103) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(728.521 551.377) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(690.216 494.48) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(852.326 538.174) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(819.153 587.448) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(780.847 530.552) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(942.957 574.245) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(909.784 623.52) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(871.479 566.623) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1033.588 610.317) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1000.415 659.591) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(962.11 602.694) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1124.219 646.388) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1091.046 695.662) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1052.741 638.765) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(613.606 380.687) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(580.433 429.961) rotate(-21.703)"/>
+<use href="#tealBond0" transform="translate(489.801 393.89) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(489.801 393.89) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(542.127 373.064) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(704.237 416.758) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(671.064 466.032) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(632.758 409.135) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(794.868 452.829) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(761.695 502.103) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(723.39 445.206) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(885.499 488.9) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(852.326 538.174) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(814.021 481.277) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(976.13 524.971) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(942.957 574.245) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(904.652 517.349) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1066.761 561.043) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1033.588 610.317) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(995.283 553.42) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1157.393 597.114) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1124.219 646.388) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1085.914 589.491) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1248.024 633.185) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1214.85 682.459) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1143.372 674.836) rotate(6.087)"/>
+<use href="#tealBond2" transform="translate(1176.545 625.562) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(737.41 367.484) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(704.237 416.758) rotate(-21.703)"/>
+<use href="#tealBond1" transform="translate(613.606 380.687) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(665.932 359.861) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(828.041 403.555) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(794.868 452.829) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(756.563 395.932) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(918.672 439.626) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(885.499 488.9) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(847.194 432.003) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1009.304 475.697) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(976.13 524.971) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(937.825 468.074) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1099.935 511.768) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1066.761 561.043) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1028.456 504.146) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1190.566 547.84) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1157.393 597.114) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1119.087 540.217) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1281.197 583.911) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1248.024 633.185) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1209.718 576.288) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(770.584 318.209) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(737.41 367.484) rotate(-21.703)"/>
+<use href="#tealBond0" transform="translate(646.779 331.412) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(646.779 331.412) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(699.105 310.587) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(861.215 354.281) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(828.041 403.555) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(789.736 346.658) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(951.846 390.352) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(918.672 439.626) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(880.367 382.729) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1042.477 426.423) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1009.304 475.697) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(970.998 418.8) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1133.108 462.494) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1099.935 511.768) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1061.63 454.871) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1223.739 498.565) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1190.566 547.84) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1152.261 490.943) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1314.37 534.637) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1281.197 583.911) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1242.892 527.014) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1405.001 570.708) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1371.828 619.982) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1300.35 612.359) rotate(6.087)"/>
+<use href="#tealBond2" transform="translate(1333.523 563.085) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(894.388 305.006) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(861.215 354.281) rotate(-21.703)"/>
+<use href="#tealBond1" transform="translate(770.584 318.209) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(822.909 297.384) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(985.019 341.078) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(951.846 390.352) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(913.541 333.455) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1075.65 377.149) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1042.477 426.423) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1004.172 369.526) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1166.281 413.22) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1133.108 462.494) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1094.803 405.597) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1256.912 449.291) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1223.739 498.565) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1185.434 441.668) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1347.544 485.362) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1314.37 534.637) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1276.065 477.74) rotate(6.087)"/>
+<use href="#tealBond0" transform="translate(1438.175 521.434) rotate(56.05)"/>
+<use href="#tealBond1" transform="translate(1405.001 570.708) rotate(-21.703)"/>
+<use href="#tealBond2" transform="translate(1366.696 513.811) rotate(6.087)"/>
+<use href="#tealAtom" x="266.477" y="554.915"/>
+<use href="#tealAtom" x="285.63" y="583.363"/>
+<use href="#tealAtom" x="233.304" y="604.189"/>
+<use href="#tealAtom" x="161.825" y="596.566"/>
+<use href="#tealAtom" x="142.673" y="568.118"/>
+<use href="#tealAtom" x="194.999" y="547.292"/>
+<use href="#tealAtom" x="357.108" y="590.986"/>
+<use href="#tealAtom" x="376.261" y="619.435"/>
+<use href="#tealAtom" x="323.935" y="640.26"/>
+<use href="#tealAtom" x="252.456" y="632.638"/>
+<use href="#tealAtom" x="447.739" y="627.057"/>
+<use href="#tealAtom" x="466.892" y="655.506"/>
+<use href="#tealAtom" x="414.566" y="676.332"/>
+<use href="#tealAtom" x="343.088" y="668.709"/>
+<use href="#tealAtom" x="538.37" y="663.129"/>
+<use href="#tealAtom" x="557.523" y="691.577"/>
+<use href="#tealAtom" x="505.197" y="712.403"/>
+<use href="#tealAtom" x="433.719" y="704.78"/>
+<use href="#tealAtom" x="629.002" y="699.2"/>
+<use href="#tealAtom" x="648.154" y="727.648"/>
+<use href="#tealAtom" x="595.828" y="748.474"/>
+<use href="#tealAtom" x="524.35" y="740.851"/>
+<use href="#tealAtom" x="719.633" y="735.271"/>
+<use href="#tealAtom" x="738.785" y="763.719"/>
+<use href="#tealAtom" x="686.459" y="784.545"/>
+<use href="#tealAtom" x="614.981" y="776.922"/>
+<use href="#tealAtom" x="810.264" y="771.342"/>
+<use href="#tealAtom" x="829.416" y="799.791"/>
+<use href="#tealAtom" x="777.091" y="820.616"/>
+<use href="#tealAtom" x="705.612" y="812.994"/>
+<use href="#tealAtom" x="299.65" y="505.641"/>
+<use href="#tealAtom" x="318.803" y="534.089"/>
+<use href="#tealAtom" x="175.846" y="518.844"/>
+<use href="#tealAtom" x="228.172" y="498.018"/>
+<use href="#tealAtom" x="390.282" y="541.712"/>
+<use href="#tealAtom" x="409.434" y="570.16"/>
+<use href="#tealAtom" x="480.913" y="577.783"/>
+<use href="#tealAtom" x="500.065" y="606.232"/>
+<use href="#tealAtom" x="571.544" y="613.854"/>
+<use href="#tealAtom" x="590.696" y="642.303"/>
+<use href="#tealAtom" x="662.175" y="649.926"/>
+<use href="#tealAtom" x="681.328" y="678.374"/>
+<use href="#tealAtom" x="752.806" y="685.997"/>
+<use href="#tealAtom" x="771.959" y="714.445"/>
+<use href="#tealAtom" x="843.437" y="722.068"/>
+<use href="#tealAtom" x="862.59" y="750.516"/>
+<use href="#tealAtom" x="934.068" y="758.139"/>
+<use href="#tealAtom" x="953.221" y="786.588"/>
+<use href="#tealAtom" x="900.895" y="807.413"/>
+<use href="#tealAtom" x="423.455" y="492.438"/>
+<use href="#tealAtom" x="442.607" y="520.886"/>
+<use href="#tealAtom" x="351.976" y="484.815"/>
+<use href="#tealAtom" x="514.086" y="528.509"/>
+<use href="#tealAtom" x="533.239" y="556.957"/>
+<use href="#tealAtom" x="604.717" y="564.58"/>
+<use href="#tealAtom" x="623.87" y="593.029"/>
+<use href="#tealAtom" x="695.348" y="600.651"/>
+<use href="#tealAtom" x="714.501" y="629.1"/>
+<use href="#tealAtom" x="785.979" y="636.723"/>
+<use href="#tealAtom" x="805.132" y="665.171"/>
+<use href="#tealAtom" x="876.61" y="672.794"/>
+<use href="#tealAtom" x="895.763" y="701.242"/>
+<use href="#tealAtom" x="967.242" y="708.865"/>
+<use href="#tealAtom" x="986.394" y="737.313"/>
+<use href="#tealAtom" x="456.628" y="443.164"/>
+<use href="#tealAtom" x="475.781" y="471.612"/>
+<use href="#tealAtom" x="332.824" y="456.367"/>
+<use href="#tealAtom" x="385.15" y="435.541"/>
+<use href="#tealAtom" x="547.259" y="479.235"/>
+<use href="#tealAtom" x="566.412" y="507.683"/>
+<use href="#tealAtom" x="637.89" y="515.306"/>
+<use href="#tealAtom" x="657.043" y="543.755"/>
+<use href="#tealAtom" x="728.521" y="551.377"/>
+<use href="#tealAtom" x="747.674" y="579.826"/>
+<use href="#tealAtom" x="819.153" y="587.448"/>
+<use href="#tealAtom" x="838.305" y="615.897"/>
+<use href="#tealAtom" x="909.784" y="623.52"/>
+<use href="#tealAtom" x="928.936" y="651.968"/>
+<use href="#tealAtom" x="1000.415" y="659.591"/>
+<use href="#tealAtom" x="1019.567" y="688.039"/>
+<use href="#tealAtom" x="1091.046" y="695.662"/>
+<use href="#tealAtom" x="1110.199" y="724.11"/>
+<use href="#tealAtom" x="1057.873" y="744.936"/>
+<use href="#tealAtom" x="580.433" y="429.961"/>
+<use href="#tealAtom" x="599.585" y="458.409"/>
+<use href="#tealAtom" x="508.954" y="422.338"/>
+<use href="#tealAtom" x="671.064" y="466.032"/>
+<use href="#tealAtom" x="690.216" y="494.48"/>
+<use href="#tealAtom" x="761.695" y="502.103"/>
+<use href="#tealAtom" x="780.847" y="530.552"/>
+<use href="#tealAtom" x="852.326" y="538.174"/>
+<use href="#tealAtom" x="871.479" y="566.623"/>
+<use href="#tealAtom" x="942.957" y="574.245"/>
+<use href="#tealAtom" x="962.11" y="602.694"/>
+<use href="#tealAtom" x="1033.588" y="610.317"/>
+<use href="#tealAtom" x="1052.741" y="638.765"/>
+<use href="#tealAtom" x="1124.219" y="646.388"/>
+<use href="#tealAtom" x="1143.372" y="674.836"/>
+<use href="#tealAtom" x="613.606" y="380.687"/>
+<use href="#tealAtom" x="632.758" y="409.135"/>
+<use href="#tealAtom" x="489.801" y="393.89"/>
+<use href="#tealAtom" x="542.127" y="373.064"/>
+<use href="#tealAtom" x="704.237" y="416.758"/>
+<use href="#tealAtom" x="723.39" y="445.206"/>
+<use href="#tealAtom" x="794.868" y="452.829"/>
+<use href="#tealAtom" x="814.021" y="481.277"/>
+<use href="#tealAtom" x="885.499" y="488.9"/>
+<use href="#tealAtom" x="904.652" y="517.349"/>
+<use href="#tealAtom" x="976.13" y="524.971"/>
+<use href="#tealAtom" x="995.283" y="553.42"/>
+<use href="#tealAtom" x="1066.761" y="561.043"/>
+<use href="#tealAtom" x="1085.914" y="589.491"/>
+<use href="#tealAtom" x="1157.393" y="597.114"/>
+<use href="#tealAtom" x="1176.545" y="625.562"/>
+<use href="#tealAtom" x="1248.024" y="633.185"/>
+<use href="#tealAtom" x="1267.176" y="661.633"/>
+<use href="#tealAtom" x="1214.85" y="682.459"/>
+<use href="#tealAtom" x="737.41" y="367.484"/>
+<use href="#tealAtom" x="756.563" y="395.932"/>
+<use href="#tealAtom" x="665.932" y="359.861"/>
+<use href="#tealAtom" x="828.041" y="403.555"/>
+<use href="#tealAtom" x="847.194" y="432.003"/>
+<use href="#tealAtom" x="918.672" y="439.626"/>
+<use href="#tealAtom" x="937.825" y="468.074"/>
+<use href="#tealAtom" x="1009.304" y="475.697"/>
+<use href="#tealAtom" x="1028.456" y="504.146"/>
+<use href="#tealAtom" x="1099.935" y="511.768"/>
+<use href="#tealAtom" x="1119.087" y="540.217"/>
+<use href="#tealAtom" x="1190.566" y="547.84"/>
+<use href="#tealAtom" x="1209.718" y="576.288"/>
+<use href="#tealAtom" x="1281.197" y="583.911"/>
+<use href="#tealAtom" x="1300.35" y="612.359"/>
+<use href="#tealAtom" x="770.584" y="318.209"/>
+<use href="#tealAtom" x="789.736" y="346.658"/>
+<use href="#tealAtom" x="646.779" y="331.412"/>
+<use href="#tealAtom" x="699.105" y="310.587"/>
+<use href="#tealAtom" x="861.215" y="354.281"/>
+<use href="#tealAtom" x="880.367" y="382.729"/>
+<use href="#tealAtom" x="951.846" y="390.352"/>
+<use href="#tealAtom" x="970.998" y="418.8"/>
+<use href="#tealAtom" x="1042.477" y="426.423"/>
+<use href="#tealAtom" x="1061.63" y="454.871"/>
+<use href="#tealAtom" x="1133.108" y="462.494"/>
+<use href="#tealAtom" x="1152.261" y="490.943"/>
+<use href="#tealAtom" x="1223.739" y="498.565"/>
+<use href="#tealAtom" x="1242.892" y="527.014"/>
+<use href="#tealAtom" x="1314.37" y="534.637"/>
+<use href="#tealAtom" x="1333.523" y="563.085"/>
+<use href="#tealAtom" x="1405.001" y="570.708"/>
+<use href="#tealAtom" x="1424.154" y="599.156"/>
+<use href="#tealAtom" x="1371.828" y="619.982"/>
+<use href="#tealAtom" x="894.388" y="305.006"/>
+<use href="#tealAtom" x="913.541" y="333.455"/>
+<use href="#tealAtom" x="822.909" y="297.384"/>
+<use href="#tealAtom" x="985.019" y="341.078"/>
+<use href="#tealAtom" x="1004.172" y="369.526"/>
+<use href="#tealAtom" x="1075.65" y="377.149"/>
+<use href="#tealAtom" x="1094.803" y="405.597"/>
+<use href="#tealAtom" x="1166.281" y="413.22"/>
+<use href="#tealAtom" x="1185.434" y="441.668"/>
+<use href="#tealAtom" x="1256.912" y="449.291"/>
+<use href="#tealAtom" x="1276.065" y="477.74"/>
+<use href="#tealAtom" x="1347.544" y="485.362"/>
+<use href="#tealAtom" x="1366.696" y="513.811"/>
+<use href="#tealAtom" x="1438.175" y="521.434"/>
+<use href="#tealAtom" x="1457.327" y="549.882"/>
+</g>
+<rect width="1600" height="880" fill="url(#depth)"/>
+<g id="gold">
+<use href="#goldBond0" transform="translate(317.099 292.402) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(246.333 301.013) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(192.213 280.926) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(192.213 280.926) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(208.859 252.229) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(279.626 243.618) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(354.573 341.185) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(283.807 349.796) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(229.687 329.71) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(229.687 329.71) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(317.099 292.402) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(392.047 389.968) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(321.281 398.579) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(267.16 378.493) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(267.16 378.493) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(354.573 341.185) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(429.521 438.752) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(358.754 447.363) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(304.634 427.277) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(304.634 427.277) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(392.047 389.968) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(466.995 487.535) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(396.228 496.146) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(342.108 476.06) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(342.108 476.06) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(429.521 438.752) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(504.468 536.319) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(433.702 544.929) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(379.582 524.843) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(379.582 524.843) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(466.995 487.535) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(541.942 585.102) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(471.176 593.713) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(417.056 573.627) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(417.056 573.627) rotate(-59.883)"/>
+<use href="#goldBond2" transform="translate(504.468 536.319) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(404.512 255.094) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(333.746 263.705) rotate(-6.938)"/>
+<use href="#goldBond0" transform="translate(279.626 243.618) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(296.272 214.921) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(367.039 206.31) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(441.986 303.877) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(371.22 312.488) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(404.512 255.094) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(479.46 352.66) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(408.693 361.271) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(441.986 303.877) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(516.934 401.444) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(446.167 410.055) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(479.46 352.66) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(554.408 450.227) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(483.641 458.838) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(516.934 401.444) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(591.881 499.01) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(521.115 507.621) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(554.408 450.227) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(629.355 547.794) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(558.589 556.405) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(591.881 499.01) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(666.829 596.577) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(596.062 605.188) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(541.942 585.102) rotate(20.362)"/>
+<use href="#goldBond2" transform="translate(629.355 547.794) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(529.399 266.569) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(458.633 275.18) rotate(-6.938)"/>
+<use href="#goldBond1" transform="translate(421.159 226.396) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(491.925 217.786) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(566.873 315.352) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(496.106 323.963) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(529.399 266.569) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(604.347 364.136) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(533.58 372.747) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(566.873 315.352) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(641.821 412.919) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(571.054 421.53) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(604.347 364.136) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(679.294 461.702) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(608.528 470.313) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(641.821 412.919) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(716.768 510.486) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(646.002 519.097) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(679.294 461.702) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(754.242 559.269) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(683.475 567.88) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(716.768 510.486) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(616.812 229.261) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(546.046 237.872) rotate(-6.938)"/>
+<use href="#goldBond0" transform="translate(491.925 217.786) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(508.572 189.088) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(579.338 180.477) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(654.286 278.044) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(583.519 286.655) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(616.812 229.261) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(691.76 326.828) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(620.993 335.439) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(654.286 278.044) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(729.233 375.611) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(658.467 384.222) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(691.76 326.828) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(766.707 424.394) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(695.941 433.005) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(729.233 375.611) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(804.181 473.178) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(733.414 481.789) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(766.707 424.394) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(841.655 521.961) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(770.888 530.572) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(804.181 473.178) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(879.129 570.744) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(808.362 579.355) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(754.242 559.269) rotate(20.362)"/>
+<use href="#goldBond2" transform="translate(841.655 521.961) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(741.699 240.736) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(670.932 249.347) rotate(-6.938)"/>
+<use href="#goldBond1" transform="translate(633.458 200.564) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(704.225 191.953) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(779.173 289.519) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(708.406 298.13) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(741.699 240.736) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(816.646 338.303) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(745.88 346.914) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(779.173 289.519) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(854.12 387.086) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(783.354 395.697) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(816.646 338.303) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(891.594 435.87) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(820.827 444.481) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(854.12 387.086) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(929.068 484.653) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(858.301 493.264) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(891.594 435.87) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(966.542 533.436) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(895.775 542.047) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(929.068 484.653) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(829.112 203.428) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(758.345 212.039) rotate(-6.938)"/>
+<use href="#goldBond0" transform="translate(704.225 191.953) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(720.871 163.256) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(791.638 154.645) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(866.586 252.211) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(795.819 260.822) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(829.112 203.428) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(904.059 300.995) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(833.293 309.606) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(866.586 252.211) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(941.533 349.778) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(870.767 358.389) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(904.059 300.995) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(979.007 398.561) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(908.24 407.172) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(941.533 349.778) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1016.481 447.345) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(945.714 455.956) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(979.007 398.561) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1053.954 496.128) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(983.188 504.739) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1016.481 447.345) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1091.428 544.912) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1020.662 553.523) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(966.542 533.436) rotate(20.362)"/>
+<use href="#goldBond2" transform="translate(1053.954 496.128) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(953.998 214.903) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(883.232 223.514) rotate(-6.938)"/>
+<use href="#goldBond1" transform="translate(845.758 174.731) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(916.525 166.12) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(991.472 263.687) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(920.706 272.298) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(953.998 214.903) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1028.946 312.47) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(958.179 321.081) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(991.472 263.687) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1066.42 361.253) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(995.653 369.864) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1028.946 312.47) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1103.894 410.037) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1033.127 418.648) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1066.42 361.253) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1141.367 458.82) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1070.601 467.431) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1103.894 410.037) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1178.841 507.604) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1108.075 516.214) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1141.367 458.82) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1041.411 177.595) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(970.645 186.206) rotate(-6.938)"/>
+<use href="#goldBond0" transform="translate(916.525 166.12) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(933.171 137.423) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1003.938 128.812) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1078.885 226.379) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1008.119 234.99) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1041.411 177.595) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1116.359 275.162) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1045.592 283.773) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1078.885 226.379) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1153.833 323.945) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1083.066 332.556) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1116.359 275.162) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1191.307 372.729) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1120.54 381.34) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1153.833 323.945) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1228.78 421.512) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1158.014 430.123) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1191.307 372.729) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1266.254 470.295) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1195.488 478.906) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1228.78 421.512) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1303.728 519.079) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1232.961 527.69) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1178.841 507.604) rotate(20.362)"/>
+<use href="#goldBond2" transform="translate(1266.254 470.295) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1166.298 189.071) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1095.532 197.681) rotate(-6.938)"/>
+<use href="#goldBond1" transform="translate(1058.058 148.898) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1128.824 140.287) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1203.772 237.854) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1133.005 246.465) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1166.298 189.071) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1241.246 286.637) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1170.479 295.248) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1203.772 237.854) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1278.719 335.421) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1207.953 344.032) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1241.246 286.637) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1316.193 384.204) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1245.427 392.815) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1278.719 335.421) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1353.667 432.987) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1282.901 441.598) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1316.193 384.204) rotate(20.362)"/>
+<use href="#goldBond0" transform="translate(1391.141 481.771) rotate(-59.883)"/>
+<use href="#goldBond1" transform="translate(1320.374 490.382) rotate(-6.938)"/>
+<use href="#goldBond2" transform="translate(1353.667 432.987) rotate(20.362)"/>
+<use href="#goldAtom" x="333.746" y="263.705"/>
+<use href="#goldAtom" x="317.099" y="292.402"/>
+<use href="#goldAtom" x="246.333" y="301.013"/>
+<use href="#goldAtom" x="192.213" y="280.926"/>
+<use href="#goldAtom" x="208.859" y="252.229"/>
+<use href="#goldAtom" x="279.626" y="243.618"/>
+<use href="#goldAtom" x="371.22" y="312.488"/>
+<use href="#goldAtom" x="354.573" y="341.185"/>
+<use href="#goldAtom" x="283.807" y="349.796"/>
+<use href="#goldAtom" x="229.687" y="329.71"/>
+<use href="#goldAtom" x="408.693" y="361.271"/>
+<use href="#goldAtom" x="392.047" y="389.968"/>
+<use href="#goldAtom" x="321.281" y="398.579"/>
+<use href="#goldAtom" x="267.16" y="378.493"/>
+<use href="#goldAtom" x="446.167" y="410.055"/>
+<use href="#goldAtom" x="429.521" y="438.752"/>
+<use href="#goldAtom" x="358.754" y="447.363"/>
+<use href="#goldAtom" x="304.634" y="427.277"/>
+<use href="#goldAtom" x="483.641" y="458.838"/>
+<use href="#goldAtom" x="466.995" y="487.535"/>
+<use href="#goldAtom" x="396.228" y="496.146"/>
+<use href="#goldAtom" x="342.108" y="476.06"/>
+<use href="#goldAtom" x="521.115" y="507.621"/>
+<use href="#goldAtom" x="504.468" y="536.319"/>
+<use href="#goldAtom" x="433.702" y="544.929"/>
+<use href="#goldAtom" x="379.582" y="524.843"/>
+<use href="#goldAtom" x="558.589" y="556.405"/>
+<use href="#goldAtom" x="541.942" y="585.102"/>
+<use href="#goldAtom" x="471.176" y="593.713"/>
+<use href="#goldAtom" x="417.056" y="573.627"/>
+<use href="#goldAtom" x="421.159" y="226.396"/>
+<use href="#goldAtom" x="404.512" y="255.094"/>
+<use href="#goldAtom" x="296.272" y="214.921"/>
+<use href="#goldAtom" x="367.039" y="206.31"/>
+<use href="#goldAtom" x="458.633" y="275.18"/>
+<use href="#goldAtom" x="441.986" y="303.877"/>
+<use href="#goldAtom" x="496.106" y="323.963"/>
+<use href="#goldAtom" x="479.46" y="352.66"/>
+<use href="#goldAtom" x="533.58" y="372.747"/>
+<use href="#goldAtom" x="516.934" y="401.444"/>
+<use href="#goldAtom" x="571.054" y="421.53"/>
+<use href="#goldAtom" x="554.408" y="450.227"/>
+<use href="#goldAtom" x="608.528" y="470.313"/>
+<use href="#goldAtom" x="591.881" y="499.01"/>
+<use href="#goldAtom" x="646.002" y="519.097"/>
+<use href="#goldAtom" x="629.355" y="547.794"/>
+<use href="#goldAtom" x="683.475" y="567.88"/>
+<use href="#goldAtom" x="666.829" y="596.577"/>
+<use href="#goldAtom" x="596.062" y="605.188"/>
+<use href="#goldAtom" x="546.046" y="237.872"/>
+<use href="#goldAtom" x="529.399" y="266.569"/>
+<use href="#goldAtom" x="491.925" y="217.786"/>
+<use href="#goldAtom" x="583.519" y="286.655"/>
+<use href="#goldAtom" x="566.873" y="315.352"/>
+<use href="#goldAtom" x="620.993" y="335.439"/>
+<use href="#goldAtom" x="604.347" y="364.136"/>
+<use href="#goldAtom" x="658.467" y="384.222"/>
+<use href="#goldAtom" x="641.821" y="412.919"/>
+<use href="#goldAtom" x="695.941" y="433.005"/>
+<use href="#goldAtom" x="679.294" y="461.702"/>
+<use href="#goldAtom" x="733.414" y="481.789"/>
+<use href="#goldAtom" x="716.768" y="510.486"/>
+<use href="#goldAtom" x="770.888" y="530.572"/>
+<use href="#goldAtom" x="754.242" y="559.269"/>
+<use href="#goldAtom" x="633.458" y="200.564"/>
+<use href="#goldAtom" x="616.812" y="229.261"/>
+<use href="#goldAtom" x="508.572" y="189.088"/>
+<use href="#goldAtom" x="579.338" y="180.477"/>
+<use href="#goldAtom" x="670.932" y="249.347"/>
+<use href="#goldAtom" x="654.286" y="278.044"/>
+<use href="#goldAtom" x="708.406" y="298.13"/>
+<use href="#goldAtom" x="691.76" y="326.828"/>
+<use href="#goldAtom" x="745.88" y="346.914"/>
+<use href="#goldAtom" x="729.233" y="375.611"/>
+<use href="#goldAtom" x="783.354" y="395.697"/>
+<use href="#goldAtom" x="766.707" y="424.394"/>
+<use href="#goldAtom" x="820.827" y="444.481"/>
+<use href="#goldAtom" x="804.181" y="473.178"/>
+<use href="#goldAtom" x="858.301" y="493.264"/>
+<use href="#goldAtom" x="841.655" y="521.961"/>
+<use href="#goldAtom" x="895.775" y="542.047"/>
+<use href="#goldAtom" x="879.129" y="570.744"/>
+<use href="#goldAtom" x="808.362" y="579.355"/>
+<use href="#goldAtom" x="758.345" y="212.039"/>
+<use href="#goldAtom" x="741.699" y="240.736"/>
+<use href="#goldAtom" x="704.225" y="191.953"/>
+<use href="#goldAtom" x="795.819" y="260.822"/>
+<use href="#goldAtom" x="779.173" y="289.519"/>
+<use href="#goldAtom" x="833.293" y="309.606"/>
+<use href="#goldAtom" x="816.646" y="338.303"/>
+<use href="#goldAtom" x="870.767" y="358.389"/>
+<use href="#goldAtom" x="854.12" y="387.086"/>
+<use href="#goldAtom" x="908.24" y="407.172"/>
+<use href="#goldAtom" x="891.594" y="435.87"/>
+<use href="#goldAtom" x="945.714" y="455.956"/>
+<use href="#goldAtom" x="929.068" y="484.653"/>
+<use href="#goldAtom" x="983.188" y="504.739"/>
+<use href="#goldAtom" x="966.542" y="533.436"/>
+<use href="#goldAtom" x="845.758" y="174.731"/>
+<use href="#goldAtom" x="829.112" y="203.428"/>
+<use href="#goldAtom" x="720.871" y="163.256"/>
+<use href="#goldAtom" x="791.638" y="154.645"/>
+<use href="#goldAtom" x="883.232" y="223.514"/>
+<use href="#goldAtom" x="866.586" y="252.211"/>
+<use href="#goldAtom" x="920.706" y="272.298"/>
+<use href="#goldAtom" x="904.059" y="300.995"/>
+<use href="#goldAtom" x="958.179" y="321.081"/>
+<use href="#goldAtom" x="941.533" y="349.778"/>
+<use href="#goldAtom" x="995.653" y="369.864"/>
+<use href="#goldAtom" x="979.007" y="398.561"/>
+<use href="#goldAtom" x="1033.127" y="418.648"/>
+<use href="#goldAtom" x="1016.481" y="447.345"/>
+<use href="#goldAtom" x="1070.601" y="467.431"/>
+<use href="#goldAtom" x="1053.954" y="496.128"/>
+<use href="#goldAtom" x="1108.075" y="516.214"/>
+<use href="#goldAtom" x="1091.428" y="544.912"/>
+<use href="#goldAtom" x="1020.662" y="553.523"/>
+<use href="#goldAtom" x="970.645" y="186.206"/>
+<use href="#goldAtom" x="953.998" y="214.903"/>
+<use href="#goldAtom" x="916.525" y="166.12"/>
+<use href="#goldAtom" x="1008.119" y="234.99"/>
+<use href="#goldAtom" x="991.472" y="263.687"/>
+<use href="#goldAtom" x="1045.592" y="283.773"/>
+<use href="#goldAtom" x="1028.946" y="312.47"/>
+<use href="#goldAtom" x="1083.066" y="332.556"/>
+<use href="#goldAtom" x="1066.42" y="361.253"/>
+<use href="#goldAtom" x="1120.54" y="381.34"/>
+<use href="#goldAtom" x="1103.894" y="410.037"/>
+<use href="#goldAtom" x="1158.014" y="430.123"/>
+<use href="#goldAtom" x="1141.367" y="458.82"/>
+<use href="#goldAtom" x="1195.488" y="478.906"/>
+<use href="#goldAtom" x="1178.841" y="507.604"/>
+<use href="#goldAtom" x="1058.058" y="148.898"/>
+<use href="#goldAtom" x="1041.411" y="177.595"/>
+<use href="#goldAtom" x="933.171" y="137.423"/>
+<use href="#goldAtom" x="1003.938" y="128.812"/>
+<use href="#goldAtom" x="1095.532" y="197.681"/>
+<use href="#goldAtom" x="1078.885" y="226.379"/>
+<use href="#goldAtom" x="1133.005" y="246.465"/>
+<use href="#goldAtom" x="1116.359" y="275.162"/>
+<use href="#goldAtom" x="1170.479" y="295.248"/>
+<use href="#goldAtom" x="1153.833" y="323.945"/>
+<use href="#goldAtom" x="1207.953" y="344.032"/>
+<use href="#goldAtom" x="1191.307" y="372.729"/>
+<use href="#goldAtom" x="1245.427" y="392.815"/>
+<use href="#goldAtom" x="1228.78" y="421.512"/>
+<use href="#goldAtom" x="1282.901" y="441.598"/>
+<use href="#goldAtom" x="1266.254" y="470.295"/>
+<use href="#goldAtom" x="1320.374" y="490.382"/>
+<use href="#goldAtom" x="1303.728" y="519.079"/>
+<use href="#goldAtom" x="1232.961" y="527.69"/>
+<use href="#goldAtom" x="1182.944" y="160.373"/>
+<use href="#goldAtom" x="1166.298" y="189.071"/>
+<use href="#goldAtom" x="1128.824" y="140.287"/>
+<use href="#goldAtom" x="1220.418" y="209.157"/>
+<use href="#goldAtom" x="1203.772" y="237.854"/>
+<use href="#goldAtom" x="1257.892" y="257.94"/>
+<use href="#goldAtom" x="1241.246" y="286.637"/>
+<use href="#goldAtom" x="1295.366" y="306.723"/>
+<use href="#goldAtom" x="1278.719" y="335.421"/>
+<use href="#goldAtom" x="1332.84" y="355.507"/>
+<use href="#goldAtom" x="1316.193" y="384.204"/>
+<use href="#goldAtom" x="1370.313" y="404.29"/>
+<use href="#goldAtom" x="1353.667" y="432.987"/>
+<use href="#goldAtom" x="1407.787" y="453.074"/>
+<use href="#goldAtom" x="1391.141" y="481.771"/>
+</g>
+<path fill="#f6fbff" d="M496 125Q704 13 939 71L926 42L1007 96L915 109L938 86Q717 37 496 125Z"/>
+</svg>

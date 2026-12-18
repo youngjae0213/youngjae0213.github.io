@@ -13,8 +13,8 @@ tags: [src/content/data/tags/labview.yml, src/content/data/tags/feedback-control
 featured: true
 order: 10
 cardImage:
-  image: /uploads/projects/qtm-twist.webp
-  alt: A curved arrow shows how the upper atomic lattice rotates relative to the layer beneath it.
+  image: /uploads/projects/qtm-twist.svg
+  alt: Two matching honeycomb lattices with the gold upper layer rotated relative to the teal lower layer.
   credit: Concept illustration of relative twist between two atomic layers
 cover:
   image: /uploads/projects/qtm-measurement-workflow.webp
