@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="Arial, Helvetica, sans-serif">
+<title>Ambipolar current near −0.50 V</title>
+<rect width="1000" height="660" fill="#f4f8fc"/>
+<defs><clipPath id="plot"><rect x="111" y="173" width="837" height="395"/></clipPath></defs>
+<text x="40" y="56" text-anchor="start" font-size="35" font-weight="700" fill="#122c47">Ambipolar current near −0.50 V</text>
+<path d="M40 101L79 101" fill="none" stroke="#ac421b" stroke-width="5" stroke-dasharray="none"/>
+<text x="90" y="109" text-anchor="start" font-size="22" font-weight="500" fill="#34526f">Metal gate</text>
+<path d="M254 101L293 101" fill="none" stroke="#6a50b6" stroke-width="5" stroke-dasharray="9 4"/>
+<text x="304" y="109" text-anchor="start" font-size="22" font-weight="500" fill="#34526f">Dual-material gate</text>
+<path d="M546 101L585 101" fill="none" stroke="#007971" stroke-width="5" stroke-dasharray="none"/>
+<text x="596" y="109" text-anchor="start" font-size="22" font-weight="500" fill="#34526f">Both changes</text>
+<text x="111" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#122c47">Drain current (A/µm)</text>
+<text x="948" y="153" text-anchor="end" font-size="21" font-weight="400" fill="#34526f">Log scale</text>
+<rect x="111" y="173" width="837" height="395" fill="#fff"/>
+<path d="M111.0 173L111.0 568" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="111.0" y="601" text-anchor="middle" font-size="22" font-weight="400" fill="#34526f">−0.7</text>
+<path d="M320.25 173L320.25 568" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="320.25" y="601" text-anchor="middle" font-size="22" font-weight="400" fill="#34526f">−0.6</text>
+<path d="M529.5 173L529.5 568" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="529.5" y="601" text-anchor="middle" font-size="22" font-weight="400" fill="#34526f">−0.5</text>
+<path d="M738.7499999999999 173L738.7499999999999 568" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="738.7499999999999" y="601" text-anchor="middle" font-size="22" font-weight="400" fill="#34526f">−0.4</text>
+<path d="M948.0 173L948.0 568" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="948.0" y="601" text-anchor="middle" font-size="22" font-weight="400" fill="#34526f">−0.3</text>
+<path d="M111 568.0L948 568.0" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="576.0" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹⁵</text>
+<path d="M111 502.1666666666667L948 502.1666666666667" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="510.1666666666667" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹⁴</text>
+<path d="M111 436.33333333333337L948 436.33333333333337" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="444.33333333333337" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹³</text>
+<path d="M111 370.5L948 370.5" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="378.5" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹²</text>
+<path d="M111 304.6666666666667L948 304.6666666666667" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="312.6666666666667" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹¹</text>
+<path d="M111 238.83333333333331L948 238.83333333333331" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="246.83333333333331" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻¹⁰</text>
+<path d="M111 173.0L948 173.0" fill="none" stroke="#d5e3ed" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="95" y="181.0" text-anchor="end" font-size="24" font-weight="400" fill="#34526f">10⁻⁹</text>
+<text x="530" y="644" text-anchor="middle" font-size="25" font-weight="700" fill="#122c47">Gate voltage (V)</text>
+<path d="M529.5 173L529.5 568" fill="none" stroke="#122c47" stroke-width="2.2" stroke-dasharray="8 6"/>
+<g clip-path="url(#plot)">
+<polyline points="-166.85,129.24 42.40,139.56 100.52,145.22 197.40,158.73 337.33,191.46 477.26,246.85 617.19,335.59 757.12,439.65 897.05,504.59 1036.98,521.00 1176.91,522.41 1316.84,522.45" stroke="#ac421b" stroke-width="3.4" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="197.40" cy="158.73" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<circle cx="337.33" cy="191.46" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<circle cx="477.26" cy="246.85" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<circle cx="617.19" cy="335.59" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<circle cx="757.12" cy="439.65" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<circle cx="897.05" cy="504.59" r="5.3" fill="white" stroke="#ac421b" stroke-width="2.8"/>
+<polyline points="-166.85,170.15 42.40,233.12 147.02,283.65 199.34,314.43 242.93,341.41 315.59,383.62 388.24,416.51 424.57,430.51 485.12,451.48 528.85,457.28 562.86,453.76 619.54,451.22 660.48,461.68 694.60,482.44 751.46,514.70 789.36,521.19 820.95,522.78 873.60,523.20 911.62,523.21 943.31,523.34 996.12,523.21 1034.26,523.14 1066.04,523.09 1119.02,523.01 1157.28,522.91 1189.16,522.85 1242.30,522.56 1280.67,522.71 1312.65,522.55" stroke="#6a50b6" stroke-width="3.4" stroke-linejoin="round" stroke-dasharray="10 6" fill="none"/>
+<circle cx="147.02" cy="283.65" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="199.34" cy="314.43" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="242.93" cy="341.41" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="315.59" cy="383.62" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="388.24" cy="416.51" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="424.57" cy="430.51" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="485.12" cy="451.48" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="528.85" cy="457.28" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="562.86" cy="453.76" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="619.54" cy="451.22" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="660.48" cy="461.68" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="694.60" cy="482.44" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="751.46" cy="514.70" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="789.36" cy="521.19" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="820.95" cy="522.78" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="873.60" cy="523.20" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="911.62" cy="523.21" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<circle cx="943.31" cy="523.34" r="5.3" fill="white" stroke="#6a50b6" stroke-width="2.8"/>
+<polyline points="-172.02,231.98 8.81,266.66 109.28,295.75 176.25,321.35 280.44,375.81 384.62,458.93 488.80,504.42 540.90,507.89 621.93,509.41 662.44,513.55 696.21,517.85 752.48,522.59 793.12,523.38 826.99,523.71 883.43,523.71 917.93,523.36 946.67,523.38 994.58,523.20 1031.85,523.32 1062.90,523.13 1114.65,522.96 1152.03,522.90 1183.18,522.79 1235.09,522.74 1272.58,522.69 1303.83,522.48" stroke="#007971" stroke-width="3.4" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="176.25" cy="321.35" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="280.44" cy="375.81" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="384.62" cy="458.93" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="488.80" cy="504.42" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="540.90" cy="507.89" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="621.93" cy="509.41" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="662.44" cy="513.55" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="696.21" cy="517.85" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="752.48" cy="522.59" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="793.12" cy="523.38" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="826.99" cy="523.71" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="883.43" cy="523.71" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="917.93" cy="523.36" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+<circle cx="946.67" cy="523.38" r="5.3" fill="white" stroke="#007971" stroke-width="2.8"/>
+</g>
+<path d="M529.5 270.98077554022353l9 9 -9 9 -9 -9Z" fill="#ac421b" stroke="white" stroke-width="1.6"/>
+<path d="M541.5 279.98077554022353L590.5 279.98077554022353" fill="none" stroke="#ac421b" stroke-width="2" stroke-dasharray="none"/>
+<text x="601.5" y="287.98077554022353" text-anchor="start" font-size="23" font-weight="700" fill="#ac421b">23.7 pA/µm</text>
+<path d="M529.5 448.2126752481313l9 9 -9 9 -9 -9Z" fill="#6a50b6" stroke="white" stroke-width="1.6"/>
+<path d="M537.5 451.2126752481313l22 -23h13" fill="none" stroke="#6a50b6" stroke-width="2"/>
+<text x="579.5" y="436.2126752481313" text-anchor="start" font-size="23" font-weight="700" fill="#6a50b6">48.2 fA/µm</text>
+<path d="M529.5 498.1296721237253l9 9 -9 9 -9 -9Z" fill="#007971" stroke="white" stroke-width="1.6"/>
+<path d="M518.5 507.1296721237253l-26 12h-30" fill="none" stroke="#007971" stroke-width="2"/>
+<text x="453.5" y="527.1296721237253" text-anchor="end" font-size="23" font-weight="700" fill="#007971">8.41 fA/µm</text>
+<circle cx="751" cy="218" r="5" stroke="#34526f" stroke-width="2.5" fill="white"/><path d="M751 243l8 8 -8 8 -8 -8Z" fill="#34526f"/>
+<text x="770" y="225" text-anchor="start" font-size="22" font-weight="500" fill="#34526f">Simulated</text>
+<text x="770" y="259" text-anchor="start" font-size="23" font-weight="500" fill="#34526f">Interpolated</text>
+</svg>

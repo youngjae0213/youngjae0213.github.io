@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="Arial, Helvetica, sans-serif"><title>Germanium TFET with a dual-material gate and 10 nm drain underlap</title>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop offset="0.000" stop-color="#081020"/><stop offset="0.500" stop-color="#0d2037"/><stop offset="1.000" stop-color="#071325"/></linearGradient>
+<linearGradient id="gold" x2="1" y2=".24"><stop offset="0.000" stop-color="#d46a1a"/><stop offset="0.167" stop-color="#ffb132"/><stop offset="0.333" stop-color="#ffe4a0"/><stop offset="0.500" stop-color="#dfa03e"/><stop offset="0.667" stop-color="#c87b1b"/><stop offset="0.833" stop-color="#ffcd61"/><stop offset="1.000" stop-color="#ffefbc"/></linearGradient>
+<linearGradient id="auTop" x2=".82" y2=".48"><stop offset="0.000" stop-color="#ffbb40"/><stop offset="0.250" stop-color="#fff3c4"/><stop offset="0.500" stop-color="#ed9c2b"/><stop offset="0.750" stop-color="#fcc95c"/><stop offset="1.000" stop-color="#fff5d5"/></linearGradient>
+<linearGradient id="auSide" x2="0" y2="1"><stop offset="0.000" stop-color="#a06016"/><stop offset="0.500" stop-color="#66330d"/><stop offset="1.000" stop-color="#cd7717"/></linearGradient>
+<linearGradient id="agTop" x2=".76" y2="1"><stop offset="0.000" stop-color="#a9bbd0"/><stop offset="0.333" stop-color="#fafeff"/><stop offset="0.667" stop-color="#b1c8de"/><stop offset="1.000" stop-color="#ebf9ff"/></linearGradient>
+<linearGradient id="agSide" x2="0" y2="1"><stop offset="0.000" stop-color="#7d96b2"/><stop offset="0.500" stop-color="#425b7c"/><stop offset="1.000" stop-color="#8297b2"/></linearGradient>
+<linearGradient id="ag" x2=".22" y2="1"><stop offset="0.000" stop-color="#b3cce2"/><stop offset="0.250" stop-color="#f5fcff"/><stop offset="0.500" stop-color="#93abc6"/><stop offset="0.750" stop-color="#7890b3"/><stop offset="1.000" stop-color="#deefff"/></linearGradient>
+<linearGradient id="source" x2="0" y2="1"><stop offset="0.000" stop-color="#ee8871"/><stop offset="0.500" stop-color="#c94845"/><stop offset="1.000" stop-color="#7a2235"/></linearGradient>
+<linearGradient id="st" x2="1" y2=".75"><stop offset="0.000" stop-color="#ffb489"/><stop offset="0.500" stop-color="#fa7865"/><stop offset="1.000" stop-color="#e65858"/></linearGradient>
+<linearGradient id="ge" x2="0" y2="1"><stop offset="0.000" stop-color="#416aa8"/><stop offset="0.500" stop-color="#254577"/><stop offset="1.000" stop-color="#102848"/></linearGradient>
+<linearGradient id="gt" x2="0" y2="1"><stop offset="0.000" stop-color="#8ac8ff"/><stop offset="1.000" stop-color="#426cb4"/></linearGradient>
+<linearGradient id="drain" x2="0" y2="1"><stop offset="0.000" stop-color="#17c3c6"/><stop offset="0.500" stop-color="#007e98"/><stop offset="1.000" stop-color="#034264"/></linearGradient>
+<linearGradient id="dt" x2=".9" y2=".65"><stop offset="0.000" stop-color="#60eee1"/><stop offset="0.500" stop-color="#1acce0"/><stop offset="1.000" stop-color="#00a1c4"/></linearGradient>
+<linearGradient id="poly" x2="0" y2="1"><stop offset="0.000" stop-color="#13bfc9"/><stop offset="1.000" stop-color="#007e94"/></linearGradient>
+<linearGradient id="ps" x2="0" y2="1"><stop offset="0.000" stop-color="#096878"/><stop offset="1.000" stop-color="#073754"/></linearGradient>
+<linearGradient id="oxide" x2="0" y2="1"><stop offset="0.000" stop-color="#effbff"/><stop offset="0.500" stop-color="#afcaf5"/><stop offset="1.000" stop-color="#759cd9"/></linearGradient>
+<pattern id="lattice" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.3" fill="#fff" opacity=".24"/><circle cx="16.5" cy="16.5" r="2.3" fill="#fff" opacity=".24"/></pattern>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .115 -.86 .71 0 0)"><path d="M0 64V0H64" stroke="#6485bd" opacity=".16" fill="none" stroke-width="1.1"/></pattern>
+<filter id="shadow" x="-35%" width="170%" y="-50%" height="200%"><feGaussianBlur stdDeviation="21"/></filter>
+<linearGradient id="shade"><stop stop-color="#061737" stop-opacity=".5"/><stop offset="1" stop-color="#061737" stop-opacity="0"/></linearGradient>
+</defs><rect width="1200" height="660" fill="url(#bg)"/><rect width="1200" height="660" fill="url(#grid)"/>
+<g transform="matrix(1 .115 0 1 60 320)">
+<path d="M5 166H905l178 -158H183Z" fill="#00030d" opacity=".95" filter="url(#shadow)"/>
+<polygon points="0,0 178,-158 206,-158 28,0" fill="url(#agTop)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="0,0 28,0 28,158 0,158" fill="url(#ag)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="28,0 206,-158 486,-158 308,0" fill="url(#st)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="28,0 308,0 308,158 28,158" fill="url(#source)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" width="280" height="158" fill="url(#lattice)"/>
+<g transform="matrix(1 0 -1.12658 1 0 0)"><rect x="28" y="-158" width="280" height="158" fill="url(#lattice)"/></g>
+<polygon points="308,0 486,-158 766,-158 588,0" fill="url(#gt)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="308,0 588,0 588,158 308,158" fill="url(#ge)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="588,0 766,-158 1046,-158 868,0" fill="url(#dt)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="588,0 868,0 868,158 588,158" fill="url(#drain)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="588" width="280" height="158" fill="url(#lattice)"/>
+<g transform="matrix(1 0 -1.12658 1 0 0)"><rect x="588" y="-158" width="280" height="158" fill="url(#lattice)"/></g>
+<polygon points="868,0 1046,-158 1074,-158 896,0" fill="url(#agTop)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="868,0 896,0 896,158 868,158" fill="url(#ag)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="896,0 1074,-158 1074,0 896,158" fill="url(#agSide)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="532,0 710,-158 758,-158 580,0" fill="url(#shade)" stroke="none" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="532,-35 710,-193 710,-158 532,0" fill="url(#agSide)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="308,-35 532,-35 532,0 308,0" fill="url(#oxide)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="532,-101 710,-259 710,-193 532,-35" fill="url(#ps)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="448,-101 532,-101 532,-35 448,-35" fill="url(#poly)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="448" y="-101" width="84" height="66" fill="url(#lattice)"/>
+<polygon points="532,-167 710,-325 710,-259 532,-101" fill="url(#auSide)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="308,-167 486,-325 710,-325 532,-167" fill="url(#auTop)" stroke="#f4fbff" stroke-opacity="0.46" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="308,-167 532,-167 532,-101 448,-101 448,-35 308,-35" fill="url(#gold)" stroke="#fff6cf" stroke-opacity="0.94" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 0H868M308 -35H532" stroke="#ecfaff" stroke-width="2" fill="none" opacity=".8"/>
+<text x="168" y="76" font-size="40" font-weight="700" text-anchor="middle" fill="#fff">Source</text>
+<text x="168" y="120" font-size="32" font-weight="500" text-anchor="middle" fill="#e4f7ff">p⁺ Ge</text>
+<text x="448" y="76" font-size="40" font-weight="700" text-anchor="middle" fill="#fff">Channel</text>
+<text x="448" y="120" font-size="32" font-weight="500" text-anchor="middle" fill="#e4f7ff">Ge</text>
+<text x="728" y="76" font-size="40" font-weight="700" text-anchor="middle" fill="#fff">Drain</text>
+<text x="728" y="120" font-size="32" font-weight="500" text-anchor="middle" fill="#e4f7ff">n⁺ poly-Si</text>
+<path d="M710 -159V-283 M766 -159V-283" fill="none" stroke="#dbfaff" stroke-width="2.1" stroke-dasharray="7 5"/>
+<path d="M710 -268H824" stroke="#fff" stroke-width="2.8"/><path d="M710 -268l13 -6v12Z M766 -268l-13 -6v12Z" fill="white"/>
+</g>
+<text x="900" y="153" font-size="45" font-weight="700" fill="#fff">10 nm</text><text x="900" y="193" fill="#9cdbea" font-size="34">underlap</text>
+</svg>
