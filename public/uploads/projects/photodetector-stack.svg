@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<title>Dual-gate WSe₂/MoS₂ photodetector</title>
+<defs>
+<radialGradient id="bg" ><stop offset="0.000" stop-color="#173657"/><stop offset="0.250" stop-color="#102844"/><stop offset="0.500" stop-color="#071b33"/><stop offset="0.750" stop-color="#06162c"/><stop offset="1.000" stop-color="#041024"/></radialGradient>
+<linearGradient id="si" x2="0" y2="1"><stop offset="0.000" stop-color="#1d4267"/><stop offset="0.333" stop-color="#07233f"/><stop offset="0.667" stop-color="#0e3758"/><stop offset="1.000" stop-color="#082443"/></linearGradient>
+<linearGradient id="side" x2="0" y2="1"><stop offset="0.000" stop-color="#051832"/><stop offset="0.500" stop-color="#1a3651"/><stop offset="1.000" stop-color="#071f37"/></linearGradient>
+<linearGradient id="oxide" x2="1" y2="1"><stop offset="0.000" stop-color="#678caa"/><stop offset="0.333" stop-color="#a2c1d6"/><stop offset="0.667" stop-color="#638bad"/><stop offset="1.000" stop-color="#4f7295"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="1"><stop offset="0.000" stop-color="#d98a34"/><stop offset="0.167" stop-color="#ffedab"/><stop offset="0.333" stop-color="#ffcc72"/><stop offset="0.500" stop-color="#db8022"/><stop offset="0.667" stop-color="#ffe3a0"/><stop offset="0.833" stop-color="#ffeabc"/><stop offset="1.000" stop-color="#f2a843"/></linearGradient>
+<linearGradient id="mfront" ><stop offset="0.000" stop-color="#ffdb81"/><stop offset="0.250" stop-color="#bc671e"/><stop offset="0.500" stop-color="#ffc66a"/><stop offset="0.750" stop-color="#9c4506"/><stop offset="1.000" stop-color="#e89426"/></linearGradient>
+<linearGradient id="mside" x2="0" y2="1"><stop offset="0.000" stop-color="#bd6709"/><stop offset="0.500" stop-color="#74320a"/><stop offset="1.000" stop-color="#f9ae3c"/></linearGradient>
+<linearGradient id="bn" x2="1" y2="1"><stop offset="0.000" stop-color="#cfeefe"/><stop offset="0.333" stop-color="#fafbff"/><stop offset="0.667" stop-color="#abcbe1"/><stop offset="1.000" stop-color="#c6efff"/></linearGradient>
+<linearGradient id="bnf" ><stop offset="0.000" stop-color="#6c95b7"/><stop offset="0.500" stop-color="#d1f4ff"/><stop offset="1.000" stop-color="#679fc5"/></linearGradient>
+<linearGradient id="mos" x2="1" y2="1"><stop offset="0.000" stop-color="#066495"/><stop offset="0.333" stop-color="#00adc1"/><stop offset="0.667" stop-color="#17cbca"/><stop offset="1.000" stop-color="#087f9d"/></linearGradient>
+<linearGradient id="mosf" ><stop offset="0.000" stop-color="#00507c"/><stop offset="0.500" stop-color="#0299ac"/><stop offset="1.000" stop-color="#006587"/></linearGradient>
+<linearGradient id="wse" x2="1" y2="1"><stop offset="0.000" stop-color="#6e3cae"/><stop offset="0.333" stop-color="#d38eff"/><stop offset="0.667" stop-color="#8852db"/><stop offset="1.000" stop-color="#472a88"/></linearGradient>
+<linearGradient id="wsef" ><stop offset="0.000" stop-color="#31175e"/><stop offset="0.500" stop-color="#894fd6"/><stop offset="1.000" stop-color="#392578"/></linearGradient>
+<linearGradient id="gr" x2="1" y2="1"><stop offset="0.000" stop-color="#0d243b"/><stop offset="0.500" stop-color="#315672"/><stop offset="1.000" stop-color="#122c49"/></linearGradient>
+<filter id="shadow" x="-40%" y="-80%" width="180%" height="280%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="glare" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="grid" width="30" height="51.9615" patternUnits="userSpaceOnUse"><path d="M0 8.66L15 0L30 8.66V25.98L15 34.64L0 25.98V8.66M15 34.64V51.96" fill="none" stroke="#e7ffff" stroke-width="1.5"/><g fill="#fff"><circle cy="8.66" r="2"/><circle cx="15" r="2"/><circle cy="25.98" r="2"/><circle cx="15" cy="34.64" r="2"/></g></pattern>
+<linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8d53ff" stop-opacity="0"/><stop offset=".33" stop-color="#8d53ff" stop-opacity=".7"/><stop offset="1" stop-color="#c5a1ff"/></linearGradient>
+<radialGradient id="violetSpot"><stop stop-color="white"/><stop offset=".22" stop-color="#c5a1ff" stop-opacity=".95"/><stop offset="1" stop-color="#8d53ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#19ff97" stop-opacity="0"/><stop offset=".33" stop-color="#19ff97" stop-opacity=".7"/><stop offset="1" stop-color="#98ffc1"/></linearGradient>
+<radialGradient id="greenSpot"><stop stop-color="white"/><stop offset=".22" stop-color="#98ffc1" stop-opacity=".95"/><stop offset="1" stop-color="#19ff97" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="660" fill="url(#bg)"/>
+<polygon points="252,367.77 1130,512.64 948,638.23 70,493.36" fill="#000c18" filter="url(#shadow)"/>
+<g id="substrate" opacity="1">
+<polygon points="1130,441.64 948,567.23 948,625.23 1130,499.64" fill="url(#side)" />
+<polygon points="70,422.36 948,567.23 948,625.23 70,480.36" fill="url(#si)" />
+<polygon points="252,296.77 1130,441.64 948,567.23 70,422.36" fill="url(#side)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="oxide" opacity="1">
+<polygon points="1130,429.64 948,555.23 948,567.23 1130,441.64" fill="#426380" />
+<polygon points="70,410.36 948,555.23 948,567.23 70,422.36" fill="url(#bnf)" />
+<polygon points="252,284.77 1130,429.64 948,555.23 70,410.36" fill="url(#oxide)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="lower-gate" opacity="1">
+<polygon points="792.5,370.5 633,480.56 633,495.56 792.5,385.5" fill="url(#mside)" />
+<polygon points="403,442.6 633,480.56 633,495.56 403,457.6" fill="url(#mfront)" />
+<polygon points="562.5,332.55 792.5,370.5 633,480.56 403,442.6" fill="url(#metal)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="lower-dielectric" opacity="1">
+<polygon points="997.5,390.58 866.5,480.97 866.5,504.97 997.5,414.58" fill="#6791b8" />
+<polygon points="202.5,371.42 866.5,480.97 866.5,504.97 202.5,395.42" fill="url(#bnf)" />
+<polygon points="333.5,281.03 997.5,390.58 866.5,480.97 202.5,371.42" fill="url(#bn)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="MoS2" opacity="1">
+<polygon points="770.5,335.82 657.5,413.8 657.5,438.8 770.5,360.82" fill="#054a66" />
+<polygon points="200.5,338.39 657.5,413.8 657.5,438.8 200.5,363.39" fill="url(#mosf)" />
+<polygon points="313.5,260.42 770.5,335.82 657.5,413.8 200.5,338.39" fill="url(#mos)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="-343" y="-113" width="457" height="226" fill="url(#grid)" opacity="0.45" transform="matrix(1 .165 -.66 .345 600 356)"/>
+</g>
+<g id="WSe2" opacity="1">
+<polygon points="999.5,348.61 886.5,426.58 886.5,451.58 999.5,373.61" fill="#32165e" />
+<polygon points="433.5,351.84 886.5,426.58 886.5,451.58 433.5,376.84" fill="url(#wsef)" />
+<polygon points="546.5,273.87 999.5,348.61 886.5,426.58 433.5,351.84" fill="url(#wse)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="-110" y="-113" width="453" height="226" fill="url(#grid)" opacity="0.46" transform="matrix(1 .165 -.66 .345 600 331)"/>
+</g>
+<g id="drain" opacity="1">
+<polygon points="360.5,259.02 263.5,325.94 263.5,405.94 360.5,339.02" fill="url(#mside)" />
+<polygon points="141.5,305.81 263.5,325.94 263.5,405.94 141.5,385.81" fill="url(#mfront)" />
+<polygon points="238.5,238.89 360.5,259.02 263.5,325.94 141.5,305.81" fill="url(#metal)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="source" opacity="1">
+<polygon points="1058.5,349.19 961.5,416.12 961.5,521.12 1058.5,454.19" fill="url(#mside)" />
+<polygon points="839.5,395.98 961.5,416.12 961.5,521.12 839.5,500.98" fill="url(#mfront)" />
+<polygon points="936.5,329.06 1058.5,349.19 961.5,416.12 839.5,395.98" fill="url(#metal)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="upper-dielectric" opacity="0.88">
+<polygon points="809,286.33 687,370.51 687,397.51 809,313.33" fill="#537096" />
+<polygon points="391,321.67 687,370.51 687,397.51 391,348.67" fill="url(#bnf)" />
+<polygon points="513,237.49 809,286.33 687,370.51 391,321.67" fill="url(#bn)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="graphene" opacity="0.96">
+<polygon points="784.5,280.99 673.5,357.58 673.5,363.58 784.5,286.99" fill="#46657e" />
+<polygon points="415.5,315.01 673.5,357.58 673.5,363.58 415.5,321.01" fill="#081a30" />
+<polygon points="526.5,238.42 784.5,280.99 673.5,357.58 415.5,315.01" fill="url(#gr)" stroke="#e3f9ff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="-129" y="-111" width="258" height="222" fill="url(#grid)" opacity="0.75" transform="matrix(1 .165 -.66 .345 600 298)"/>
+</g>
+<g id="violet-light">
+<path d="M295 18L555 288.57" fill="none" stroke="url(#violet)" stroke-width="46" opacity="0.25" filter="url(#glare)"/>
+<path d="M295 18L555 288.57" fill="none" stroke="url(#violet)" stroke-width="21" opacity="0.42" filter="url(#glare)"/>
+<path d="M295 18L555 288.57" fill="none" stroke="url(#violet)" stroke-width="9" opacity="0.9" />
+<path d="M295 18L555 288.57" fill="none" stroke="url(#violet)" stroke-width="3.5" opacity="1" />
+<path d="M409.4 137.05079999999998L555 288.57" stroke="#fff" stroke-width="2.5"/>
+<ellipse cx="555" cy="288.57" rx="97" ry="46" fill="url(#violetSpot)" opacity=".87"/><ellipse cx="555" cy="288.57" rx="31" ry="12" fill="url(#violetSpot)"/><ellipse cx="555" cy="288.57" rx="8" ry="4" fill="#fff"/></g>
+<g id="green-light">
+<path d="M903 18L645 303.43" fill="none" stroke="url(#green)" stroke-width="46" opacity="0.25" filter="url(#glare)"/>
+<path d="M903 18L645 303.43" fill="none" stroke="url(#green)" stroke-width="21" opacity="0.42" filter="url(#glare)"/>
+<path d="M903 18L645 303.43" fill="none" stroke="url(#green)" stroke-width="9" opacity="0.9" />
+<path d="M903 18L645 303.43" fill="none" stroke="url(#green)" stroke-width="3.5" opacity="1" />
+<path d="M789.48 143.5892L645 303.43" stroke="#fff" stroke-width="2.5"/>
+<ellipse cx="645" cy="303.43" rx="97" ry="46" fill="url(#greenSpot)" opacity=".87"/><ellipse cx="645" cy="303.43" rx="31" ry="12" fill="url(#greenSpot)"/><ellipse cx="645" cy="303.43" rx="8" ry="4" fill="#fff"/></g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Arial, Helvetica, sans-serif" fill="#122c47">
+<title>Drain current across six dark gate sweeps</title>
+<rect width="960" height="580" fill="#f4f8fc"/>
+<text x="42" y="50" text-anchor="start" font-size="32" font-weight="700" fill="#102b47">Dark current under six gate settings</text>
+<text x="42" y="86" text-anchor="start" font-size="22" font-weight="400" fill="#355069">One gate at −1, 0 or +1 V   /   Other gate floating</text>
+<text x="82" y="139" text-anchor="start" font-size="24" font-weight="700" fill="#102b47">Drain current (nA)</text>
+<text x="586" y="139" text-anchor="start" font-size="24" font-weight="700" fill="#102b47">Current range (pA)</text>
+<rect x="80" y="168" width="420" height="315" fill="white"/>
+<rect x="584" y="168" width="336" height="315" fill="white"/>
+<text x="66" y="490" text-anchor="end" font-size="21" font-weight="400" fill="#355069">−0.6</text>
+<path d="M80 483L500 483" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="66" y="427" text-anchor="end" font-size="21" font-weight="400" fill="#355069">−0.4</text>
+<path d="M80 420L500 420" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="66" y="364" text-anchor="end" font-size="21" font-weight="400" fill="#355069">−0.2</text>
+<path d="M80 357L500 357" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="66" y="301" text-anchor="end" font-size="21" font-weight="400" fill="#355069">0</text>
+<path d="M80 294L500 294" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="66" y="238" text-anchor="end" font-size="21" font-weight="400" fill="#355069">0.2</text>
+<path d="M80 231L500 231" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="66" y="175" text-anchor="end" font-size="21" font-weight="400" fill="#355069">0.4</text>
+<path d="M80 168L500 168" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="570" y="490.0" text-anchor="end" font-size="21" font-weight="400" fill="#355069">0</text>
+<path d="M584 483.0L920 483.0" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="80" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">−2</text>
+<text x="596" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">−2</text>
+<text x="570" y="411.25" text-anchor="end" font-size="21" font-weight="400" fill="#355069">5</text>
+<path d="M584 404.25L920 404.25" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="185" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">−1</text>
+<text x="674" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">−1</text>
+<text x="570" y="332.5" text-anchor="end" font-size="21" font-weight="400" fill="#355069">10</text>
+<path d="M584 325.5L920 325.5" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="290" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">0</text>
+<text x="752" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">0</text>
+<text x="570" y="253.75" text-anchor="end" font-size="21" font-weight="400" fill="#355069">15</text>
+<path d="M584 246.75L920 246.75" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="395" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">1</text>
+<text x="830" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">1</text>
+<text x="570" y="175.0" text-anchor="end" font-size="21" font-weight="400" fill="#355069">20</text>
+<path d="M584 168.0L920 168.0" stroke="#ccdbe7" stroke-width="1.5"/>
+<text x="500" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">2</text>
+<text x="908" y="515" text-anchor="middle" font-size="21" font-weight="400" fill="#355069">2</text>
+<polyline points="80.00,460.39 101.00,441.77 122.00,419.26 143.00,395.32 164.00,374.38 185.00,356.68 206.00,333.53 227.00,321.03 248.00,313.30 269.00,302.34 290.00,283.42 311.00,264.26 332.00,251.07 353.00,243.58 374.00,236.36 395.00,229.44 416.00,222.79 437.00,215.71 458.00,209.89 479.00,204.24 500.00,196.22" stroke="#2b60ad" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="80.00,463.17 101.00,443.49 122.00,421.09 143.00,396.79 164.00,375.41 185.00,357.50 206.00,334.16 227.00,321.92 248.00,314.22 269.00,303.20 290.00,283.44 311.00,262.65 332.00,249.86 353.00,242.26 374.00,234.78 395.00,227.42 416.00,220.56 437.00,213.67 458.00,206.88 479.00,201.59 500.00,195.35" stroke="#2b60ad" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="80.00,463.24 101.00,443.68 122.00,421.38 143.00,396.93 164.00,375.52 185.00,357.73 206.00,334.16 227.00,321.90 248.00,314.28 269.00,303.14 290.00,283.28 311.00,263.19 332.00,249.95 353.00,242.18 374.00,234.72 395.00,227.38 416.00,220.14 437.00,213.73 458.00,207.11 479.00,200.04 500.00,193.04" stroke="#2b60ad" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="80.00,462.80 101.00,443.96 122.00,422.30 143.00,397.91 164.00,376.57 185.00,358.65 206.00,335.80 227.00,321.50 248.00,313.70 269.00,302.71 290.00,283.23 311.00,263.33 332.00,251.02 353.00,243.25 374.00,235.97 395.00,228.75 416.00,221.40 437.00,215.44 458.00,209.44 479.00,203.69 500.00,197.10" stroke="#007e76" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="80.00,464.15 101.00,444.13 122.00,422.76 143.00,397.95 164.00,375.88 185.00,357.62 206.00,334.93 227.00,320.92 248.00,313.58 269.00,303.02 290.00,283.85 311.00,263.58 332.00,251.27 353.00,243.79 374.00,236.55 395.00,229.08 416.00,222.42 437.00,215.61 458.00,209.31 479.00,203.99 500.00,198.06" stroke="#007e76" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<polyline points="80.00,463.43 101.00,443.75 122.00,421.74 143.00,397.44 164.00,375.71 185.00,357.86 206.00,334.89 227.00,321.24 248.00,313.68 269.00,303.14 290.00,283.73 311.00,263.46 332.00,250.92 353.00,243.46 374.00,236.98 395.00,229.25 416.00,221.94 437.00,215.63 458.00,208.92 479.00,203.19 500.00,196.83" stroke="#007e76" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="591.00" y="294.65" width="10" height="188.35" rx="2" fill="#4876ac"/>
+<rect x="606.60" y="364.72" width="10" height="118.28" rx="2" fill="#4876ac"/>
+<rect x="622.20" y="308.18" width="10" height="174.82" rx="2" fill="#4876ac"/>
+<rect x="637.80" y="351.88" width="10" height="131.12" rx="2" fill="#4876ac"/>
+<rect x="653.40" y="373.69" width="10" height="109.31" rx="2" fill="#4876ac"/>
+<rect x="669.00" y="384.34" width="10" height="98.66" rx="2" fill="#4876ac"/>
+<rect x="684.60" y="369.30" width="10" height="113.70" rx="2" fill="#4876ac"/>
+<rect x="700.20" y="433.44" width="10" height="49.56" rx="2" fill="#4876ac"/>
+<rect x="715.80" y="434.33" width="10" height="48.67" rx="2" fill="#4876ac"/>
+<rect x="731.40" y="439.70" width="10" height="43.30" rx="2" fill="#4876ac"/>
+<rect x="747.00" y="451.68" width="10" height="31.32" rx="2" fill="#4876ac"/>
+<rect x="762.60" y="402.53" width="10" height="80.47" rx="2" fill="#4876ac"/>
+<rect x="778.20" y="412.42" width="10" height="70.58" rx="2" fill="#4876ac"/>
+<rect x="793.80" y="402.50" width="10" height="80.50" rx="2" fill="#4876ac"/>
+<rect x="809.40" y="370.09" width="10" height="112.91" rx="2" fill="#4876ac"/>
+<rect x="825.00" y="379.92" width="10" height="103.08" rx="2" fill="#4876ac"/>
+<rect x="840.60" y="350.46" width="10" height="132.54" rx="2" fill="#4876ac"/>
+<rect x="856.20" y="381.02" width="10" height="101.98" rx="2" fill="#4876ac"/>
+<rect x="871.80" y="332.38" width="10" height="150.62" rx="2" fill="#4876ac"/>
+<rect x="887.40" y="273.05" width="10" height="209.95" rx="2" fill="#4876ac"/>
+<rect x="903.00" y="232.04" width="10" height="250.96" rx="2" fill="#4876ac"/>
+<text x="897" y="216" text-anchor="end" font-size="22" font-weight="700" fill="#102b47">15.9</text>
+<text x="290" y="559" text-anchor="middle" font-size="23" font-weight="600" fill="#102b47">Drain bias (V)</text>
+<text x="752" y="559" text-anchor="middle" font-size="23" font-weight="600" fill="#102b47">Drain bias (V)</text>
+<path d="M100 198L129 198" stroke="#007e76" stroke-width="5"/>
+<text x="139" y="205" text-anchor="start" font-size="20" font-weight="400" fill="#355069">Top gate</text>
+<path d="M100 230L129 230" stroke="#2b60ad" stroke-width="5"/>
+<text x="139" y="237" text-anchor="start" font-size="20" font-weight="400" fill="#355069">Bottom gate</text>
+</svg>
