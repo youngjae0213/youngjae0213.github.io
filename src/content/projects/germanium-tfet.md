@@ -36,7 +36,7 @@ figures:
       Circles mark the original Sentaurus samples. Diamonds mark estimates at −0.50 V
       obtained by interpolating the logarithm of current between adjacent samples.
 documents:
-  - label: Korean report with English summary
+  - label: TFET design report in English
     file: /uploads/documents/ge-tfet-report-2024.pdf
 ---
 

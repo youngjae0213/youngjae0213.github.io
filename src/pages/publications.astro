@@ -2,6 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import PageHeading from '../components/PageHeading.astro';
 import { records, safeUrl } from '../lib/content';
+import { resourceLink } from '../lib/resource-links.mjs';
 const groups = [
   ['Journal Publication', 'Journal articles'], ['Conference Publication', 'Conference publications'],
   ['Conference Presentation', 'Conference talks'], ['Poster Presentation', 'Posters'], ['Research Report', 'Research reports'],
@@ -22,9 +23,9 @@ const groups = [
             {item.authors && <p>{item.authors.replace(/\b([A-Z]\.) /g, '$1\u00a0')}</p>}
             <p class="muted">{[item.venue, item.detail, item.date].filter(Boolean).join(' · ')}</p>
             {(item.doi || item.pdf || item.url) && <div class="publication-links">
-              {item.doi && <a class="text-link" href={'https://doi.org/' + item.doi} rel="noopener noreferrer">View publication (DOI)</a>}
-              {item.pdf && safeUrl(item.pdf) && <a class="text-link" href={safeUrl(item.pdf)} aria-label={pdfLabel + ' · ' + item.title} rel="noopener noreferrer">{pdfLabel}</a>}
-              {item.url && safeUrl(item.url) && <a class="text-link" href={safeUrl(item.url)} rel="noopener noreferrer">Publication link</a>}
+              {item.doi && <a class="text-link" href={'https://doi.org/' + item.doi} {...resourceLink}>View publication (DOI)</a>}
+              {item.pdf && safeUrl(item.pdf) && <a class="text-link" href={safeUrl(item.pdf)} aria-label={pdfLabel + ' · ' + item.title} {...resourceLink}>{pdfLabel}</a>}
+              {item.url && safeUrl(item.url) && <a class="text-link" href={safeUrl(item.url)} {...resourceLink}>Publication link</a>}
             </div>}
           </article>)}</div>
         </section>;

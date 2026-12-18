@@ -4,6 +4,7 @@ import 'katex/dist/katex.min.css';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import Figure from '../../components/Figure.astro';
 import Lightbox from '../../components/Lightbox.astro';
+import { resourceLink } from '../../lib/resource-links.mjs';
 import PageHeading from '../../components/PageHeading.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { categoryName, idFromReference, listProjects, safeUrl, tagName, type Project } from '../../lib/content';
@@ -42,11 +43,11 @@ const galleries = [['Research figures', data.figures], ['Image gallery', data.ga
       <figure class="research-figure project-cover">
         <video autoplay muted loop playsinline controls src={data.demoVideo} poster={data.cover?.image}
           aria-label={data.title + ' demo'} aria-describedby={data.cover?.caption ? 'demo-caption' : undefined}>
-          <a href={data.demoVideo}>Watch the demo (MP4)</a>
+          <a href={data.demoVideo} {...resourceLink}>Watch the demo (MP4)</a>
         </video>
         {data.cover && <figcaption>
           {data.cover.caption && <span id="demo-caption">{data.cover.caption}</span>}
-          <a href={data.cover.image} data-expand data-alt={data.cover.alt}>View full-resolution still</a>
+          <a href={data.cover.image} {...resourceLink}>View full-resolution still</a>
         </figcaption>}
       </figure>
     ) : data.cover && <Figure figure={data.cover} hero />}
@@ -62,10 +63,10 @@ const galleries = [['Research figures', data.figures], ['Image gallery', data.ga
         {(github || externalLinks.length > 0 || documents.length > 0 || videos.length > 0) && <section class="project-resources">
           <h2>Project resources</h2>
           <ul>
-            {github && <li><a href={github} rel="noopener noreferrer">GitHub repository</a></li>}
-            {externalLinks.map((item) => <li><a href={safeUrl(item.url)} rel="noopener noreferrer">{item.label}</a></li>)}
-            {documents.map((item) => <li><a href={item.file}>{item.label} (PDF)</a></li>)}
-            {videos.map((item) => <li><a href={safeUrl(item.url)} rel="noopener noreferrer">{item.label}</a></li>)}
+            {github && <li><a href={github} {...resourceLink}>GitHub repository</a></li>}
+            {externalLinks.map((item) => <li><a href={safeUrl(item.url)} {...resourceLink}>{item.label}</a></li>)}
+            {documents.map((item) => <li><a href={item.file} {...resourceLink}>{item.label} (PDF)</a></li>)}
+            {videos.map((item) => <li><a href={safeUrl(item.url)} {...resourceLink}>{item.label}</a></li>)}
           </ul>
         </section>}
       </div>

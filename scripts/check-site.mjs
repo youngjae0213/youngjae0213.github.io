@@ -24,6 +24,14 @@ for (const file of htmlFiles) {
     errors.push(file + ': private phone number in HTML');
   }
   const absolute = new URL(file.replaceAll('\\', '/'), base);
+  for (const [tag] of html.matchAll(/<a\s[^>]*>/gi)) {
+    const href = tag.match(/\shref="([^"]+)"/i)?.[1];
+    if (!href || /\sdownload(?:[\s=>])/i.test(tag)) continue;
+    if (!/^(?:\/uploads\/|https:\/\/doi\.org\/)|\.pdf(?:[?#]|$)/i.test(href)) continue;
+    if (!tag.includes('target="_blank"') || !/\srel="[^"]*\bnoopener\b/.test(tag)) {
+      errors.push(file + ': expected a new tab for ' + href);
+    }
+  }
   const targets = [
     ...Array.from(html.matchAll(/(?:^|\s)(?:href|src|data|poster|content)="([^"]+)"/gi), (match) => match[1])
       .filter((value) => value.startsWith('/') || value.startsWith(base.href) || /^(?:javascript|vbscript):/i.test(value)),

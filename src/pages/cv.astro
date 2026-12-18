@@ -3,6 +3,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import PageHeading from '../components/PageHeading.astro';
 import Icon from '../components/Icon.astro';
 import { profile } from '../lib/content';
+import { resourceLink } from '../lib/resource-links.mjs';
 import { documentDate, readablePath } from '../lib/media';
 const docs = [
   { name: 'Curriculum vitae', downloadLabel: 'Download CV', path: profile.cv, date: documentDate(profile.cv, profile.cvDate) },
@@ -21,7 +22,7 @@ const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', {
         <h2>{doc.name}</h2>
         {doc.date && <p>Updated <time datetime={doc.date}>{formatDate(doc.date)}</time></p>}
         <div class="actions">
-          <a class="button primary" href={doc.path}>View PDF</a>
+          <a class="button primary" href={doc.path} {...resourceLink}>View PDF</a>
           <a class="button secondary" href={doc.path} download>{doc.downloadLabel} <Icon name="download" size={16} /></a>
         </div>
       </article>)}
@@ -29,7 +30,7 @@ const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', {
     {docs[0]?.path && <details class="document-preview">
       <summary>Preview {docs[0].name.toLowerCase()}</summary>
       <object data={docs[0].path + '#toolbar=0'} type="application/pdf" aria-label={docs[0].name + ' preview'}>
-        <p><a href={docs[0].path}>Open PDF</a></p>
+        <p><a href={docs[0].path} {...resourceLink}>Open PDF</a></p>
       </object>
     </details>}
   </div>
