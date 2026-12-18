@@ -65,27 +65,31 @@ publications:
     date: July 2026
     detail: "Vol. 4, no. 7, pp. 2155–2164"
     doi: 10.1021/acsaom.6c00260
-  - title: Artificial Neural Network Modeling of Porous Fabry–Perot Cavity
+  - title: Artificial Neural Network Modeling of Nanoporous Fabry–Perot Cavity
     type: Conference Presentation
-    authors: Youngjae Lee et al.
+    authors: Y. J. Lee, H. J. Cho, K. W. Jeong, and Y. S. Do
     venue: 2nd Korea Meeting on Information Display (KMiD)
     date: January 2026
     detail: Oral presentation
+    pdf: /uploads/documents/kmid-color-filter-2026.pdf
   - title: Artificial Neural Network Modeling of Porous Fabry–Perot Cavity
     type: Poster Presentation
-    authors: Youngjae Lee et al.
+    authors: Y. J. Lee, H. J. Cho, K. W. Jeong, K. S. Shin, and Y. S. Do
     venue: KNU-EE Research Congress
     date: July 2025
+    pdf: /uploads/documents/knu-eerc-color-filter-2025.pdf
   - title: WSe₂/MoS₂ Photodiode Utilizing Dual-Gate Field Doping
     type: Poster Presentation
-    authors: Youngjae Lee et al.
+    authors: Y. S. Choi, Y. H. Jeong, H. S. Na, Y. J. Lee, M. J. Seo, D. W. Lee, and H. J. Choi
     venue: KNU Research Congress
     date: June 2025
+    pdf: /uploads/documents/knu-dual-gate-2025.pdf
   - title: Visible Light Photodetector Using WSe₂/MoS₂ Heterostructure
     type: Poster Presentation
-    authors: Youngjae Lee et al.
+    authors: H. S. Lee, H. S. Na, Y. J. Lee, Y. S. Choi, N. H. Kang, E. S. Choi, M. J. Seo, and D. W. Lee
     venue: KNU Research Congress
     date: December 2024
+    pdf: /uploads/documents/knu-photodetector-2024.pdf
 skills:
   - { category: Programming, items: [Python, MATLAB, LabVIEW] }
   - { category: Engineering Software, items: [Synopsys Sentaurus TCAD, Ansys Lumerical FDTD, OriginLab] }

@@ -25,6 +25,11 @@ figures:
 references:
   - label: Journal article and Supporting Information · ACS Applied Optical Materials
     url: https://doi.org/10.1021/acsaom.6c00260
+documents:
+  - label: KMiD 2026 slides
+    file: /uploads/documents/kmid-color-filter-2026.pdf
+  - label: KNU-EE 2025 poster
+    file: /uploads/documents/knu-eerc-color-filter-2025.pdf
 links:
   - label: Forward spectrum prediction · GitHub
     url: https://github.com/youngjae0213/AAO-Color-Filter-Forward-Neural-Network

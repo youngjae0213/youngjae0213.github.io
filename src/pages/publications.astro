@@ -13,15 +13,17 @@ const groups = [
     <div class="bibliography">
       {groups.map(([type, label]) => {
         const entries = records.publications.filter((item) => item.type === type);
+        const pdfLabel = type === 'Poster Presentation' ? 'Poster (PDF)'
+          : type === 'Conference Presentation' ? 'Slides (PDF)' : 'PDF';
         return entries.length > 0 && <section class="bibliography-group">
           <h2>{label}</h2>
           <div>{entries.map((item) => <article class="publication-item">
             <h3>{item.title}</h3>
-            {item.authors && <p>{item.authors}</p>}
+            {item.authors && <p>{item.authors.replace(/\b([A-Z]\.) /g, '$1\u00a0')}</p>}
             <p class="muted">{[item.venue, item.detail, item.date].filter(Boolean).join(' · ')}</p>
             {(item.doi || item.pdf || item.url) && <div class="publication-links">
-              {item.doi && <a class="text-link" href={'https://doi.org/' + item.doi} rel="noopener noreferrer">DOI</a>}
-              {item.pdf && safeUrl(item.pdf) && <a class="text-link" href={safeUrl(item.pdf)} rel="noopener noreferrer">PDF</a>}
+              {item.doi && <a class="text-link" href={'https://doi.org/' + item.doi} rel="noopener noreferrer">View publication (DOI)</a>}
+              {item.pdf && safeUrl(item.pdf) && <a class="text-link" href={safeUrl(item.pdf)} aria-label={pdfLabel + ' · ' + item.title} rel="noopener noreferrer">{pdfLabel}</a>}
               {item.url && safeUrl(item.url) && <a class="text-link" href={safeUrl(item.url)} rel="noopener noreferrer">Publication link</a>}
             </div>}
           </article>)}</div>

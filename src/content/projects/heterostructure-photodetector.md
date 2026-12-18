@@ -32,6 +32,11 @@ figures:
     caption: >-
       The six sweeps overlap closely on the left. Each bar on the right shows the highest
       minus the lowest drain current at the same drain bias across all six sweeps.
+documents:
+  - label: Dual-gate · 2025 poster
+    file: /uploads/documents/knu-dual-gate-2025.pdf
+  - label: First device · 2024 poster
+    file: /uploads/documents/knu-photodetector-2024.pdf
 ---
 
 ## Two Generations of Photodetectors
