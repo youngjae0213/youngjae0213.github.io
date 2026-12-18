@@ -25,6 +25,9 @@ figures:
     caption: Configurations with the same coverage have different trade-offs in link length, estimated contact torque, and distance from singularity.
     source: https://github.com/youngjae0213/robotic-print-removal/blob/f547ab319d88ec5e137f4d4ef6367bfde2a0a33a/results/design-sweep/figures/03_length_torque_singularity_tradeoffs.svg
 github: https://github.com/youngjae0213/robotic-print-removal
+documents:
+  - label: Team technical report · 3 pages
+    file: /uploads/documents/robotic-print-removal-report-2026.pdf
 videos:
   - label: Original simulation video on GitHub (MP4)
     url: https://github.com/youngjae0213/robotic-print-removal/blob/main/assets/Removal-demo.mp4
