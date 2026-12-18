@@ -18,14 +18,11 @@ tags:
 order: 50
 featured: false
 published: true
-cardImage:
-  image: /uploads/projects/aml-random-forest.webp
-  alt: A payment card and banknotes beside three branching decision trees representing a Random Forest.
-  credit: Concept illustration of transaction screening with a Random Forest
 cover:
-  image: /uploads/projects/aml.webp
-  alt: Illustration of transaction nodes linked across a network
-  caption: Concept illustration of account-to-account transactions.
+  image: /uploads/projects/aml-random-forest.webp
+  layout: centered
+  alt: A payment card and banknotes beside three branching decision trees representing a Random Forest.
+  caption: The Random Forest combines predictions from many decision trees to flag suspicious transactions.
 figures:
   - image: /uploads/projects/aml-test-metrics.png
     alt: >-

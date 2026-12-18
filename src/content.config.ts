@@ -12,6 +12,7 @@ const figure = z.object({
   caption: optionalText,
   credit: optionalText,
   source: optionalText,
+  layout: z.enum(['centered', 'diagram']).nullish(),
 });
 const link = z.object({ label: text, url: text });
 const project = z.object({

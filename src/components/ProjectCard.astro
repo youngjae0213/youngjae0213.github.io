@@ -4,13 +4,14 @@ import { categoryName, idFromReference, projectUrl, tagName, type Project } from
 const { project, showTags = false } = Astro.props as { project: Project; showTags?: boolean };
 const { data, id, timing } = project;
 const artwork = data.cardImage ?? data.cover;
+const fitDiagram = data.cardImage?.contain ?? (data.cover?.layout === 'diagram');
 const categoryIds = data.categories.map(idFromReference);
 const tagIds = data.tags.map(idFromReference);
 ---
 <article class="project-card" data-project data-categories={categoryIds.join(' ')} data-tags={tagIds.join(' ')}>
   <a href={projectUrl(id)} class="project-card-link">
-    {artwork && <div class:list={['card-art', { 'card-diagram': data.cardImage?.contain }]} title={data.cardImage?.credit}>
-      <MediaImage src={artwork.image} alt={data.cardImage?.alt ?? ''} highDensity />
+    {artwork && <div class:list={['card-art', { 'card-diagram': fitDiagram }]} title={artwork.credit}>
+      <MediaImage src={artwork.image} alt={artwork.alt} highDensity />
     </div>}
     <div class="card-content">
       <div class="card-meta">

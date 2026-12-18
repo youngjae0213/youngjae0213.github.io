@@ -11,15 +11,17 @@ categories: [src/content/data/categories/optics-photonics.yml, src/content/data/
 tags: [src/content/data/tags/fdtd.yml, src/content/data/tags/python.yml, src/content/data/tags/inverse-design.yml, src/content/data/tags/structural-color.yml]
 featured: true
 order: 20
-cardImage:
+cover:
   image: /uploads/projects/aao-structure.png
   alt: A nanoporous alumina cavity between two silver films on a glass substrate.
-  credit: H. J. Cho, Y. Lee et al., ACS Applied Optical Materials (2026), Fig. 1a · DOI 10.1021/acsaom.6c00260
-  contain: true
-cover:
-  image: /uploads/projects/aao-color-filter-inverse-design.webp
-  alt: Two filter cross-sections with different pore sizes and cavity thicknesses lead to two nearly overlapping illustrative transmittance spectra.
-  caption: Different nanoporous cavities can transmit similar spectra. The two curves and cross-sections are schematic.
+  caption: Two silver films enclose a nanoporous alumina cavity on glass.
+  credit: H. J. Cho, Y. Lee et al., ACS Applied Optical Materials (2026), Fig. 1a
+  source: https://doi.org/10.1021/acsaom.6c00260
+  layout: diagram
+figures:
+  - image: /uploads/projects/aao-color-filter-inverse-design.webp
+    alt: Two filter cross-sections with different pore sizes and cavity thicknesses lead to two nearly overlapping illustrative transmittance spectra.
+    caption: Different nanoporous cavities can transmit similar spectra. The two curves and cross-sections are schematic.
 references:
   - label: Journal article and Supporting Information · ACS Applied Optical Materials
     url: https://doi.org/10.1021/acsaom.6c00260

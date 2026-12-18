@@ -43,6 +43,7 @@ components:
       - { name: caption, label: Caption, type: string }
       - { name: credit, label: Credit or source name, type: string }
       - { name: source, label: Source URL, type: string }
+      - { name: layout, label: Optional figure layout, type: select, options: { values: [centered, diagram] } }
   link:
     type: object
     fields:

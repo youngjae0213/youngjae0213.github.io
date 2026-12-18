@@ -12,14 +12,15 @@ categories: [src/content/data/categories/micro-nanoscale-engineering.yml, src/co
 tags: [src/content/data/tags/labview.yml, src/content/data/tags/feedback-control.yml, src/content/data/tags/two-dimensional-materials.yml, src/content/data/tags/electrical-characterization.yml]
 featured: true
 order: 10
-cardImage:
-  image: /uploads/projects/qtm-twist.svg
-  alt: Two matching honeycomb lattices with the gold upper layer rotated relative to the teal lower layer.
-  credit: Concept illustration of relative twist between two atomic layers
 cover:
-  image: /uploads/projects/qtm-measurement-workflow.webp
-  alt: Two parallel layers rotate relative to one another in the plane. At each angle, the controller lets the rotation stage settle, sweeps the bias, and records current and differential conductance.
-  caption: At each twist angle, LabVIEW lets the stage settle, sweeps the bias, and records the electrical response.
+  image: /uploads/projects/qtm-twist.svg
+  layout: centered
+  alt: Two matching honeycomb lattices with the gold upper layer rotated relative to the teal lower layer.
+  caption: The twist angle between two atomic layers affects the tunneling current.
+figures:
+  - image: /uploads/projects/qtm-measurement-workflow.webp
+    alt: Two parallel layers rotate relative to one another in the plane. At each angle, the controller lets the rotation stage settle, sweeps the bias, and records current and differential conductance.
+    caption: At each twist angle, LabVIEW lets the stage settle, sweeps the bias, and records the electrical response.
 references:
   - label: QTM operating principle · Inbar et al., Nature (2023)
     url: https://doi.org/10.1038/s41586-022-05685-y

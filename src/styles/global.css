@@ -148,6 +148,11 @@ p { color: var(--text); }
 .research-figure figcaption { margin-top: .55rem; font-size: .9rem; color: var(--muted); }
 .project-cover { margin-block: 0 35px; }
 .project-cover img { max-height: 445px; object-fit: contain; }
+.figure-centered, .figure-diagram { width: fit-content; margin-inline: auto; }
+.figure-centered img, .figure-diagram img { width: auto; max-width: 100%; margin-inline: auto; }
+.figure-centered picture { background: transparent; }
+.figure-diagram picture { background: white; padding: clamp(12px, 2vw, 24px); }
+.figure-centered figcaption, .figure-diagram figcaption { text-align: center; }
 .project-cover video { display: block; width: 100%; max-height: 65vh; border-radius: 7px; background: #000; }
 .project-cover figcaption a[data-expand] { display: inline-block; }
 .zoom-trigger { position: relative; display: block; border-radius: 7px; }
