@@ -5,6 +5,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import Figure from '../../components/Figure.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import { resourceLink } from '../../lib/resource-links.mjs';
+import { documentUrl } from '../../lib/media';
 import PageHeading from '../../components/PageHeading.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { categoryName, idFromReference, listProjects, safeUrl, tagName, type Project } from '../../lib/content';
@@ -65,7 +66,7 @@ const galleries = [['Research figures', data.figures], ['Image gallery', data.ga
           <ul>
             {github && <li><a href={github} {...resourceLink}>GitHub repository</a></li>}
             {externalLinks.map((item) => <li><a href={safeUrl(item.url)} {...resourceLink}>{item.label}</a></li>)}
-            {documents.map((item) => <li><a href={item.file} {...resourceLink}>{item.label} (PDF)</a></li>)}
+            {documents.map((item) => <li><a href={documentUrl(item.file)} {...resourceLink}>{item.label} (PDF)</a></li>)}
             {videos.map((item) => <li><a href={safeUrl(item.url)} {...resourceLink}>{item.label}</a></li>)}
           </ul>
         </section>}

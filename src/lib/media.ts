@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
-import { existsSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, relative, sep } from 'node:path';
 
 const root = resolve('public/uploads');
@@ -12,6 +13,14 @@ export function readablePath(path?: string | null) {
     const local = resolve('public', '.' + decodeURIComponent(path));
     return local.startsWith(root + sep) && existsSync(local) && statSync(local).isFile() ? local : undefined;
   } catch { return undefined; }
+}
+
+// Keep the original PDF URL valid while giving each revision its own browser cache entry.
+export function documentUrl(path: string) {
+  const file = readablePath(path);
+  if (!file || !/\.pdf$/i.test(file)) return path;
+  const version = createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 12);
+  return path + '?v=' + version;
 }
 
 export function variants() {
