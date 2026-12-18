@@ -1,12 +1,18 @@
 ---
+import sharp from 'sharp';
 import { assetVariant, imagePath, rasterExtension, readablePath } from '../lib/media';
 const { src, alt, class: className, eager = false, highDensity = false } = Astro.props;
-if (src && (!imagePath.test(src) || !readablePath(src))) throw new Error('Missing or invalid image: ' + src);
+const file = readablePath(src);
+if (src && (!imagePath.test(src) || !file)) throw new Error('Missing or invalid image: ' + src);
+// Reserve space before lazy loading so the end of a long page stays in place.
+const metadata = file ? await sharp(file).metadata() : undefined;
+const dimensions = metadata?.autoOrient ?? metadata;
 const optimized = src && rasterExtension.test(src);
 ---
 {src && <picture class={className}>
   {optimized && <source media="(max-width: 620px)" type="image/webp"
     srcset={highDensity ? `${assetVariant(src, 480)} 1x, ${assetVariant(src, 960)} 2x` : assetVariant(src, 480)} />}
   <img src={optimized ? assetVariant(src, 960) : src} alt={alt ?? ''}
+    width={dimensions?.width} height={dimensions?.height}
     loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async" />
 </picture>}

@@ -1,0 +1,66 @@
+---
+import Icon from './Icon.astro';
+---
+<div class="page-jumps" role="group" aria-label="Page shortcuts" hidden>
+  <button type="button" aria-label="Go to top" title="Go to top"><Icon name="top" size={21} /></button>
+  <button type="button" aria-label="Go to bottom" title="Go to bottom"><Icon name="bottom" size={21} /></button>
+</div>
+
+<script>
+  const jumps = document.querySelector<HTMLElement>('.page-jumps');
+  if (jumps) {
+    const [up, down] = jumps.querySelectorAll('button');
+    const page = document.documentElement;
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => {
+      const end = page.scrollHeight - page.clientHeight;
+      jumps.hidden = end <= 1;
+      up.disabled = window.scrollY <= 1;
+      down.disabled = window.scrollY >= end - 1;
+    };
+    const jump = (top: number) => window.scrollTo({
+      top, behavior: reducedMotion.matches ? 'instant' : 'smooth',
+    });
+    up.addEventListener('click', () => jump(0));
+    down.addEventListener('click', () => jump(page.scrollHeight));
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    new ResizeObserver(update).observe(document.body);
+    update();
+  }
+</script>
+
+<style>
+  .page-jumps {
+    position: fixed;
+    z-index: 4;
+    right: max(clamp(8px, 100vw - 1290px, 24px), env(safe-area-inset-right));
+    bottom: max(clamp(10px, 2vw, 24px), env(safe-area-inset-bottom));
+    display: grid;
+    color: var(--blue-dark);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 3px 14px rgb(8 30 55 / 14%);
+  }
+  button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  button:first-child { border-radius: 24px 24px 0 0; }
+  button:last-child { border-radius: 0 0 24px 24px; border-top: 1px solid var(--line); }
+  button:disabled { color: var(--muted); opacity: .38; cursor: default; }
+  button:focus-visible { outline-offset: -3px; }
+  @media (hover: hover) {
+    button:enabled:hover { background: var(--wash); }
+  }
+  button:enabled:active { background: var(--button-bg); color: var(--button-ink); }
+  :global(body:has(dialog[open])) .page-jumps { display: none; }
+  @media print { .page-jumps { display: none; } }
+</style>

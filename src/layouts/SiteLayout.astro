@@ -1,6 +1,7 @@
 ---
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import PageJumps from '../components/PageJumps.astro';
 import { profile, reviewing } from '../lib/content';
 import '../styles/global.css';
 const { title, description = profile.description, socialImage = '/uploads/site/social-card.png', noIndex = false } = Astro.props;
@@ -41,5 +42,6 @@ const preview = new URL(socialImage, Astro.site);
     <SiteHeader />
     <main id="main"><slot /></main>
     <SiteFooter />
+    <PageJumps />
   </body>
 </html>

@@ -123,6 +123,9 @@ p { color: var(--text); }
 .footer-inner nav { display: flex; flex-wrap: wrap; gap: 10px 19px; }
 .footer-inner nav a { text-decoration: none; font-weight: 650; }
 .footer-inner nav a:hover { text-decoration: underline; }
+@media screen and (max-width: 1290px) {
+  .footer-inner { padding-right: 48px; }
+}
 
 .page-space { padding-block: clamp(44px, 6vw, 76px); }
 .page-heading { margin-bottom: 37px; max-width: 960px; }
@@ -180,6 +183,7 @@ p { color: var(--text); }
 .prose .katex-display { overflow-x: auto; overflow-y: hidden; }
 .figure-grid { display: grid; gap: 15px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin-block: 16px; }
 .figure-grid.project-plots { grid-template-columns: 1fr; gap: 26px; }
+.project-plots .figure-centered, .project-plots .figure-centered img { width: 100%; }
 .project-plots .figure-centered .zoom-glyph { top: .375rem; right: .375rem; bottom: auto; width: 32px; height: 32px; }
 .project-resources li a { display: inline-flex; align-items: center; gap: 5px; }
 .related-projects { margin-top: 52px; border-top: 1px solid var(--line); padding-top: 30px; }
