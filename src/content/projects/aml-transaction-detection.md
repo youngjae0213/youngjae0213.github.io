@@ -19,9 +19,9 @@ order: 50
 featured: false
 published: true
 cardImage:
-  image: /uploads/projects/aml-alerts.svg
-  alt: With 40 versus 60 features, detected laundering transactions rose from 372 to 783 and false alerts fell from 1,687 to 692.
-  credit: IBM HI-Small test set · Random Forest with thresholds selected separately on validation data
+  image: /uploads/projects/aml-random-forest.webp
+  alt: A payment card and banknotes beside three branching decision trees representing a Random Forest.
+  credit: Concept illustration of transaction screening with a Random Forest
 cover:
   image: /uploads/projects/aml.webp
   alt: Illustration of transaction nodes linked across a network

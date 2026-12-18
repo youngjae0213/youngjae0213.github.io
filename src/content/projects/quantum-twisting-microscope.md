@@ -12,6 +12,10 @@ categories: [src/content/data/categories/micro-nanoscale-engineering.yml, src/co
 tags: [src/content/data/tags/labview.yml, src/content/data/tags/feedback-control.yml, src/content/data/tags/two-dimensional-materials.yml, src/content/data/tags/electrical-characterization.yml]
 featured: true
 order: 10
+cardImage:
+  image: /uploads/projects/qtm-twist.webp
+  alt: A curved arrow shows how the upper atomic lattice rotates relative to the layer beneath it.
+  credit: Concept illustration of relative twist between two atomic layers
 cover:
   image: /uploads/projects/qtm-measurement-workflow.webp
   alt: Two parallel layers rotate relative to one another in the plane. At each angle, the controller lets the rotation stage settle, sweeps the bias, and records current and differential conductance.
