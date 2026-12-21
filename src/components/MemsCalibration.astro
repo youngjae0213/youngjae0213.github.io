@@ -1,0 +1,81 @@
+---
+// COMSOL heater layout sweep, 500 nm SiN, 18.3 mW. Resistance in ohms at 0.5 m/s intervals.
+const layouts = [
+  { length: '9.33', values: [132.51, 119.02, 112.77, 108.96, 106.32, 104.36, 102.82, 101.57, 100.52, 99.64] },
+  { length: '8.18', values: [112.53, 101.66, 96.64, 93.58, 91.46, 89.88, 88.64, 87.64, 86.8, 86.09] },
+  { length: '7.01', values: [92.64, 84.4, 80.59, 78.27, 76.67, 75.47, 74.53, 73.77, 73.13, 72.6] },
+];
+const x = (index: number) => 48 + 52 * index;
+const y = (ohms: number) => 24 + (140 - ohms) * 3;
+---
+<section id="calibration">
+  <h2>Resistance vs. airspeed</h2>
+  <p>With the 9.33 mm heater, the first increase from 0.5 to 1.0 m/s accounts for 41% of the total resistance drop. The last step, from 4.5 to 5.0 m/s, accounts for less than 3%.</p>
+  <div class="chart">
+    <div class="controls" hidden>
+      <label for="airspeed">Airspeed</label>
+      <input type="range" id="airspeed" min="0.5" max="5" step="0.5" value="1" />
+      <output for="airspeed"></output>
+    </div>
+    <svg viewBox="0 -29 542 328" role="img" aria-label="Simulated resistance in ohms at ten airspeeds. The 9.33, 8.18 and 7.01 mm heaters drop by approximately 32.9, 26.4 and 20.0 ohms, respectively, as speed increases from 0.5 to 5 m/s.">
+      <text x="48" y="4">Resistance (Ω)</text>
+      {[140,120,100,80,70].map(value => <g>
+        <line x1="48" x2="516" y1={y(value)} y2={y(value)} stroke="var(--line)" />
+        <text x="37" y={y(value)+6} text-anchor="end">{value}</text>
+      </g>)}
+      {layouts[0].values.map((_, i) => <text x={x(i)} y="259" text-anchor="middle">{(i+1)/2}</text>)}
+      <text x="282" y="290" text-anchor="middle">Airspeed (m/s)</text>
+      {layouts.map(({values}, row) => <g class={'series s'+row}>
+        <polyline points={values.map((r,i) => x(i)+','+y(r)).join(' ')} stroke="currentColor" fill="none" stroke-width="3" />
+        {values.map((r,i) => <circle cx={x(i)} cy={y(r)} r="4" data-r={r.toFixed(2)} fill="currentColor" />)}
+      </g>)}
+    </svg>
+    <div class="legend">
+      {layouts.map(({length}, row) => <div class={'s'+row}>
+        {length} mm
+        <strong></strong>
+      </div>)}
+    </div>
+  </div>
+  <small>Simulated resistance (Ω) for three platinum heater lengths at 18.3 mW on a 500 nm membrane.</small>
+</section>
+<script>
+  const chart = document.querySelector<HTMLElement>('#calibration');
+  if (chart) {
+    const slider = chart.querySelector('input')!;
+    const labels = chart.querySelectorAll('strong');
+    const update = () => {
+      const speed = slider.valueAsNumber;
+      const speedLabel = speed.toFixed(1) + ' m/s';
+      chart.querySelector('output')!.value = speedLabel;
+      slider.setAttribute('aria-valuetext', speedLabel);
+      chart.querySelectorAll('.series').forEach((series, row) => {
+        series.querySelectorAll('circle').forEach((point, i) => {
+          const selected = (i+1)/2 === speed;
+          point.setAttribute('r', selected ? '8' : '4');
+          if (selected) labels[row].textContent = point.dataset.r + ' Ω';
+        });
+      });
+    };
+    slider.addEventListener('input', update);
+    chart.querySelector<HTMLElement>('.controls')!.hidden = false;
+    update();
+  }
+</script>
+<style>
+  .chart { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(8px, 2vw, 24px); font-variant-numeric: tabular-nums; }
+  .controls:not([hidden]) { display: flex; gap: .8rem; align-items: center; font-weight: 600; }
+  input { min-width: 0; flex: 1; height: 32px; accent-color: var(--blue); cursor: pointer; }
+  svg { width: 100%; display: block; fill: var(--muted); font: 18px var(--sans); }
+  .legend { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; line-height: 1.5; margin-top: .7rem; }
+  .legend div { border-top: 3px solid; padding-top: .45rem; margin-inline: 3%; }
+  strong { display: block; }
+  .s0 { color: light-dark(#ae470a, #ffad71); }
+  .s1 { color: light-dark(#145ab3, #91c2ff); }
+  .s2 { color: light-dark(#007568, #70dec4); }
+  small { display: block; color: var(--muted); margin-top: .65rem; }
+  @media (max-width: 540px) {
+    .chart { font-size: .84rem; }
+    svg { font-size: 22px; }
+  }
+</style>

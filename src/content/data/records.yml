@@ -92,7 +92,7 @@ publications:
     pdf: /uploads/documents/knu-photodetector-2024.pdf
 skills:
   - { category: Programming, items: [Python, MATLAB, LabVIEW] }
-  - { category: Engineering Software, items: [Synopsys Sentaurus TCAD, Ansys Lumerical FDTD, OriginLab] }
+  - { category: Engineering Software, items: [Synopsys Sentaurus TCAD, Ansys Lumerical FDTD, COMSOL Multiphysics, OriginLab] }
   - { category: Semiconductor Fabrication, items: [Mechanical exfoliation, PDMS-assisted transfer, Oxygen plasma treatment, Spin coating] }
   - { category: Experimental Characterization, items: [Current–voltage measurements, Differential conductance, Photodetector response and noise, Raman spectroscopy, AFM and conductive AFM] }
   - { category: Mechanical Design, items: [] }

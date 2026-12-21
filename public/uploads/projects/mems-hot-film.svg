@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Hot-film air velocity sensor on a suspended membrane</title>
+<defs>
+<radialGradient id="bg" cy=".35" r=".77"><stop stop-color="#204a70"/><stop offset="1" stop-color="#030f22"/></radialGradient>
+<linearGradient id="wafer" x2="1" y2=".68"><stop stop-color="#c9e6ff"/><stop offset=".28" stop-color="#739ec2"/><stop offset=".52" stop-color="#4675a5"/><stop offset=".74" stop-color="#83b6d8"/><stop offset="1" stop-color="#2d5380"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#315985"/><stop offset=".4" stop-color="#0f2a4c"/><stop offset="1" stop-color="#33587f"/></linearGradient>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#0a192f"/><stop offset="1" stop-color="#335379"/></linearGradient>
+<linearGradient id="metal" x2=".62" y2=".94"><stop stop-color="#7395b1"/><stop offset=".24" stop-color="#ffffff"/><stop offset=".55" stop-color="#a6c1d5"/><stop offset=".78" stop-color="#e1f7ff"/><stop offset="1" stop-color="#93abc6"/></linearGradient>
+<radialGradient id="film"><stop stop-color="#ffad26"/><stop offset=".42" stop-color="#eb5120"/><stop offset=".69" stop-color="#a93336"/><stop offset="1" stop-color="#3763aa"/></radialGradient>
+<radialGradient id="heat"><stop stop-color="#ffffce"/><stop offset=".36" stop-color="#fff797"/><stop offset=".53" stop-color="#ffbc43"/><stop offset=".68" stop-color="#ff7946"/><stop offset=".91" stop-color="#e8faff"/><stop offset="1" stop-color="#e8faff"/></radialGradient>
+<radialGradient id="glow"><stop stop-color="#ff8515" stop-opacity=".7"/><stop offset="1" stop-color="#ff5210" stop-opacity="0"/></radialGradient>
+<linearGradient id="air"><stop stop-color="#9fffff" stop-opacity="0"/><stop offset=".48" stop-color="#8decff"/><stop offset="1" stop-color="#ebffff"/></linearGradient>
+<path id="trace" d="M-678 0V678L-290 290V-290h58V290h58V-290h58V290h58V-290h58V290h58V-290h58V290h58V-290h58V290h58V-290L678 -678V0"/>
+<g id="contact"><circle r="67" cy="6" fill="#173559"/><circle r="65" fill="url(#metal)" stroke="#e8f9ff" stroke-width="3"/><circle r="53" fill="none" stroke="#6f87a5" stroke-width="2"/></g>
+<g id="flow"><path d="M0 0 C240 45 275 -35 500 -15 S770 25 906 2" fill="none" stroke="url(#air)" stroke-width="5"/><path fill="#eaffff" d="M894 -8l41 5-36 18 6-13z"/></g>
+</defs>
+<rect width="1200" height="660" fill="url(#bg)"/>
+<path fill="#07152a" opacity=".7" d="M54 568l880 74 211-460L251 79Z"/>
+<path fill="url(#edge)" stroke="#426486" d="M68 478L920 544v77L68 555Z"/>
+<path fill="#10223e" stroke="#31517a" d="M920 544l212-452v77L920 621Z"/>
+<path stroke="#80bdea" opacity=".55" stroke-width="4" fill="none" d="M68 485L920 551l212-452"/>
+<g transform="matrix(.426 .033 -.106 .226 600 285)">
+<rect x="-1000" y="-1000" width="2000" height="2000" fill="url(#wafer)" stroke="#c0e7ff" stroke-width="5"/>
+<rect x="-980" y="-980" width="1960" height="1960" stroke="#dbf5ff" fill="none" opacity=".5" stroke-width="3"/>
+<rect x="-600" y="-600" width="1200" height="1200" fill="#081529" stroke="#c6ecff" stroke-width="7"/>
+<path fill="url(#wall)" d="M-600 -600H600L495 -210H-345Z"/>
+<path fill="#122d4c" d="M-600 -600L-345 -210V600H-600Z"/>
+<path fill="#254165" d="M600 -600L495 -210V600H600Z"/>
+<ellipse rx="630" ry="568" cy="73" fill="url(#glow)"/>
+<path fill="url(#film)" stroke="#85add0" stroke-width="4" d="M-600 -600h125l275 275h400l275-275h125v125L325-200v400l275 275v125H475L200 325h-400l-275 275h-125V475l275-275v-400l-275-275Z"/>
+<g fill="none" stroke-linejoin="round">
+<use xlink:href="#trace" transform="translate(0 6)" stroke="#562024" stroke-width="47" stroke-opacity=".72"/>
+<use xlink:href="#trace" stroke="url(#heat)" stroke-width="40"/>
+<use xlink:href="#trace" stroke="#fff" stroke-opacity=".36" stroke-width="7" transform="translate(-12 -7)"/>
+</g>
+<use xlink:href="#contact" x="-678"/><use xlink:href="#contact" x="678"/>
+</g>
+<use xlink:href="#flow" x="178" y="50" opacity=".65"/>
+<use xlink:href="#flow" x="141" y="81"/>
+<use xlink:href="#flow" x="70" y="112" opacity=".88"/>
+</svg>
