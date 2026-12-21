@@ -4,33 +4,37 @@ import PageHeading from '../components/PageHeading.astro';
 import Icon from '../components/Icon.astro';
 import { profile } from '../lib/content';
 import { resourceLink } from '../lib/resource-links.mjs';
-import { documentDate, readablePath } from '../lib/media';
+import { documentDate, documentUrl, readablePath } from '../lib/media';
 const docs = [
-  { name: 'Curriculum vitae', downloadLabel: 'Download CV', path: profile.cv, date: documentDate(profile.cv, profile.cvDate) },
-  { name: 'Resume', downloadLabel: 'Download Resume', path: profile.resume, date: documentDate(profile.resume, profile.resumeDate) },
-].filter((doc) => readablePath(doc.path));
+  { name: 'Curriculum Vitae', filename: 'Youngjae-Lee-CV.pdf', path: profile.cv, date: profile.cvDate },
+  { name: 'Automation Resume', filename: 'Youngjae-Lee-Resume-Automation.pdf', path: profile.automationResume },
+  { name: 'Semiconductor Resume', filename: 'Youngjae-Lee-Resume-Semiconductor.pdf', path: profile.resume, date: profile.resumeDate },
+].flatMap(({ name, filename, path, date }) => path && readablePath(path)
+  ? [{ name, filename, url: documentUrl(path), date: documentDate(path, date) }]
+  : []);
+const cv = profile.cv && readablePath(profile.cv) && documentUrl(profile.cv);
 const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', {
   dateStyle: 'long', timeZone: 'UTC',
 }).format(new Date(date + 'T00:00:00Z'));
 ---
-<SiteLayout title="CV & Resume" description="View and download Youngjae Lee’s curriculum vitae and resume.">
+<SiteLayout title="CV & Resumes" description="View and download Youngjae Lee’s CV and resumes for automation and semiconductor roles.">
   <div class="container page-space">
-    <PageHeading title="CV & Resume" />
+    <PageHeading title="CV & Resumes" />
     <div class="document-grid">
       {docs.map((doc) => <article class="document-card">
         <div class="document-icon" aria-hidden="true">PDF</div>
         <h2>{doc.name}</h2>
         {doc.date && <p>Updated <time datetime={doc.date}>{formatDate(doc.date)}</time></p>}
         <div class="actions">
-          <a class="button primary" href={doc.path} {...resourceLink}>View PDF</a>
-          <a class="button secondary" href={doc.path} download>{doc.downloadLabel} <Icon name="download" size={16} /></a>
+          <a class="button primary" href={doc.url} aria-label={'View PDF for ' + doc.name} {...resourceLink}>View PDF</a>
+          <a class="button secondary" href={doc.url} download={doc.filename} aria-label={'Download ' + doc.name}>Download <Icon name="download" size={16} /></a>
         </div>
       </article>)}
     </div>
-    {docs[0]?.path && <details class="document-preview">
-      <summary>Preview {docs[0].name.toLowerCase()}</summary>
-      <object data={docs[0].path + '#toolbar=0'} type="application/pdf" aria-label={docs[0].name + ' preview'}>
-        <p><a href={docs[0].path} {...resourceLink}>Open PDF</a></p>
+    {cv && <details class="document-preview">
+      <summary>Preview curriculum vitae</summary>
+      <object data={cv + '#toolbar=0'} type="application/pdf" aria-label="Curriculum vitae preview">
+        <p><a href={cv} {...resourceLink}>Open PDF</a></p>
       </object>
     </details>}
   </div>

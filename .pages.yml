@@ -28,7 +28,7 @@ media:
     extensions: [jpg, jpeg, png, webp]
     rename: safe
   - name: documents
-    label: CV, resume and project PDFs · public
+    label: CV, resumes and project PDFs · public
     input: public/uploads/documents
     output: /uploads/documents
     extensions: [pdf]
@@ -79,7 +79,8 @@ content:
           - { name: address, label: Email address, type: string, required: true }
       - { name: social, label: Professional links, component: link, list: true }
       - { name: cv, label: CV PDF, type: file, options: { media: documents, extensions: [pdf] } }
-      - { name: resume, label: Resume PDF, type: file, options: { media: documents, extensions: [pdf] } }
+      - { name: resume, label: Semiconductor Resume PDF, type: file, options: { media: documents, extensions: [pdf] } }
+      - { name: automationResume, label: Automation Resume PDF, type: file, options: { media: documents, extensions: [pdf] } }
 
   - name: projects
     label: Projects

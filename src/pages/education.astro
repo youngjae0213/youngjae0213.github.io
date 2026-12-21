@@ -4,7 +4,7 @@ import PageHeading from '../components/PageHeading.astro';
 import MediaImage from '../components/MediaImage.astro';
 import { profile, records } from '../lib/content';
 import { resourceLink } from '../lib/resource-links.mjs';
-import { readablePath } from '../lib/media';
+import { documentUrl, readablePath } from '../lib/media';
 ---
 <SiteLayout title="Education" description="Graduate and undergraduate study, coursework, and academic honors.">
   <div class="container page-space">
@@ -33,7 +33,7 @@ import { readablePath } from '../lib/media';
     {records.honors.length > 0 && <section class="honors">
       <h2>Selected Honors</h2>
       <ul>{records.honors.map((item) => <li><strong>{item.name}</strong>{item.detail && <span>{item.detail}</span>}</li>)}</ul>
-      {readablePath(profile.cv) && <a class="text-link honors-cv" href={profile.cv} {...resourceLink}>See all honors in my CV</a>}
+      {profile.cv && readablePath(profile.cv) && <a class="text-link honors-cv" href={documentUrl(profile.cv)} {...resourceLink}>See all honors in my CV</a>}
     </section>}
   </div>
 </SiteLayout>

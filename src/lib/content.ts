@@ -12,7 +12,7 @@ const profileSchema = z.object({
   interests: z.array(text).default([]),
   emails: z.array(z.object({ label: text, address: z.email() })).default([]),
   social: links,
-  cv: optional, resume: optional, cvDate: optional, resumeDate: optional,
+  cv: optional, resume: optional, automationResume: optional, cvDate: optional, resumeDate: optional,
 });
 const recordsSchema = z.object({
   education: z.array(z.object({ institution: text, institutionLogo: optional, schoolName: optional, schoolLogo: optional,

@@ -265,10 +265,13 @@ p { color: var(--text); }
 .publication-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 6px; }
 .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .skill-group, .document-card, .contact-card { border: 1px solid var(--line); padding: 24px; border-radius: var(--radius); background: var(--surface); }
-.skill-group h2, .document-card h2, .contact-card h2 { font-size: 1.65rem; }
+.skill-group h2, .contact-card h2 { font-size: 1.65rem; }
 .skill-group ul { padding-left: 1.1rem; margin: 12px 0 0; color: var(--text); }
 .skill-group li + li { margin-top: .25rem; }
-.document-grid, .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.document-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 20px; }
+.document-card h2 { font-size: 1.4rem; }
+.document-card .button { padding-inline: .75rem; }
 .document-icon { display: grid; place-items: center; background: var(--wash); color: var(--blue-dark); border: 1px solid var(--line);
   width: 45px; height: 43px; border-radius: 6px; margin-bottom: 14px; font-size: .8rem; font-weight: 700; }
 .document-card p { margin-top: 7px; color: var(--muted); }
@@ -307,6 +310,8 @@ p { color: var(--text); }
   .project-aside { grid-row: 1; }
 }
 @media (max-width: 520px) {
+  .document-card { padding: 18px; }
+  .document-card h2 { font-size: clamp(1.25rem, 5.7vw, 1.4rem); }
   .container { width: calc(100% - 2rem); }
   .header-inner { min-height: 61px; }
   .hero-grid { padding-block: 30px 36px; grid-template-columns: 1fr; gap: 23px; }

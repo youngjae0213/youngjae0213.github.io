@@ -5,7 +5,7 @@ import MediaImage from '../components/MediaImage.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { listProjects, profile, records, safeUrl } from '../lib/content';
 import { resourceLink } from '../lib/resource-links.mjs';
-import { readablePath } from '../lib/media';
+import { documentUrl, readablePath } from '../lib/media';
 const projects = (await listProjects()).filter(({ data }) => data.featured).slice(0, 3);
 const socials = profile.social.filter(({ url }) => safeUrl(url));
 const latestPublication = records.publications.find((item) => item.type === 'Journal Publication');
@@ -20,8 +20,8 @@ const latestPublication = records.publications.find((item) => item.type === 'Jou
         <p class="hero-intro">{profile.intro}</p>
         <div class="actions hero-actions">
           {projects.length > 0 && <a class="button primary" href="/projects/">Explore projects</a>}
-          {profile.cv && readablePath(profile.cv) && <a class="button secondary" href={profile.cv} download>Download CV <Icon name="download" size={17} /></a>}
-          {profile.resume && readablePath(profile.resume) && <a class="button secondary" href={profile.resume} download>Download Resume <Icon name="download" size={17} /></a>}
+          {profile.cv && readablePath(profile.cv) && <a class="button secondary" href={documentUrl(profile.cv)} download="Youngjae-Lee-CV.pdf">Download CV <Icon name="download" size={17} /></a>}
+          {(readablePath(profile.resume) || readablePath(profile.automationResume)) && <a class="button secondary" href="/cv/">View Resumes</a>}
         </div>
         <div class="social-row" aria-label="Professional profiles and email">
           {socials.map((link) => <a href={safeUrl(link.url)} rel="noopener noreferrer">{link.label}</a>)}

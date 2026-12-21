@@ -44,8 +44,8 @@
 
 - 프로젝트 사진·그래프는 **Project and research images** 라이브러리에서 JPG, PNG, WebP 또는 SVG를 업로드합니다. SVG는 본인이 만든 파일이나 검토된 파일을 사용합니다. PDF는 문서 라이브러리에서 관리합니다.
 - 공개 승인을 받은 그림만 사용하고, 사진의 위치 등 메타데이터와 PDF의 주소·전화번호를 업로드 전에 검사합니다. 큰 영상은 외부 서비스 링크를 사용합니다.
-- 새 CV의 파일 이름을 `cv.pdf`로 맞춥니다. **CV, resume and project PDFs** 라이브러리의 루트에 업로드하고 같은 이름에서 **Replace**를 선택합니다. 경로가 같으므로 기존 열람·다운로드 링크가 새 PDF를 가리킵니다. 사이트의 날짜는 파일을 변경한 Git 커밋 날짜에서 읽습니다.
-- Resume도 `resume.pdf`를 같은 방식으로 교체합니다. 다른 파일 이름을 쓸 경우 **Home, about, and contact**에서 해당 PDF를 다시 선택합니다.
+- **CV, resumes and project PDFs** 라이브러리의 루트에서 CV는 `cv.pdf`, 반도체용은 `resume.pdf`, 자동화용은 `resume-automation.pdf`를 **Replace**로 교체합니다. 기존 링크가 유지되며 사이트의 날짜는 파일을 변경한 Git 커밋 날짜에서 읽습니다.
+- 다른 파일 이름을 쓸 경우 **Home, about, and contact**에서 해당 직무의 PDF를 다시 선택합니다.
 
 ## 비공개 초안과 미리보기
 
